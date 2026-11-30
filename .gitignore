@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+*.egg-info/
+
+# Model weights and caches: never commit (downloaded at run time)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+models/
+hf_cache/
+
+# Secrets and local config
+.env
+*.env
+.hf_token
+.claude/
+
+# Run-time logs (audit log holds query hashes only, but stays local)
+logs/
+
+# Build output
+deploy/hf_space/build/
+report/*.png

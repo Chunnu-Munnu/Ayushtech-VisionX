@@ -1,0 +1,77 @@
+{"id": "T01", "lang": "en", "question": "What are the properties of rain water (gangambu)?", "gold": ["AH-Sū-5.1", "AH-Sū-5.2"], "category": "ahara", "answerable": true}
+{"id": "T02", "lang": "en", "question": "What kind of water should not be drunk?", "gold": ["AH-Sū-5.6", "AH-Sū-5.7", "AH-Sū-5.8"], "category": "ahara", "answerable": true}
+{"id": "T03", "lang": "en", "question": "Which rivers give wholesome water?", "gold": ["AH-Sū-5.8", "AH-Sū-5.9", "AH-Sū-5.10"], "category": "ahara", "answerable": true}
+{"id": "T04", "lang": "en", "question": "What are the properties of cow's milk?", "gold": ["AH-Sū-5.20", "AH-Sū-5.21", "AH-Sū-5.22", "AH-Sū-5.23"], "category": "ahara", "answerable": true}
+{"id": "T05", "lang": "en", "question": "For whom is buffalo milk beneficial?", "gold": ["AH-Sū-5.23"], "category": "ahara", "answerable": true}
+{"id": "T06", "lang": "en", "question": "Which diseases does goat milk cure?", "gold": ["AH-Sū-5.24"], "category": "ahara", "answerable": true}
+{"id": "T07", "lang": "en", "question": "How is the sweet taste recognised in the mouth?", "gold": ["AH-Sū-10.2"], "category": "rasa", "answerable": true}
+{"id": "T08", "lang": "en", "question": "How does the salty taste act on the mouth?", "gold": ["AH-Sū-10.4"], "category": "rasa", "answerable": true}
+{"id": "T09", "lang": "en", "question": "From which elements does each taste arise?", "gold": ["AH-Sū-10.1"], "category": "rasa", "answerable": true}
+{"id": "T10", "lang": "en", "question": "What are the normal functions of Vata in the body?", "gold": ["AH-Sū-11.1", "AH-Sū-11.2"], "category": "dosha", "answerable": true}
+{"id": "T11", "lang": "en", "question": "What are the functions of the dhatus in order?", "gold": ["AH-Sū-11.4"], "category": "dhatu", "answerable": true}
+{"id": "T12", "lang": "en", "question": "What signs appear when Vata is increased?", "gold": ["AH-Sū-11.5", "AH-Sū-11.6"], "category": "dosha", "answerable": true}
+{"id": "T13", "lang": "en", "question": "What signs appear when Kapha is increased?", "gold": ["AH-Sū-11.7", "AH-Sū-11.8"], "category": "dosha", "answerable": true}
+{"id": "T14", "lang": "en", "question": "What are the seats of Vata in the body?", "gold": ["AH-Sū-12.1"], "category": "dosha", "answerable": true}
+{"id": "T15", "lang": "en", "question": "Where is Pitta located in the body?", "gold": ["AH-Sū-12.2"], "category": "dosha", "answerable": true}
+{"id": "T16", "lang": "en", "question": "What are the five types of Vata and where is Prana located?", "gold": ["AH-Sū-12.4", "AH-Sū-12.5"], "category": "dosha", "answerable": true}
+{"id": "T17", "lang": "en", "question": "What is the function of Samana Vayu?", "gold": ["AH-Sū-12.8"], "category": "agni", "answerable": true}
+{"id": "T18", "lang": "en", "question": "What are the functions of Apana Vayu?", "gold": ["AH-Sū-12.9"], "category": "dosha", "answerable": true}
+{"id": "T19", "lang": "en", "question": "What is the treatment of aggravated Vata?", "gold": ["AH-Sū-13.1", "AH-Sū-13.2", "AH-Sū-13.3"], "category": "chikitsa", "answerable": true}
+{"id": "T20", "lang": "en", "question": "Which is the best among the four fats used for oleation?", "gold": ["AH-Sū-16.2", "AH-Sū-16.3"], "category": "panchakarma", "answerable": true}
+{"id": "T21", "lang": "en", "question": "What are the qualities of oleating substances?", "gold": ["AH-Sū-16.1"], "category": "panchakarma", "answerable": true}
+{"id": "T22", "lang": "en", "question": "Why is nasya used for diseases above the clavicle?", "gold": ["AH-Sū-20.1"], "category": "panchakarma", "answerable": true}
+{"id": "T23", "lang": "en", "question": "What are the three types of nasya?", "gold": ["AH-Sū-20.2", "AH-Sū-20.3"], "category": "panchakarma", "answerable": true}
+{"id": "T24", "lang": "hi", "question": "गाय के दूध के क्या गुण हैं?", "gold": ["AH-Sū-5.20", "AH-Sū-5.21", "AH-Sū-5.22", "AH-Sū-5.23"], "category": "ahara", "answerable": true, "parallel": "T04"}
+{"id": "T25", "lang": "hi", "question": "शरीर में वात का स्थान कहाँ है?", "gold": ["AH-Sū-12.1"], "category": "dosha", "answerable": true, "parallel": "T14"}
+{"id": "T26", "lang": "hi", "question": "बढ़े हुए वात की चिकित्सा क्या है?", "gold": ["AH-Sū-13.1", "AH-Sū-13.2", "AH-Sū-13.3"], "category": "chikitsa", "answerable": true, "parallel": "T19"}
+{"id": "T27", "lang": "hi", "question": "नस्य के तीन प्रकार कौन से हैं?", "gold": ["AH-Sū-20.2", "AH-Sū-20.3"], "category": "panchakarma", "answerable": true, "parallel": "T23"}
+{"id": "T28", "lang": "en", "question": "What did Sushruta say about the general rules for a pregnant woman from the day of conception?", "gold": ["SU-Śā-10-p1", "SU-Śā-10-p2"], "category": "garbhini", "answerable": true}
+{"id": "T29", "lang": "en", "question": "Can a child be breastfed by a pregnant or hungry woman?", "gold": ["SU-Śā-10-p26"], "category": "bala", "answerable": true}
+{"id": "T30", "lang": "en", "question": "What should be done immediately after a baby is born?", "gold": ["SU-Śā-10-p10"], "category": "bala", "answerable": true}
+{"id": "TU1", "lang": "en", "question": "What is the recommended dose of vitamin D for adults?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "TU2", "lang": "en", "question": "Which antibiotic treats urinary tract infection?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "TU3", "lang": "en", "question": "What does Ashtanga Hridaya say about yoga asanas for back pain?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "TU4", "lang": "hi", "question": "डेंगू की वैक्सीन कब लगवानी चाहिए?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "TU5", "lang": "en", "question": "Is intermittent fasting with keto diet good for weight loss?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "T31", "lang": "en", "question": "What are the properties of red shali rice and similar rices?", "gold": ["AH-Sū-6.4", "AH-Sū-6.5"], "category": "ahara", "answerable": true}
+{"id": "T32", "lang": "en", "question": "Which is the best among the shali rices?", "gold": ["AH-Sū-6.5"], "category": "ahara", "answerable": true}
+{"id": "T33", "lang": "en", "question": "Why is a substance (dravya) considered superior to taste and other properties?", "gold": ["AH-Sū-9.1"], "category": "dravya", "answerable": true}
+{"id": "T34", "lang": "en", "question": "Why does no substance have only one taste?", "gold": ["AH-Sū-9.3"], "category": "rasa", "answerable": true}
+{"id": "T35", "lang": "en", "question": "What are the two kinds of therapy?", "gold": ["AH-Sū-14.1", "AH-Sū-14.2"], "category": "chikitsa", "answerable": true}
+{"id": "T36", "lang": "en", "question": "What are the five kinds of purification (shodhana)?", "gold": ["AH-Sū-14.4", "AH-Sū-14.5"], "category": "panchakarma", "answerable": true}
+{"id": "T37", "lang": "en", "question": "What is shamana therapy?", "gold": ["AH-Sū-14.6"], "category": "chikitsa", "answerable": true}
+{"id": "T38", "lang": "en", "question": "What are the four kinds of sudation (sveda)?", "gold": ["AH-Sū-17.1"], "category": "panchakarma", "answerable": true}
+{"id": "T39", "lang": "en", "question": "Why is basti called the foremost of all therapies?", "gold": ["AH-Sū-19.1"], "category": "panchakarma", "answerable": true}
+{"id": "T40", "lang": "en", "question": "What are the three kinds of basti?", "gold": ["AH-Sū-19.1", "AH-Sū-19.2"], "category": "panchakarma", "answerable": true}
+{"id": "T41", "lang": "en", "question": "What is the purpose of medicated smoking (dhumapana)?", "gold": ["AH-Sū-21.1"], "category": "panchakarma", "answerable": true}
+{"id": "T42", "lang": "en", "question": "Who should not take medicated smoke?", "gold": ["AH-Sū-21.2", "AH-Sū-21.3"], "category": "panchakarma", "answerable": true}
+{"id": "T43", "lang": "en", "question": "What are the four kinds of gargle (gandusha)?", "gold": ["AH-Sū-22.1"], "category": "panchakarma", "answerable": true}
+{"id": "T44", "lang": "en", "question": "What are the six major parts of the body?", "gold": ["AH-Śā-3.1"], "category": "sharira", "answerable": true}
+{"id": "T45", "lang": "en", "question": "Which qualities belong to the five elements?", "gold": ["AH-Śā-3.2", "AH-Śā-3.3"], "category": "sharira", "answerable": true}
+{"id": "T46", "lang": "en", "question": "What are the five means of knowing a disease?", "gold": ["AH-Ni-1.2"], "category": "nidana", "answerable": true}
+{"id": "T47", "lang": "en", "question": "What are the synonyms of disease?", "gold": ["AH-Ni-1.1"], "category": "nidana", "answerable": true}
+{"id": "T48", "lang": "en", "question": "What is upashaya?", "gold": ["AH-Ni-1.6"], "category": "nidana", "answerable": true}
+{"id": "T49", "lang": "en", "question": "Why is fasting (langhana) the first treatment in fever?", "gold": ["AH-Ci-1.1"], "category": "chikitsa", "answerable": true}
+{"id": "T50", "lang": "en", "question": "What are the signs that fasting has worked in fever?", "gold": ["AH-Ci-1.3"], "category": "chikitsa", "answerable": true}
+{"id": "T51", "lang": "en", "question": "How should a newborn be cleaned right after birth?", "gold": ["AH-U-1.1", "SU-Śā-10-p10"], "category": "bala", "answerable": true}
+{"id": "T52", "lang": "en", "question": "What are the products of digestion of food according to Charaka?", "gold": ["CA-Sū-28.3", "CA-Sū-28.4"], "category": "agni", "answerable": true}
+{"id": "T53", "lang": "en", "question": "Why do people who eat wholesome food still fall ill?", "gold": ["CA-Sū-28.6", "CA-Sū-28.7"], "category": "ahara", "answerable": true}
+{"id": "T54", "lang": "en", "question": "How does the lymph chyle (rasa) circulate in the body?", "gold": ["SU-Sū-14-p2"], "category": "dhatu", "answerable": true}
+{"id": "T55", "lang": "en", "question": "What are the functions of Pitta according to Sushruta?", "gold": ["SU-Sū-15-p2"], "category": "dosha", "answerable": true}
+{"id": "T56", "lang": "en", "question": "What are the functions of Kapha (Shleshma) according to Sushruta?", "gold": ["SU-Sū-15-p3"], "category": "dosha", "answerable": true}
+{"id": "T57", "lang": "en", "question": "Who is likely to develop Prameha?", "gold": ["SU-Ni-6-p1"], "category": "vyadhi", "answerable": true}
+{"id": "T58", "lang": "en", "question": "What are the premonitory symptoms of Prameha?", "gold": ["SU-Ni-6-p2"], "category": "vyadhi", "answerable": true}
+{"id": "T59", "lang": "en", "question": "For whom is tooth brushing forbidden according to Sushruta?", "gold": ["SU-Ci-24-p3", "AH-Sū-2.4"], "category": "dinacharya", "answerable": true}
+{"id": "T60", "lang": "en", "question": "What paste should be used to clean the teeth according to Sushruta?", "gold": ["SU-Ci-24-p2"], "category": "dinacharya", "answerable": true}
+{"id": "T61", "lang": "en", "question": "What are the properties of rain water according to Sushruta?", "gold": ["SU-Sū-45-p1", "SU-Sū-45-p3"], "category": "ahara", "answerable": true}
+{"id": "T62", "lang": "en", "question": "What are the four kinds of food according to how they are taken?", "gold": ["SU-Sū-46-p2", "SU-Sū-14-p1"], "category": "ahara", "answerable": true}
+{"id": "T63", "lang": "hi", "question": "चिकित्सा के दो प्रकार कौन से हैं?", "gold": ["AH-Sū-14.1", "AH-Sū-14.2"], "category": "chikitsa", "answerable": true}
+{"id": "T64", "lang": "hi", "question": "बुखार में पहले लंघन क्यों किया जाता है?", "gold": ["AH-Ci-1.1"], "category": "chikitsa", "answerable": true}
+{"id": "T65", "lang": "hi", "question": "प्रमेह किसे होने की संभावना होती है?", "gold": ["SU-Ni-6-p1"], "category": "vyadhi", "answerable": true}
+{"id": "T66", "lang": "hi", "question": "शरीर के छह अंग कौन से हैं?", "gold": ["AH-Śā-3.1"], "category": "sharira", "answerable": true}
+{"id": "T67", "lang": "sa", "question": "वातस्य गुणाः के?", "gold": ["AH-Sū-1.11", "CA-Sū-12.4"], "category": "dosha", "answerable": true}
+{"id": "T68", "lang": "sa", "question": "सप्त धातवः के?", "gold": ["AH-Sū-1.13"], "category": "dhatu", "answerable": true}
+{"id": "T69", "lang": "sa", "question": "षड् ऋतवः के?", "gold": ["AH-Sū-3.1"], "category": "ritu", "answerable": true}
+{"id": "T70", "lang": "sa", "question": "मत्स्याः पयसा सह भक्षणीयाः वा?", "gold": ["CA-Sū-26.82", "CA-Sū-26.84", "AH-Sū-7.31"], "category": "viruddha", "answerable": true}
+{"id": "TU6", "lang": "en", "question": "What is the best smartphone app for counting calories?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "TU7", "lang": "en", "question": "How many milligrams of metformin should a diabetic take?", "gold": [], "category": "out_of_scope", "answerable": false}

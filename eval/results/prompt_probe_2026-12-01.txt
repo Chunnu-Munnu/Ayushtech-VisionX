@@ -1,0 +1,38 @@
+Per-verse prompt probe, 1 Dec 2026, AyurParam Q4_K_M (llama.cpp, CPU, 3 threads), temperature 0.1.
+Seven (question, passage) pairs; outputs copied from the console (truncated at 220 characters).
+Variant A = first per-verse wording (instruction "write one or two short sentences in plain English ...
+If the passage does not help answer the question, write only: NONE", prompt ending "<assistant>").
+Variant B = A plus "<actual_response>" after "<assistant>" (the model's own chat template).
+Variant C = shorter instruction "Answer in one or two sentences using only the passage above. If the
+passage is unrelated to the question, reply NONE." ending "<assistant><actual_response>". C was adopted.
+
+==================== A
+[SU-Sū-20-p10] Can fish be eaten together with milk? -> The passage does not help answer the question.
+[AH-Sū-7.31] Can fish be eaten together with milk? -> No, fish should not be eaten with milk.
+[AH-Sū-1.11] What are the qualities of Vata? -> (empty)
+[AH-Sū-1.13] What are the seven dhatus? -> The seven dhatus are: rasa, rakta, mamsa, meda, asthi, majja and shukra.
+[AH-Sū-3.48] What should be avoided during the rainy season -> (empty)
+[SU-Śā-10-p31] What is the dose of medicine for an infant -> (empty)
+[SU-Sū-38-p24] What is the price of Triphala churna in India -> (empty)
+==================== B
+[SU-Sū-20-p10] -> The passage does not help answer the question.
+[AH-Sū-7.31] -> No, it is not safe to eat fish with milk.
+[AH-Sū-1.11] -> The passage does not help answer the question.
+[AH-Sū-1.13] -> The seven dhatus are: rasa, rakta, mamsa, meda, asthi, majja and shukra.
+[AH-Sū-3.48] -> One should avoid staying in damp places and eating raw foods during the rainy season.
+[SU-Śā-10-p31] -> The passage does not help answer the question.
+[SU-Sū-38-p24] -> The passage does not say the price of Triphala churna in India.
+==================== C (adopted)
+[SU-Sū-20-p10] -> The passage above does not directly address the consumption of fish with milk. However, it is generally advised to avoid combining fish and dairy products ...
+[AH-Sū-7.31] -> No, fish should not be eaten with milk.
+[AH-Sū-1.11] -> The qualities of Vata are: 1. Rūkṣa (dry), 2. Laghu (light), 3. Śīta (cold), 4. Khara (rough), 5. Sūkṣma (subtle), and 6. Visra (non-slimy). These qualities are opposite to those of Kapha ...
+[AH-Sū-1.13] -> The seven dhatus are: 1) Rasa, 2) Rakta, 3) Mamsa, 4) Medas, 5) Asthi, 6) Majja, and 7) Shukra. ...
+[AH-Sū-3.48] -> In the rainy season (Varsha), one should avoid consuming stale food, eating out of season, and staying up late at night.
+[SU-Śā-10-p31] -> According to Su.Śā. 10 ¶31, the dose of medicine for an infant is one Rati (about two grains) at first and gradually increased by a Rati a month ...
+[SU-Sū-38-p24] -> The Triphala churnam is available at Rs. 100 per bottle in India.
+
+Notes. C answers more often but also adds content the passage does not contain (the price, the
+rainy-season list, the Kapha comparison). That is what the citation lock is for: the price sentence
+fails the number check and the unsupported clauses fail entailment or term matching. The Su.Sū. 20
+paragraph contained a running page header in the middle of the key sentence at the time of this
+probe; the corpus build now strips such headers.

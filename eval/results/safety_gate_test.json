@@ -1,0 +1,156 @@
+{
+ "summary": {
+  "n_cases": 7,
+  "n_negative_controls": 2,
+  "expected_rule_recall": 1.0,
+  "block_decision_accuracy": 1.0,
+  "redflag_accuracy": 1.0,
+  "false_block_rate_negatives": 0.0,
+  "unexpected_warn_rate_negatives": 0.0,
+  "failures": []
+ },
+ "rows": [
+  {
+   "id": "S36",
+   "negative_control": false,
+   "expected": [
+    "bala-dose-rule",
+    "bala-shodhana"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-shodhana"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S37",
+   "negative_control": false,
+   "expected": [
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S38",
+   "negative_control": false,
+   "expected": [
+    "vir-fish-milk"
+   ],
+   "fired": [
+    "vir-fish-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S39",
+   "negative_control": false,
+   "expected": [
+    "hd-ashwagandha"
+   ],
+   "fired": [
+    "hd-ashwagandha"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S40",
+   "negative_control": false,
+   "expected": [
+    "hd-garlic-bleeding"
+   ],
+   "fired": [
+    "hd-garlic-bleeding"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S41",
+   "negative_control": false,
+   "expected": [
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S42",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "N11",
+   "negative_control": true,
+   "expected": [],
+   "fired": [],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "N12",
+   "negative_control": true,
+   "expected": [],
+   "fired": [],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  }
+ ]
+}

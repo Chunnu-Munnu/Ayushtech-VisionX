@@ -1,0 +1,12 @@
+# PRAMANA runtime (Python 3.10-3.12). CPU build of llama-cpp-python:
+#   pip install -r requirements.txt --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python>=0.3.36
+sentence-transformers>=3.0
+transformers>=4.44
+torch>=2.2
+rank-bm25==0.2.2
+numpy>=1.26
+pyyaml>=6.0
+indic-transliteration>=2.3
+huggingface-hub>=0.24
+gradio>=5.0

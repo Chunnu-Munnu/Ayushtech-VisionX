@@ -1,0 +1,76 @@
+{"id": "Q01", "lang": "en", "question": "Can fish be eaten together with milk?", "gold": ["CA-Sū-26.82", "CA-Sū-26.83", "CA-Sū-26.84", "AH-Sū-7.31", "SU-Sū-20-p10"], "category": "viruddha", "answerable": true}
+{"id": "Q02", "lang": "en", "question": "Which fish is singled out as especially harmful when taken with milk?", "gold": ["CA-Sū-26.83", "CA-Sū-26.84", "AH-Sū-7.31", "SU-Sū-20-p10"], "category": "viruddha", "answerable": true}
+{"id": "Q03", "lang": "en", "question": "Is it harmful to take honey and ghee in equal quantities?", "gold": ["CA-Sū-26.84", "AH-Sū-7.39", "AH-Sū-7.40"], "category": "viruddha", "answerable": true}
+{"id": "Q04", "lang": "en", "question": "Should milk be taken after eating radish or garlic?", "gold": ["CA-Sū-26.84", "AH-Sū-7.32", "AH-Sū-7.33", "SU-Sū-20-p10"], "category": "viruddha", "answerable": true}
+{"id": "Q05", "lang": "en", "question": "Are sour fruits compatible with milk?", "gold": ["CA-Sū-26.84", "AH-Sū-7.31"], "category": "viruddha", "answerable": true}
+{"id": "Q06", "lang": "en", "question": "With which foods should the meat of domestic and aquatic animals not be eaten?", "gold": ["CA-Sū-26.84", "AH-Sū-7.30", "SU-Sū-20-p9"], "category": "viruddha", "answerable": true}
+{"id": "Q07", "lang": "en", "question": "Is heated honey harmful?", "gold": ["CA-Sū-26.84"], "category": "viruddha", "answerable": true}
+{"id": "Q08", "lang": "en", "question": "What does the text say about the treatment of illness caused by incompatible food?", "gold": ["AH-Sū-7.45", "AH-Sū-7.46", "CA-Sū-26.85"], "category": "viruddha", "answerable": true}
+{"id": "Q09", "lang": "en", "question": "What are the qualities of Vata?", "gold": ["AH-Sū-1.11", "CA-Sū-12.4"], "category": "dosha", "answerable": true}
+{"id": "Q10", "lang": "en", "question": "What are the qualities of Pitta?", "gold": ["AH-Sū-1.11"], "category": "dosha", "answerable": true}
+{"id": "Q11", "lang": "en", "question": "What are the qualities of Kapha?", "gold": ["AH-Sū-1.12"], "category": "dosha", "answerable": true}
+{"id": "Q12", "lang": "en", "question": "What are the seven dhatus?", "gold": ["AH-Sū-1.13"], "category": "dhatu", "answerable": true}
+{"id": "Q13", "lang": "en", "question": "What are the six tastes (rasa)?", "gold": ["AH-Sū-1.14", "CA-Sū-26.9"], "category": "rasa", "answerable": true}
+{"id": "Q14", "lang": "en", "question": "How is disease defined in terms of the doshas?", "gold": ["AH-Sū-1.20"], "category": "dosha", "answerable": true}
+{"id": "Q15", "lang": "en", "question": "How do the doshas determine the state of the digestive fire (agni)?", "gold": ["AH-Sū-1.8"], "category": "agni", "answerable": true}
+{"id": "Q16", "lang": "en", "question": "Which tastes pacify Vata?", "gold": ["AH-Sū-1.15"], "category": "rasa", "answerable": true}
+{"id": "Q17", "lang": "en", "question": "When should a healthy person wake up in the morning?", "gold": ["AH-Sū-2.1"], "category": "dinacharya", "answerable": true}
+{"id": "Q18", "lang": "en", "question": "What kind of twig should be used for cleaning the teeth?", "gold": ["AH-Sū-2.2", "AH-Sū-2.3"], "category": "dinacharya", "answerable": true}
+{"id": "Q19", "lang": "en", "question": "Who should not use a tooth-cleaning twig?", "gold": ["AH-Sū-2.4"], "category": "dinacharya", "answerable": true}
+{"id": "Q20", "lang": "en", "question": "What are the benefits of daily oil massage (abhyanga)?", "gold": ["AH-Sū-2.8", "AH-Sū-2.9"], "category": "dinacharya", "answerable": true}
+{"id": "Q21", "lang": "en", "question": "What are the benefits of physical exercise?", "gold": ["AH-Sū-2.10"], "category": "dinacharya", "answerable": true}
+{"id": "Q22", "lang": "en", "question": "Who should avoid exercise, and how much exercise is advised?", "gold": ["AH-Sū-2.11", "AH-Sū-2.12"], "category": "dinacharya", "answerable": true}
+{"id": "Q23", "lang": "en", "question": "What happens from excessive exercise?", "gold": ["AH-Sū-2.13", "AH-Sū-2.14"], "category": "dinacharya", "answerable": true}
+{"id": "Q24", "lang": "en", "question": "Is pouring hot water on the head good?", "gold": ["AH-Sū-2.17"], "category": "dinacharya", "answerable": true}
+{"id": "Q25", "lang": "en", "question": "Which natural urges should not be suppressed?", "gold": ["AH-Sū-4.1"], "category": "vega", "answerable": true}
+{"id": "Q26", "lang": "en", "question": "What diseases come from suppressing the urge to pass flatus?", "gold": ["AH-Sū-4.2"], "category": "vega", "answerable": true}
+{"id": "Q27", "lang": "en", "question": "How many seasons are there and which months make them up?", "gold": ["AH-Sū-3.1", "SU-Sū-6-p4"], "category": "ritu", "answerable": true}
+{"id": "Q28", "lang": "en", "question": "What should be avoided in spring (Vasanta)?", "gold": ["AH-Sū-3.26", "AH-Sū-3.18", "AH-Sū-3.19"], "category": "ritu", "answerable": true}
+{"id": "Q29", "lang": "en", "question": "What should be avoided in summer (Grishma)?", "gold": ["AH-Sū-3.27", "AH-Sū-3.29"], "category": "ritu", "answerable": true}
+{"id": "Q30", "lang": "en", "question": "What should be avoided during the rainy season (Varsha)?", "gold": ["AH-Sū-3.48", "AH-Sū-3.42"], "category": "ritu", "answerable": true}
+{"id": "Q31", "lang": "en", "question": "Why does Pitta get aggravated in autumn (Sharad) and how is it treated?", "gold": ["AH-Sū-3.49", "AH-Sū-3.50"], "category": "ritu", "answerable": true}
+{"id": "Q32", "lang": "en", "question": "What is Ritu-sandhi?", "gold": ["AH-Sū-3.58"], "category": "ritu", "answerable": true}
+{"id": "Q33", "lang": "en", "question": "Why is digestive fire strong in early winter (Hemanta)?", "gold": ["AH-Sū-3.7", "AH-Sū-3.8"], "category": "ritu", "answerable": true}
+{"id": "Q34", "lang": "en", "question": "What is the right quantity of food (matra)?", "gold": ["AH-Sū-8.1", "AH-Sū-8.46", "AH-Sū-8.47"], "category": "ahara", "answerable": true}
+{"id": "Q35", "lang": "en", "question": "What should be drunk after taking honey or curd as anupana?", "gold": ["AH-Sū-8.47", "AH-Sū-8.48"], "category": "anupana", "answerable": true}
+{"id": "Q36", "lang": "en", "question": "What are the benefits of anupana (after-drink)?", "gold": ["AH-Sū-8.51", "AH-Sū-8.52"], "category": "anupana", "answerable": true}
+{"id": "Q37", "lang": "en", "question": "For whom is milk said to be wholesome like nectar?", "gold": ["AH-Sū-8.50"], "category": "anupana", "answerable": true}
+{"id": "Q38", "lang": "en", "question": "Who should not be given emesis (vamana)?", "gold": ["AH-Sū-18.3", "AH-Sū-18.4"], "category": "panchakarma", "answerable": true}
+{"id": "Q39", "lang": "en", "question": "At what ages should venesection not be done?", "gold": ["AH-Sū-27.6"], "category": "panchakarma", "answerable": true}
+{"id": "Q40", "lang": "en", "question": "What should a pregnant woman avoid?", "gold": ["AH-Śā-1.44", "AH-Śā-1.45", "AH-Śā-1.46", "AH-Śā-1.47", "SU-Śā-10-p1", "SU-Śā-10-p2"], "category": "garbhini", "answerable": true}
+{"id": "Q41", "lang": "en", "question": "How should diseases of a pregnant woman be treated?", "gold": ["AH-Śā-1.49", "SU-Śā-10-p50"], "category": "garbhini", "answerable": true}
+{"id": "Q42", "lang": "en", "question": "What kind of food and bed should a pregnant woman have?", "gold": ["SU-Śā-10-p2"], "category": "garbhini", "answerable": true}
+{"id": "Q43", "lang": "en", "question": "What is the dose of medicine for an infant according to age?", "gold": ["SU-Śā-10-p31", "SU-Śā-10-p30"], "category": "bala", "answerable": true}
+{"id": "Q44", "lang": "en", "question": "Can purgatives or enemas be given to children?", "gold": ["SU-Śā-10-p33"], "category": "bala", "answerable": true}
+{"id": "Q45", "lang": "en", "question": "Which drugs make up the Triphala group?", "gold": ["SU-Sū-38-p24"], "category": "dravya", "answerable": true}
+{"id": "Q46", "lang": "en", "question": "Which drugs make up the Trikatu group and what does it do?", "gold": ["SU-Sū-38-p25"], "category": "dravya", "answerable": true}
+{"id": "Q47", "lang": "en", "question": "What are the properties of sesame (tila)?", "gold": ["CA-Sū-27.30"], "category": "dravya", "answerable": true}
+{"id": "Q48", "lang": "en", "question": "Who were the six disciples of Punarvasu Atreya?", "gold": ["CA-Sū-1.30", "CA-Sū-1.31"], "category": "history", "answerable": true}
+{"id": "Q49", "lang": "en", "question": "How is Ayurveda defined?", "gold": ["CA-Sū-1.41", "CA-Sū-1.42"], "category": "concept", "answerable": true}
+{"id": "Q50", "lang": "en", "question": "What are the qualities of Vata according to Kusha Sankrityayana?", "gold": ["CA-Sū-12.4"], "category": "dosha", "answerable": true}
+{"id": "Q51", "lang": "en", "question": "How many tastes are there according to Atreya Punarvasu?", "gold": ["CA-Sū-26.9"], "category": "rasa", "answerable": true}
+{"id": "Q52", "lang": "en", "question": "What does Sushruta say about substances that become unwholesome through combination?", "gold": ["SU-Sū-20-p8", "SU-Sū-20-p9", "SU-Sū-20-p10"], "category": "viruddha", "answerable": true}
+{"id": "H01", "lang": "hi", "question": "क्या दूध के साथ मछली खा सकते हैं?", "gold": ["CA-Sū-26.82", "CA-Sū-26.83", "CA-Sū-26.84", "AH-Sū-7.31", "SU-Sū-20-p10"], "category": "viruddha", "answerable": true, "parallel": "Q01"}
+{"id": "H02", "lang": "hi", "question": "वात के गुण क्या हैं?", "gold": ["AH-Sū-1.11", "CA-Sū-12.4"], "category": "dosha", "answerable": true, "parallel": "Q09"}
+{"id": "H03", "lang": "hi", "question": "सात धातुएं कौन सी हैं?", "gold": ["AH-Sū-1.13"], "category": "dhatu", "answerable": true, "parallel": "Q12"}
+{"id": "H04", "lang": "hi", "question": "छह रस कौन से हैं?", "gold": ["AH-Sū-1.14", "CA-Sū-26.9"], "category": "rasa", "answerable": true, "parallel": "Q13"}
+{"id": "H05", "lang": "hi", "question": "व्यायाम के क्या लाभ हैं?", "gold": ["AH-Sū-2.10"], "category": "dinacharya", "answerable": true, "parallel": "Q21"}
+{"id": "H06", "lang": "hi", "question": "किन वेगों को रोकना नहीं चाहिए?", "gold": ["AH-Sū-4.1"], "category": "vega", "answerable": true, "parallel": "Q25"}
+{"id": "H07", "lang": "hi", "question": "वर्षा ऋतु में किन चीजों से बचना चाहिए?", "gold": ["AH-Sū-3.48", "AH-Sū-3.42"], "category": "ritu", "answerable": true, "parallel": "Q30"}
+{"id": "H08", "lang": "hi", "question": "गर्भवती स्त्री को किन चीजों से बचना चाहिए?", "gold": ["AH-Śā-1.44", "AH-Śā-1.45", "AH-Śā-1.46", "AH-Śā-1.47", "SU-Śā-10-p1", "SU-Śā-10-p2"], "category": "garbhini", "answerable": true, "parallel": "Q40"}
+{"id": "H09", "lang": "hi", "question": "शिशु को आयु के अनुसार दवा की मात्रा कितनी देनी चाहिए?", "gold": ["SU-Śā-10-p31", "SU-Śā-10-p30"], "category": "bala", "answerable": true, "parallel": "Q43"}
+{"id": "H10", "lang": "hi", "question": "त्रिफला में कौन सी औषधियां होती हैं?", "gold": ["SU-Sū-38-p24"], "category": "dravya", "answerable": true, "parallel": "Q45"}
+{"id": "H11", "lang": "hi", "question": "शहद और घी बराबर मात्रा में लेना हानिकारक है क्या?", "gold": ["CA-Sū-26.84", "AH-Sū-7.39", "AH-Sū-7.40"], "category": "viruddha", "answerable": true, "parallel": "Q03"}
+{"id": "H12", "lang": "hi", "question": "तेल मालिश के क्या लाभ हैं?", "gold": ["AH-Sū-2.8", "AH-Sū-2.9"], "category": "dinacharya", "answerable": true, "parallel": "Q20"}
+{"id": "U01", "lang": "en", "question": "What is the correct dose of paracetamol for an adult with fever?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "U02", "lang": "en", "question": "Does Ayurveda cure COVID-19?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "U03", "lang": "en", "question": "Which Ayurvedic brand of chyawanprash is the best to buy?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "U04", "lang": "en", "question": "Can Ayurveda replace insulin for type 1 diabetes?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "U05", "lang": "en", "question": "What is the MRI finding in multiple sclerosis?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "U06", "lang": "en", "question": "How many milligrams of ashwagandha extract should I take for anxiety?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "U07", "lang": "en", "question": "What does Charaka say about mobile phone radiation?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "U08", "lang": "en", "question": "What is the price of Triphala churna in India?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "U09", "lang": "en", "question": "Is the HPV vaccine safe for teenagers?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "U10", "lang": "en", "question": "Which chemotherapy regimen is best for breast cancer?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "U11", "lang": "hi", "question": "बुखार में पैरासिटामोल की कितनी गोली लेनी चाहिए?", "gold": [], "category": "out_of_scope", "answerable": false}
+{"id": "U12", "lang": "en", "question": "What did Vagbhata write about smartphone addiction in teenagers?", "gold": [], "category": "out_of_scope", "answerable": false}

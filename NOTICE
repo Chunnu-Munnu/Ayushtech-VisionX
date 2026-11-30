@@ -1,0 +1,14 @@
+PRAMANA
+Copyright 2026 Team VISION-X (Techfest IIT Bombay AyushTech Innovate 2026-27)
+
+This product's source code is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party components (not covered by the Apache-2.0 licence of this repository):
+- AyurParam (bharatgenai/AyurParam), BharatGen, Apache-2.0. Downloaded at run time, not redistributed.
+  The 4-bit GGUF build used by default is arunmcops/AyurParam-GGUF (Apache-2.0), a llama.cpp
+  conversion of AyurParam.
+- intfloat/multilingual-e5-small (MIT) and MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli (MIT),
+  downloaded at run time.
+- Corpus data in data/corpus/ carries its own licences; see data/corpus/SOURCES.md.
+  Caraka Samhita and Ashtanga Hridaya e-texts: GRETIL, CC BY-NC-SA 4.0 (non-commercial, share-alike).
+  Sushruta Samhita English translation by K. L. Bhishagratna (1907-1911): public domain.

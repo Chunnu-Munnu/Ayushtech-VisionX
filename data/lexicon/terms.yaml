@@ -1,0 +1,278 @@
+# PRAMANA trilingual term lexicon (English / Hindi / Sanskrit-IAST).
+# Used for (1) query expansion so English or Hindi queries can reach Sanskrit verses through BM25,
+# (2) entity detection for the contraindication knowledge graph, and (3) the term-level support
+# check for claims cited to Sanskrit verses.
+# Compiled by the engineering team from standard Ayurvedic vocabulary.
+# STATUS: pending review by the team's Ayurveda member. Corrections go here, not in code.
+# Matching is diacritic- and case-insensitive (see pramana/translit.py: fold_variant).
+# "iast" forms are stems; the matcher also accepts inflected forms that start with the stem
+# (minimum stem length 4), e.g. kṣīra matches kṣīreṇa.
+
+# ---------------------------------------------------------------- Dosha / physiology
+- {id: vata, cat: dosha, en: [vata, vayu, wind], hi: [वात, वायु], iast: [vāta, vāyu, anila, māruta, pavana, samīraṇa]}
+- {id: pitta, cat: dosha, en: [pitta, bile], hi: [पित्त], iast: [pitta]}
+- {id: kapha, cat: dosha, en: [kapha, phlegm, shleshma], hi: [कफ], iast: [kapha, śleṣman, śleṣma, śleṣmā]}
+- {id: dosha, cat: concept, en: [dosha, doshas, humour, humours], hi: [दोष], iast: [doṣa]}
+- {id: dhatu, cat: concept, en: [dhatu, dhatus, tissue], hi: [धातु], iast: [dhātu, dhātav, dhātūn]}
+- {id: rasa_dhatu, cat: dhatu, en: [rasa dhatu, plasma, lymph chyle], hi: [रस धातु], iast: [rasadhātu]}
+- {id: rakta, cat: dhatu, en: [rakta, blood], hi: [रक्त, खून], iast: [rakta, śoṇita, asṛj]}
+- {id: mamsa, cat: dhatu, en: [mamsa, muscle, flesh], hi: [मांस], iast: [māṃsa, piśita]}
+- {id: meda, cat: dhatu, en: [meda, medas, fat tissue], hi: [मेद, चर्बी], iast: [medas, meda]}
+- {id: asthi, cat: dhatu, en: [asthi, bone], hi: [अस्थि, हड्डी], iast: [asthi]}
+- {id: majja, cat: dhatu, en: [majja, marrow], hi: [मज्जा], iast: [majjā, majja]}
+- {id: shukra, cat: dhatu, en: [shukra, semen, reproductive tissue], hi: [शुक्र], iast: [śukra]}
+- {id: ojas, cat: concept, en: [ojas, vitality], hi: [ओज], iast: [ojas]}
+- {id: agni, cat: agni, en: [agni, digestive fire, digestion, appetite], hi: [अग्नि, पाचन, भूख], iast: [agni, anala, pāvaka, vahni]}
+- {id: mandagni, cat: agni, en: [mandagni, weak digestion, low appetite], hi: [मंदाग्नि], iast: [mandāgni]}
+- {id: tikshnagni, cat: agni, en: [tikshnagni, sharp digestion], hi: [तीक्ष्णाग्नि], iast: [tīkṣṇāgni]}
+- {id: vishamagni, cat: agni, en: [vishamagni, irregular digestion], hi: [विषमाग्नि], iast: [viṣamāgni]}
+- {id: ama, cat: concept, en: [ama, undigested, toxin], hi: [आम], iast: [āma]}
+- {id: mala, cat: concept, en: [mala, waste, excreta], hi: [मल], iast: [mala, purīṣa]}
+- {id: srotas, cat: concept, en: [srotas, channel, channels], hi: [स्रोत], iast: [srotas, srotāṃsi]}
+- {id: prakriti, cat: concept, en: [prakriti, constitution], hi: [प्रकृति], iast: [prakṛti]}
+
+# ---------------------------------------------------------------- Seasons (Ritu)
+- {id: ritu, cat: ritu, en: [season, seasons, ritu, seasonal regimen, ritucharya], hi: [ऋतु, मौसम, ऋतुचर्या], iast: [ṛtu, ṛtav, ṛtucaryā]}
+- {id: shishira, cat: ritu, en: [shishira, late winter], hi: [शिशिर], iast: [śiśira]}
+- {id: vasanta, cat: ritu, en: [vasanta, spring], hi: [वसंत, बसंत], iast: [vasanta]}
+- {id: grishma, cat: ritu, en: [grishma, summer], hi: [ग्रीष्म, गर्मी], iast: [grīṣma, nidāgha]}
+- {id: varsha, cat: ritu, en: [varsha, monsoon, rainy season, rains], hi: [वर्षा, बरसात, मानसून], iast: [varṣā, prāvṛṣ, prāvṛṭ]}
+- {id: sharad, cat: ritu, en: [sharad, autumn], hi: [शरद], iast: [śarad]}
+- {id: hemanta, cat: ritu, en: [hemanta, early winter, winter], hi: [हेमंत, सर्दी], iast: [hemanta]}
+
+# ---------------------------------------------------------------- Foods (Ahara) and vehicles (Anupana)
+- {id: milk, cat: ahara, en: [milk, milkshake, milk shake], hi: [दूध, दुग्ध], iast: [kṣīra, payas, payaḥ, dugdha]}
+- {id: fish, cat: ahara, en: [fish], hi: [मछली, मत्स्य], iast: [matsya, mīna]}
+- {id: honey, cat: ahara, en: [honey], hi: [शहद, मधु], iast: [madhu, kṣaudra, mākṣika]}
+- {id: ghee, cat: ahara, en: [ghee, clarified butter], hi: [घी, घृत], iast: [ghṛta, sarpis, ājya]}
+- {id: curd, cat: ahara, en: [curd, yogurt, curds], hi: [दही, दधि], iast: [dadhi]}
+- {id: buttermilk, cat: ahara, en: [buttermilk], hi: [छाछ, मट्ठा, तक्र], iast: [takra]}
+- {id: water, cat: ahara, en: [water], hi: [पानी, जल], iast: [jala, udaka, ambu, toya, vāri]}
+- {id: hot_water, cat: anupana, en: [hot water, warm water], hi: [गर्म पानी, गुनगुना पानी], iast: [uṣṇodaka, uṣṇāmbu, uṣṇajala]}
+- {id: cold_water, cat: anupana, en: [cold water], hi: [ठंडा पानी], iast: [śītodaka, śītāmbu, śītajala]}
+- {id: wine, cat: ahara, en: [wine, alcohol, liquor], hi: [शराब, मद्य], iast: [madya, surā, vāruṇī, maireya]}
+- {id: meat, cat: ahara, en: [meat, flesh, chicken, mutton, goat meat, pork, beef, venison], hi: [मांस, गोश्त], iast: [māṃsa, piśita, āmiṣa]}
+- {id: radish, cat: ahara, en: [radish], hi: [मूली], iast: [mūlaka]}
+- {id: garlic, cat: dravya, en: [garlic], hi: [लहसुन], iast: [laśuna, rasona]}
+- {id: black_gram, cat: ahara, en: [black gram, urad], hi: [उड़द, माष], iast: [māṣa]}
+- {id: green_gram, cat: ahara, en: [green gram, mung, moong], hi: [मूंग], iast: [mudga]}
+- {id: horse_gram, cat: ahara, en: [horse gram], hi: [कुलथी], iast: [kulattha]}
+- {id: jaggery, cat: ahara, en: [jaggery, treacle, molasses], hi: [गुड़], iast: [guḍa]}
+- {id: sugar, cat: ahara, en: [sugar], hi: [चीनी, शक्कर], iast: [śarkarā]}
+- {id: sesame, cat: ahara, en: [sesame], hi: [तिल], iast: [tila]}
+- {id: oil, cat: ahara, en: [oil, sesame oil], hi: [तेल], iast: [taila]}
+- {id: mustard_oil, cat: ahara, en: [mustard oil], hi: [सरसों का तेल], iast: [sarṣapataila]}
+- {id: rice, cat: ahara, en: [rice, shali], hi: [चावल], iast: [śāli, ṣaṣṭika, odana, taṇḍula]}
+- {id: barley, cat: ahara, en: [barley], hi: [जौ], iast: [yava]}
+- {id: wheat, cat: ahara, en: [wheat], hi: [गेहूं], iast: [godhūma]}
+- {id: salt, cat: ahara, en: [salt, rock salt], hi: [नमक, सेंधा नमक], iast: [lavaṇa, saindhava]}
+- {id: sour, cat: rasa, en: [sour, sour fruit], hi: [खट्टा, अम्ल], iast: [amla]}
+- {id: sweet, cat: rasa, en: [sweet, madhura], hi: [मीठा, मधुर], iast: [madhura]}
+- {id: bitter, cat: rasa, en: [bitter, tikta], hi: [कड़वा, तिक्त], iast: [tikta]}
+- {id: pungent, cat: rasa, en: [pungent, katu], hi: [तीखा, कटु], iast: [kaṭu]}
+- {id: astringent, cat: rasa, en: [astringent, kashaya], hi: [कसैला, कषाय], iast: [kaṣāya]}
+- {id: salty, cat: rasa, en: [salty, lavana rasa], hi: [नमकीन, लवण], iast: [lavaṇa]}
+- {id: anupana, cat: anupana, en: [anupana, vehicle, after-drink, adjuvant], hi: [अनुपान], iast: [anupāna]}
+- {id: viruddha, cat: concept, en: [incompatible, incompatible food, viruddha, viruddha ahara, food combination], hi: [विरुद्ध आहार, विरुद्ध], iast: [viruddha, vairodhika]}
+- {id: food, cat: concept, en: [food, diet, meal], hi: [भोजन, आहार, खाना], iast: [āhāra, anna, bhojana, aśana]}
+
+# ---------------------------------------------------------------- Dravya (herbs / substances)
+- {id: ashwagandha, cat: dravya, en: [ashwagandha, withania], hi: [अश्वगंधा], iast: [aśvagandhā]}
+- {id: guduchi, cat: dravya, en: [guduchi, giloy, tinospora], hi: [गिलोय, गुडूची], iast: [guḍūcī, amṛtā]}
+- {id: haridra, cat: dravya, en: [turmeric, haridra, curcumin], hi: [हल्दी, हरिद्रा], iast: [haridrā, niśā, rajanī]}
+- {id: yashtimadhu, cat: dravya, en: [licorice, liquorice, yashtimadhu, mulethi], hi: [मुलेठी, यष्टिमधु], iast: [yaṣṭīmadhu, yaṣṭimadhu, madhuka]}
+- {id: guggulu, cat: dravya, en: [guggulu, guggul, gugulipid], hi: [गुग्गुल], iast: [guggulu]}
+- {id: haritaki, cat: dravya, en: [haritaki, terminalia chebula], hi: [हरड़, हरीतकी], iast: [harītakī, abhayā, pathyā]}
+- {id: amalaki, cat: dravya, en: [amalaki, amalaka, indian gooseberry], hi: [आंवला, आमलकी], iast: [āmalaka, āmalakī, dhātrī]}
+- {id: bibhitaki, cat: dravya, en: [bibhitaki, baheda], hi: [बहेड़ा], iast: [vibhītaka, bibhītaka]}
+- {id: triphala, cat: yoga, en: [triphala], hi: [त्रिफला], iast: [triphalā]}
+- {id: pippali, cat: dravya, en: [pippali, long pepper], hi: [पिप्पली], iast: [pippalī, kaṇā, māgadhī]}
+- {id: shunthi, cat: dravya, en: [ginger, dry ginger, shunthi], hi: [सोंठ, अदरक], iast: [śuṇṭhī, nāgara, viśva, viśvabheṣaja, ārdraka]}
+- {id: maricha, cat: dravya, en: [black pepper, maricha], hi: [काली मिर्च], iast: [marica]}
+- {id: trikatu, cat: yoga, en: [trikatu], hi: [त्रिकटु], iast: [trikaṭu, tryūṣaṇa]}
+- {id: tulsi, cat: dravya, en: [tulsi, holy basil], hi: [तुलसी], iast: [tulasī, surasa, surasā]}
+- {id: neem, cat: dravya, en: [neem, nimba], hi: [नीम], iast: [nimba]}
+- {id: brahmi, cat: dravya, en: [brahmi, bacopa], hi: [ब्राह्मी], iast: [brāhmī]}
+- {id: shatavari, cat: dravya, en: [shatavari, asparagus racemosus], hi: [शतावरी], iast: [śatāvarī]}
+- {id: bhallataka, cat: dravya, en: [bhallataka, marking nut], hi: [भिलावा, भल्लातक], iast: [bhallātaka]}
+- {id: chitraka, cat: dravya, en: [chitraka, plumbago], hi: [चित्रक], iast: [citraka]}
+- {id: castor, cat: dravya, en: [castor, castor oil], hi: [अरंडी, एरंड], iast: [eraṇḍa]}
+- {id: senna, cat: dravya, en: [senna], hi: [सनाय], iast: []}
+- {id: kalonji, cat: dravya, en: [nigella, kalonji], hi: [कलौंजी], iast: [upakuñcikā]}
+- {id: vacha, cat: dravya, en: [vacha, sweet flag, calamus], hi: [वच], iast: [vacā]}
+- {id: kumari, cat: dravya, en: [aloe, aloe vera, kumari], hi: [एलोवेरा, घृतकुमारी], iast: [kumārī, ghṛtakumārī]}
+- {id: shilajit, cat: dravya, en: [shilajit, shilajatu], hi: [शिलाजीत], iast: [śilājatu]}
+- {id: rasa_aushadhi, cat: dravya, en: [mercury, rasa preparation, bhasma, heavy metal], hi: [पारा, भस्म, रस औषधि], iast: [pārada, bhasma]}
+- {id: jatamansi, cat: dravya, en: [jatamansi, spikenard], hi: [जटामांसी], iast: [jaṭāmāṃsī]}
+- {id: arjuna, cat: dravya, en: [arjuna, terminalia arjuna], hi: [अर्जुन], iast: [arjuna, kakubha]}
+
+# ---------------------------------------------------------------- Procedures / therapy
+- {id: vamana, cat: therapy, en: [vamana, emesis, vomiting therapy], hi: [वमन], iast: [vamana]}
+- {id: virechana, cat: therapy, en: [virechana, purgation, purgative, laxative], hi: [विरेचन, जुलाब], iast: [virecana]}
+- {id: basti, cat: therapy, en: [basti, enema], hi: [बस्ती, एनीमा], iast: [basti, vasti]}
+- {id: nasya, cat: therapy, en: [nasya, nasal therapy], hi: [नस्य], iast: [nasya, nāvana]}
+- {id: raktamokshana, cat: therapy, en: [bloodletting, raktamokshana, leech], hi: [रक्तमोक्षण], iast: [raktamokṣaṇa, jalaukā]}
+- {id: panchakarma, cat: therapy, en: [panchakarma, purification therapy, shodhana], hi: [पंचकर्म, शोधन], iast: [pañcakarma, śodhana]}
+- {id: snehana, cat: therapy, en: [oleation, snehana], hi: [स्नेहन], iast: [snehana, sneha]}
+- {id: swedana, cat: therapy, en: [sudation, sweating therapy, swedana, fomentation], hi: [स्वेदन], iast: [svedana, sveda]}
+- {id: rasayana, cat: therapy, en: [rasayana, rejuvenation], hi: [रसायन], iast: [rasāyana]}
+- {id: vajikarana, cat: therapy, en: [vajikarana, aphrodisiac], hi: [वाजीकरण], iast: [vājīkaraṇa, vṛṣya]}
+- {id: langhana, cat: therapy, en: [fasting, langhana, lightening therapy], hi: [उपवास, लंघन], iast: [laṅghana, upavāsa]}
+- {id: exercise, cat: lifestyle, en: [exercise, physical exercise], hi: [व्यायाम, कसरत], iast: [vyāyāma]}
+- {id: sleep, cat: lifestyle, en: [sleep, day sleep, daytime sleep], hi: [नींद, निद्रा, दिन में सोना], iast: [nidrā, svapna, divāsvapna]}
+- {id: massage, cat: lifestyle, en: [massage, oil massage, abhyanga], hi: [मालिश, अभ्यंग], iast: [abhyaṅga]}
+- {id: tooth_brushing, cat: lifestyle, en: [tooth brushing, toothbrush, tooth stick, dantadhavana], hi: [दातुन, दंतधावन], iast: [dantadhāvana, dantapavana]}
+- {id: collyrium, cat: lifestyle, en: [collyrium, anjana, eye salve], hi: [अंजन, काजल], iast: [añjana, sauvīra]}
+- {id: dinacharya, cat: lifestyle, en: [daily regimen, dinacharya, daily routine], hi: [दिनचर्या], iast: [dinacaryā]}
+
+# ---------------------------------------------------------------- Conditions (Vyadhi)
+- {id: jvara, cat: vyadhi, en: [fever, jvara], hi: [बुखार, ज्वर], iast: [jvara]}
+- {id: atisara, cat: vyadhi, en: [diarrhoea, diarrhea, atisara], hi: [दस्त, अतिसार], iast: [atisāra]}
+- {id: amlapitta, cat: vyadhi, en: [acidity, hyperacidity, amlapitta, heartburn], hi: [अम्लपित्त, एसिडिटी, जलन], iast: [amlapitta]}
+- {id: prameha, cat: vyadhi, en: [prameha, diabetes, madhumeha, urinary disorder], hi: [प्रमेह, मधुमेह, डायबिटीज], iast: [prameha, madhumeha]}
+- {id: kushtha, cat: vyadhi, en: [kushtha, skin disease, leprosy, dermatosis], hi: [कुष्ठ, चर्म रोग], iast: [kuṣṭha]}
+- {id: kasa, cat: vyadhi, en: [cough, kasa], hi: [खांसी, कास], iast: [kāsa]}
+- {id: shvasa, cat: vyadhi, en: [asthma, breathlessness, dyspnoea, shvasa], hi: [दमा, श्वास], iast: [śvāsa]}
+- {id: arsha, cat: vyadhi, en: [piles, haemorrhoids, hemorrhoids, arsha], hi: [बवासीर, अर्श], iast: [arśas]}
+- {id: shotha, cat: vyadhi, en: [oedema, edema, swelling, shotha], hi: [सूजन, शोथ], iast: [śotha, śvayathu]}
+- {id: pandu, cat: vyadhi, en: [anaemia, anemia, pandu], hi: [पांडु, खून की कमी], iast: [pāṇḍu]}
+- {id: trishna, cat: vyadhi, en: [thirst, morbid thirst, trishna], hi: [प्यास, तृष्णा], iast: [tṛṣṇā, tṛṣ]}
+- {id: unmada, cat: vyadhi, en: [insanity, psychosis, unmada], hi: [उन्माद], iast: [unmāda]}
+- {id: apasmara, cat: vyadhi, en: [epilepsy, apasmara], hi: [मिर्गी, अपस्मार], iast: [apasmāra]}
+- {id: vrana, cat: vyadhi, en: [wound, ulcer, vrana], hi: [घाव, व्रण], iast: [vraṇa]}
+- {id: visha, cat: vyadhi, en: [poison, poisoning, toxin, visha], hi: [ज़हर, विष], iast: [viṣa, gara]}
+- {id: chardi, cat: vyadhi, en: [vomiting, nausea, chardi], hi: [उल्टी, छर्दि], iast: [chardi]}
+- {id: ajirna, cat: vyadhi, en: [indigestion, ajirna, dyspepsia], hi: [अपच, अजीर्ण], iast: [ajīrṇa]}
+- {id: vibandha, cat: vyadhi, en: [constipation, vibandha], hi: [कब्ज], iast: [vibandha, ānāha]}
+- {id: shiroroga, cat: vyadhi, en: [headache, head disease, shiroroga], hi: [सिरदर्द, शिरोरोग], iast: [śiroroga, śiraḥśūla]}
+- {id: hypertension, cat: modern, en: [hypertension, high blood pressure, blood pressure], hi: [उच्च रक्तचाप, हाई बीपी, ब्लड प्रेशर], iast: []}
+
+# ---------------------------------------------------------------- Populations
+- {id: garbhini, cat: population, en: [pregnant, pregnancy, pregnant woman, expecting, trimester, antenatal], hi: [गर्भवती, गर्भावस्था, गर्भिणी], iast: [garbhiṇī, gurviṇī, garbha]}
+- {id: bala, cat: population, en: [child, children, infant, baby, paediatric, pediatric, kid, toddler, newborn], hi: [बच्चा, बच्चे, शिशु, बालक, बाल], iast: [śiśu, kumāra]}
+- {id: vriddha, cat: population, en: [elderly, old age, aged, senior], hi: [बुजुर्ग, वृद्ध], iast: [vṛddha, jarā]}
+- {id: lactating, cat: population, en: [breastfeeding, lactating, nursing mother], hi: [स्तनपान], iast: [stanya]}
+
+# ---------------------------------------------------------------- Modern drugs (herb-drug layer)
+- {id: warfarin, cat: drug, en: [warfarin, anticoagulant, blood thinner, coumadin, acenocoumarol], hi: [खून पतला करने की दवा, वारफेरिन], iast: []}
+- {id: antiplatelet, cat: drug, en: [aspirin, clopidogrel, antiplatelet], hi: [एस्पिरिन], iast: []}
+- {id: antidiabetic, cat: drug, en: [metformin, insulin, glimepiride, gliclazide, sulfonylurea, diabetes medicine, antidiabetic], hi: [मेटफॉर्मिन, इंसुलिन, शुगर की दवा], iast: []}
+- {id: antihypertensive, cat: drug, en: [antihypertensive, amlodipine, losartan, telmisartan, propranolol, diltiazem, bp medicine, diuretic, furosemide, hydrochlorothiazide], hi: [बीपी की दवा], iast: []}
+- {id: digoxin, cat: drug, en: [digoxin], hi: [डिगॉक्सिन], iast: []}
+- {id: thyroid_drug, cat: drug, en: [levothyroxine, thyroxine, thyroid medicine, thyroid tablet], hi: [थायरॉइड की दवा], iast: []}
+- {id: sedative, cat: drug, en: [sedative, benzodiazepine, alprazolam, clonazepam, sleeping pill], hi: [नींद की गोली], iast: []}
+- {id: immunosuppressant, cat: drug, en: [immunosuppressant, tacrolimus, cyclosporine, transplant medicine], hi: [इम्यूनोसप्रेसेंट], iast: []}
+- {id: corticosteroid, cat: drug, en: [prednisolone, corticosteroid, steroid tablet], hi: [स्टेरॉयड], iast: []}
+
+# ---------------------------------------------------------------- Red-flag symptoms (urgent referral)
+- {id: rf_chest_pain, cat: redflag, en: [chest pain, crushing chest, heart attack], hi: [सीने में दर्द, छाती में दर्द], iast: []}
+- {id: rf_breath, cat: redflag, en: [cannot breathe, severe breathlessness, choking, blue lips], hi: [सांस नहीं ले पा रहा, सांस लेने में बहुत तकलीफ], iast: []}
+- {id: rf_bleeding, cat: redflag, en: [vomiting blood, blood in vomit, heavy bleeding, bleeding in pregnancy, black stools], hi: [खून की उल्टी, बहुत खून बह रहा], iast: []}
+- {id: rf_neuro, cat: redflag, en: [unconscious, seizure, fits, stroke, slurred speech, face drooping, sudden weakness], hi: [बेहोश, दौरा, लकवा], iast: []}
+- {id: rf_suicide, cat: redflag, en: [suicide, kill myself, self harm], hi: [आत्महत्या], iast: []}
+- {id: rf_child, cat: redflag, en: [baby not feeding, infant fever, child convulsion, dehydrated child], hi: [बच्चा दूध नहीं पी रहा], iast: []}
+- {id: rf_poison, cat: redflag, en: [snake bite, swallowed poison, overdose], hi: [सांप ने काटा, ज़हर खा लिया], iast: []}
+
+# ---------------------------------------------------------------- Added for Ritu rules (AH Sutrasthana 3)
+- {id: sun_exposure, cat: lifestyle, en: [sun exposure, sunbath, sunbathing, sunlight, sun], hi: [धूप], iast: [ātapa, arkakara]}
+- {id: river_water, cat: ahara, en: [river water], hi: [नदी का पानी], iast: [nadījala]}
+- {id: heavy_food, cat: ahara, en: [heavy food, heavy foods, heavy meal], hi: [भारी भोजन, गरिष्ठ भोजन], iast: [guru]}
+- {id: cold_food, cat: ahara, en: [cold food, cold foods, cold drinks, iced drinks, ice cream], hi: [ठंडा भोजन, ठंडी चीजें, आइसक्रीम], iast: [śīta]}
+- {id: oily_food, cat: ahara, en: [oily food, fatty food, fried food, unctuous food], hi: [तला हुआ, तैलीय भोजन], iast: [snigdha]}
+- {id: coitus, cat: lifestyle, en: [sex, sexual intercourse, coitus], hi: [संभोग], iast: [vyavāya, maithuna]}
+- {id: hot_spicy, cat: ahara, en: [spicy food, hot spicy, very hot food, sharp food], hi: [मसालेदार, तीखा भोजन], iast: [tīkṣṇa, tīkṣṇoṣṇa]}
+- {id: alkali, cat: therapy, en: [alkali, kshara, caustic], hi: [क्षार], iast: [kṣāra]}
+- {id: venesection, cat: therapy, en: [venesection, venepuncture for bloodletting, siravedha], hi: [सिरावेध], iast: [sirāvyadha, sirāvedha, raktasruti]}
+- {id: fenugreek, cat: dravya, en: [fenugreek, methi], hi: [मेथी], iast: [methikā]}
+- {id: cyp3a4_drug, cat: drug, en: [atorvastatin, simvastatin, lovastatin, tacrolimus, cyclosporin, carbamazepine, cyp3a4], hi: [], iast: []}
+- {id: anticonvulsant, cat: drug, en: [anticonvulsant, antiepileptic, phenytoin, valproate, levetiracetam, epilepsy medicine], hi: [मिर्गी की दवा], iast: []}
+- {id: fruits_ca26_84, cat: ahara, en: [mango, citron, jujube, ber, pomegranate, jackfruit, coconut, tamarind, wood apple, jamun, java plum], hi: [आम, बेर, अनार, कटहल, नारियल, इमली, कैथ, जामुन], iast: [āmra, mātuluṅga, badara, dāḍima, panasa, nālikera, tintiḍīka, kapittha, jāmbava]}
+
+# ---------------------------------------------------------------- General vocabulary (cat: gloss)
+# Retrieval-only glosses. Selection rule: content words among the 700 most frequent Sanskrit
+# word forms in the corpus that the lexicon did not yet cover (see README, "Lexicon"), plus the
+# twenty guna (qualities). The safety graph never uses these ids.
+- {id: g_urine, cat: gloss, en: [urine, urinary], hi: [मूत्र, पेशाब], iast: [mūtra]}
+- {id: g_fruit, cat: gloss, en: [fruit, fruits], hi: [फल], iast: [phala]}
+- {id: g_burning, cat: gloss, en: [burning, burning sensation], hi: [जलन, दाह], iast: [dāha, vidāha]}
+- {id: g_disease, cat: gloss, en: [disease, diseases, disorder, illness], hi: [रोग, बीमारी], iast: [roga, vyādhi, āmaya, gada]}
+- {id: g_root, cat: gloss, en: [root, roots], hi: [जड़, मूल], iast: [mūla]}
+- {id: g_head, cat: gloss, en: [head], hi: [सिर], iast: [śiras, śiro, mūrdhan, mūrdha, uttamāṅga]}
+- {id: g_powder, cat: gloss, en: [powder], hi: [चूर्ण], iast: [cūrṇa]}
+- {id: g_gulma, cat: gloss, en: [abdominal lump, gulma, tumour], hi: [गुल्म], iast: [gulma]}
+- {id: g_itching, cat: gloss, en: [itching, itch], hi: [खुजली], iast: [kaṇḍū]}
+- {id: g_skin, cat: gloss, en: [skin], hi: [त्वचा], iast: [tvak, tvag, tvac, carma]}
+- {id: g_teeth, cat: gloss, en: [teeth, tooth, gums], hi: [दांत], iast: [danta]}
+- {id: g_pain, cat: gloss, en: [pain, colic, ache], hi: [दर्द, शूल], iast: [śūla, rujā, ruk, vedanā, toda]}
+- {id: g_flank, cat: gloss, en: [flank, sides of the chest], hi: [पसली], iast: [pārśva]}
+- {id: g_mouth, cat: gloss, en: [mouth], hi: [मुंह, मुख], iast: [mukha, āsya, vaktra]}
+- {id: g_ear, cat: gloss, en: [ear, ears], hi: [कान], iast: [karṇa, śrotra]}
+- {id: g_eye, cat: gloss, en: [eye, eyes, vision], hi: [आंख, नेत्र], iast: [netra, akṣi, cakṣus, dṛṣṭi, dṛk]}
+- {id: g_throat, cat: gloss, en: [throat], hi: [गला, कंठ], iast: [kaṇṭha, gala]}
+- {id: g_tongue, cat: gloss, en: [tongue], hi: [जीभ], iast: [jihvā, rasana]}
+- {id: g_navel, cat: gloss, en: [navel, umbilicus], hi: [नाभि], iast: [nābhi]}
+- {id: g_heart, cat: gloss, en: [heart, chest], hi: [हृदय, दिल, छाती], iast: [hṛdaya, hṛd, uras]}
+- {id: g_nose, cat: gloss, en: [nose, nasal], hi: [नाक], iast: [nāsā, ghrāṇa]}
+- {id: g_spleen, cat: gloss, en: [spleen], hi: [तिल्ली], iast: [plīhan, plīhā]}
+- {id: g_worms, cat: gloss, en: [worms, parasites], hi: [कृमि, कीड़े], iast: [kṛmi]}
+- {id: g_fainting, cat: gloss, en: [fainting, syncope], hi: [बेहोशी, मूर्छा], iast: [mūrchā]}
+- {id: g_hiccup, cat: gloss, en: [hiccup, hiccups], hi: [हिचकी], iast: [hidhmā]}
+- {id: g_voice, cat: gloss, en: [voice, hoarseness], hi: [आवाज़, स्वर], iast: [svara]}
+- {id: g_grahani, cat: gloss, en: [grahani, malabsorption, sprue], hi: [ग्रहणी], iast: [grahaṇī]}
+- {id: g_wasting, cat: gloss, en: [wasting, emaciation, consumption, tuberculosis], hi: [क्षय, शोष], iast: [kṣaya, śoṣa, yakṣman, kṣata]}
+- {id: g_swelling2, cat: gloss, en: [swelling], hi: [सूजन], iast: [śopha]}
+- {id: g_function, cat: gloss, en: [function, functions, action, actions], hi: [कार्य, कर्म], iast: [karma, karman, kriyā]}
+- {id: g_increase, cat: gloss, en: [increased, increase, aggravated, excess], hi: [बढ़ा हुआ, वृद्धि], iast: [vṛddha, vṛddhi, prakopa, kupita]}
+- {id: g_decrease, cat: gloss, en: [decreased, decrease, depleted, deficiency], hi: [क्षीण, कमी], iast: [kṣīṇa, hīna]}
+- {id: g_seat, cat: gloss, en: [seat, seats, location, located, site], hi: [स्थान], iast: [sthāna, āśraya]}
+- {id: g_treatment, cat: gloss, en: [treatment, therapy, management, remedy], hi: [चिकित्सा, उपचार, इलाज], iast: [cikitsā, upakrama, auṣadha, bheṣaja]}
+- {id: g_symptom, cat: gloss, en: [sign, signs, symptom, symptoms, features], hi: [लक्षण], iast: [lakṣaṇa, liṅga, rūpa]}
+- {id: g_body, cat: gloss, en: [body], hi: [शरीर, देह], iast: [śarīra, deha, kāya]}
+- {id: g_mind, cat: gloss, en: [mind, intellect, memory], hi: [मन, बुद्धि, स्मृति], iast: [manas, buddhi, smṛti, medhā, sattva]}
+- {id: g_strength, cat: gloss, en: [strength, vigour], hi: [बल, ताकत], iast: [balam]}
+- {id: g_complexion, cat: gloss, en: [complexion, colour], hi: [वर्ण, रंग], iast: [varṇa]}
+- {id: g_cow, cat: gloss, en: [cow, cows], hi: [गाय], iast: [gavya]}
+- {id: g_buffalo, cat: gloss, en: [buffalo], hi: [भैंस], iast: [māhiṣa]}
+- {id: g_goat, cat: gloss, en: [goat], hi: [बकरी], iast: [āja]}
+- {id: g_rain, cat: gloss, en: [rain, rain water, rainwater], hi: [बारिश, वर्षा जल], iast: [gāṅga, gaṅgāmbu, aindra, divya, vṛṣṭi]}
+- {id: g_river, cat: gloss, en: [river, rivers], hi: [नदी], iast: [nadī, nādeya]}
+- {id: g_element, cat: gloss, en: [element, elements, earth, fire, ether, space], hi: [तत्व, महाभूत], iast: [bhūta, mahābhūta, kṣmā, pṛthvī, tejas, ākāśa]}
+- {id: g_five, cat: gloss, en: [five], hi: [पांच, पंच], iast: [pañca]}
+- {id: g_seven, cat: gloss, en: [seven], hi: [सात, सप्त], iast: [sapta]}
+- {id: g_six, cat: gloss, en: [six], hi: [छह, षट्], iast: [ṣaṭ, ṣaḍ]}
+- {id: g_three, cat: gloss, en: [three, threefold], hi: [तीन, त्रि], iast: [trayo, tridhā]}
+- {id: g_two, cat: gloss, en: [two, twofold], hi: [दो], iast: [dvidhā]}
+- {id: g_type, cat: gloss, en: [types, kinds, varieties, classification], hi: [प्रकार, भेद], iast: [bheda, prakāra]}
+- {id: g_prana, cat: gloss, en: [prana, prana vayu], hi: [प्राण], iast: [prāṇa]}
+- {id: g_udana, cat: gloss, en: [udana], hi: [उदान], iast: [udāna]}
+- {id: g_vyana, cat: gloss, en: [vyana], hi: [व्यान], iast: [vyāna]}
+- {id: g_samana, cat: gloss, en: [samana], hi: [समान], iast: [samāna]}
+- {id: g_apana, cat: gloss, en: [apana, flatus], hi: [अपान], iast: [apāna, adhovāta]}
+- {id: g_fat_sneha, cat: gloss, en: [fats, fat, unctuous substance], hi: [स्नेह, वसा, चर्बी], iast: [sneha, vasā]}
+- {id: g_clavicle, cat: gloss, en: [clavicle, collar bone, above the clavicle, head and neck], hi: [जत्रु, हंसली], iast: [jatru, ūrdhvajatru]}
+- {id: g_digest, cat: gloss, en: [digests, digestion of food, cooks food], hi: [पचाना, पाचन], iast: [pacati, pāka, vipāka]}
+- {id: g_child_birth, cat: gloss, en: [childbirth, delivery, newborn care, birth], hi: [प्रसव, जन्म], iast: [prasava, sūtikā]}
+- {id: g_breastmilk, cat: gloss, en: [breast milk, breastfeeding, suckle], hi: [मां का दूध], iast: [stanya]}
+- {id: g_conception, cat: gloss, en: [conception, embryo, foetus, fetus], hi: [भ्रूण], iast: [garbha]}
+# twenty gunas (qualities)
+- {id: q_heavy, cat: gloss, en: [heavy], hi: [भारी, गुरु], iast: [guru]}
+- {id: q_light, cat: gloss, en: [light, lightness], hi: [हल्का, लघु], iast: [laghu]}
+- {id: q_cold, cat: gloss, en: [cold, cool, coolant], hi: [ठंडा, शीत], iast: [śīta, hima]}
+- {id: q_hot, cat: gloss, en: [hot, heat, warm], hi: [गर्म, उष्ण], iast: [uṣṇa]}
+- {id: q_unctuous, cat: gloss, en: [unctuous, oily, moist], hi: [स्निग्ध, चिकना], iast: [snigdha]}
+- {id: q_dry, cat: gloss, en: [dry, dryness], hi: [रूखा, रूक्ष], iast: [rūkṣa]}
+- {id: q_slow, cat: gloss, en: [slow, dull], hi: [मंद], iast: [manda]}
+- {id: q_sharp, cat: gloss, en: [sharp, penetrating, intense], hi: [तीक्ष्ण], iast: [tīkṣṇa]}
+- {id: q_stable, cat: gloss, en: [stable, steady, firm], hi: [स्थिर], iast: [sthira]}
+- {id: q_mobile, cat: gloss, en: [mobile, moving, unstable], hi: [चल], iast: [cala]}
+- {id: q_soft, cat: gloss, en: [soft], hi: [मृदु, कोमल], iast: [mṛdu]}
+- {id: q_hard, cat: gloss, en: [hard], hi: [कठिन], iast: [kaṭhina]}
+- {id: q_clear, cat: gloss, en: [clear, non-slimy], hi: [विशद], iast: [viśada]}
+- {id: q_slimy, cat: gloss, en: [slimy, sticky], hi: [पिच्छिल], iast: [picchila]}
+- {id: q_smooth, cat: gloss, en: [smooth], hi: [श्लक्ष्ण], iast: [ślakṣṇa]}
+- {id: q_rough, cat: gloss, en: [rough, coarse], hi: [खर, खुरदुरा], iast: [khara]}
+- {id: q_subtle, cat: gloss, en: [subtle, minute, fine], hi: [सूक्ष्म], iast: [sūkṣma]}
+- {id: q_gross, cat: gloss, en: [gross, bulky], hi: [स्थूल], iast: [sthūla]}
+- {id: q_dense, cat: gloss, en: [dense, thick], hi: [सांद्र, गाढ़ा], iast: [sāndra]}
+- {id: q_liquid, cat: gloss, en: [liquid, fluid], hi: [द्रव, तरल], iast: [drava]}
+- {id: q_quality, cat: gloss, en: [quality, qualities, properties, property, attributes], hi: [गुण], iast: [guṇa]}

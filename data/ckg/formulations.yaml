@@ -1,0 +1,9 @@
+# Formulation -> ingredient expansion used by the safety gate, so that a rule on an ingredient
+# also fires when a formulation is named. Each entry cites the passage defining the group.
+# STATUS: seed, pending review by the team's Ayurveda member.
+triphala:
+  ingredients: [haritaki, amalaki, bibhitaki]
+  source: SU-Sū-38-p24   # "Haritaki, Amlaki and Vibhitaka, constitute the group known as the Triphaladi Gana"
+trikatu:
+  ingredients: [pippali, maricha, shunthi]
+  source: SU-Sū-38-p25   # "The Trikatu group consists of Pippali, Maricha and Shringavera"

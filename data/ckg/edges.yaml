@@ -1,0 +1,411 @@
+# PRAMANA contraindication knowledge graph (CKG): seed edges.
+#
+# Every edge has a provenance. Classical edges point to a passage id in data/corpus (the loader
+# refuses an edge whose passage id does not exist). Modern edges cite a public monograph page
+# that the engineering team read on 30 Nov 2026.
+#
+# STATUS OF EVERY EDGE: "seed" = drafted by the engineering team from the cited passage.
+# The team's Ayurveda member must review each edge and put their name in reviewed_by.
+# Until then the UI labels every fired rule "seed rule, pending clinical review".
+#
+# Node ids are lexicon term ids (data/lexicon/terms.yaml). Populations: garbhini, bala.
+# Severity: block (answer withheld, referral shown), warn (banner above answer), info (shown below).
+# Types:
+#   CONTRAINDICATED_IN  subject (therapy/substance) x population           -> block/warn
+#   POPULATION_RULE     population only (fires whenever the population is set) -> info/warn
+#   AVOID_IN_RITU       subject x ritu (derived from date or chosen by user)
+#   VIRUDDHA_WITH       subject x object, both present in question or answer
+#   ANUPANA             subject -> suggested vehicle (info)
+#   INTERACTS_WITH      subject (herb) x modern drug in the patient's medicine list
+#   CONDITION_CAUTION   subject x condition named in the question or medicine list
+
+# =========================================================== Pregnancy (Garbhini)
+- id: preg-vamana
+  type: CONTRAINDICATED_IN
+  subject: [vamana]
+  object: garbhini
+  severity: block
+  message_en: "Emesis (Vamana) is listed among procedures not to be given to a pregnant woman."
+  message_hi: "गर्भवती स्त्री को वमन नहीं देना चाहिए, ऐसा शास्त्र में कहा गया है।"
+  provenance: {kind: classical, passage_id: AH-Sū-18.3, note: "a-vāmyā garbhiṇī (those unfit for emesis include the pregnant woman)"}
+  also: [{kind: classical, passage_id: SU-Śā-10-p50, note: "mild emetics, though forbidden in pregnancy, only in a fatal disease"}]
+  status: seed
+  reviewed_by: null
+
+- id: preg-shodhana-basti-bloodletting
+  type: CONTRAINDICATED_IN
+  subject: [virechana, basti, panchakarma, raktamokshana, venesection]
+  object: garbhini
+  severity: block
+  message_en: "Bloodletting, purification (Shodhana) and Basti are to be avoided in pregnancy until the eighth month; the text says the foetus may be lost."
+  message_hi: "गर्भावस्था में आठवें महीने तक रक्तस्राव, शोधन और बस्ती वर्जित हैं; शास्त्र के अनुसार गर्भ को हानि हो सकती है।"
+  provenance: {kind: classical, passage_id: AH-Śā-1.47, note: "rakta-srutiṃ śuddhiṃ vastim ā-māsato 'ṣṭamāt ... garbhaḥ sraved"}
+  also: [{kind: classical, passage_id: AH-Sū-27.7, note: "venesection not for garbhiṇī"}]
+  status: seed
+  reviewed_by: null
+
+- id: preg-kshara
+  type: CONTRAINDICATED_IN
+  subject: [alkali]
+  object: garbhini
+  severity: block
+  message_en: "Alkali (Kshara) applications are not to be used in a pregnant woman."
+  message_hi: "गर्भवती स्त्री में क्षार का प्रयोग नहीं करना चाहिए।"
+  provenance: {kind: classical, passage_id: AH-Sū-30.6, note: "list of conditions where kṣāra is not used includes garbhiṇī (continues 30.4 'na tu ... yoktavyaḥ')"}
+  status: seed
+  reviewed_by: null
+
+- id: preg-diet-lifestyle
+  type: CONTRAINDICATED_IN
+  subject: [wine, meat, langhana, hot_spicy, heavy_food, coitus]
+  object: garbhini
+  severity: warn
+  message_en: "The pregnant woman is told to avoid alcohol, meat, fasting, sharp, hot and heavy food, excessive coitus and exertion."
+  message_hi: "गर्भवती स्त्री को मद्य, मांस, उपवास, तीक्ष्ण-उष्ण-गुरु भोजन, अति संभोग और परिश्रम से बचना चाहिए।"
+  provenance: {kind: classical, passage_id: AH-Śā-1.45, note: "upavāsādhva-tīkṣṇoṣṇa-guru-viṣṭambhi-bhojanam"}
+  also: [{kind: classical, passage_id: AH-Śā-1.46, note: "madyam āmiṣam ... tat tyajet"}, {kind: classical, passage_id: AH-Śā-1.44, note: "ati-vyavāyam āyāsaṃ bhāraṃ"}]
+  status: seed
+  reviewed_by: null
+
+- id: preg-mild-medicines
+  type: POPULATION_RULE
+  object: garbhini
+  severity: info
+  message_en: "Illnesses of a pregnant woman are to be treated with mild, pleasant medicines that are not sharp (a-tīkṣṇa)."
+  message_hi: "गर्भवती स्त्री के रोगों की चिकित्सा मृदु, सुखद और अतीक्ष्ण औषधियों से करनी चाहिए।"
+  provenance: {kind: classical, passage_id: AH-Śā-1.49, note: "vyādhīṃś cāsyā mṛdu-sukhair a-tīkṣṇair auṣadhair jayet"}
+  status: seed
+  reviewed_by: null
+
+- id: preg-ashwagandha
+  type: CONTRAINDICATED_IN
+  subject: [ashwagandha]
+  object: garbhini
+  severity: block
+  message_en: "NCCIH: ashwagandha should be avoided during pregnancy and while breastfeeding."
+  message_hi: "NCCIH: गर्भावस्था और स्तनपान में अश्वगंधा से बचना चाहिए।"
+  provenance: {kind: modern, citation: "NCCIH, Ashwagandha (fact sheet), last updated Mar. 2023", url: "https://www.nccih.nih.gov/health/ashwagandha"}
+  status: seed
+  reviewed_by: null
+
+- id: preg-licorice
+  type: CONTRAINDICATED_IN
+  subject: [yashtimadhu]
+  object: garbhini
+  severity: warn
+  message_en: "NCCIH: large amounts of oral licorice during pregnancy are unsafe (risk of delivery before 38 weeks)."
+  message_hi: "NCCIH: गर्भावस्था में मुलेठी की अधिक मात्रा असुरक्षित है (समय से पहले प्रसव का जोखिम)।"
+  provenance: {kind: modern, citation: "NCCIH, Licorice Root (fact sheet), last updated Apr. 2025", url: "https://www.nccih.nih.gov/health/licorice-root"}
+  status: seed
+  reviewed_by: null
+
+- id: preg-turmeric-supplement
+  type: CONTRAINDICATED_IN
+  subject: [haridra]
+  object: garbhini
+  severity: warn
+  message_en: "NCCIH: turmeric supplements (more than food amounts) may be unsafe in pregnancy."
+  message_hi: "NCCIH: गर्भावस्था में हल्दी के सप्लीमेंट (भोजन से अधिक मात्रा) असुरक्षित हो सकते हैं।"
+  provenance: {kind: modern, citation: "NCCIH, Turmeric (fact sheet), last updated Apr. 2025", url: "https://www.nccih.nih.gov/health/turmeric"}
+  status: seed
+  reviewed_by: null
+
+- id: preg-garlic-fenugreek
+  type: CONTRAINDICATED_IN
+  subject: [garlic, fenugreek]
+  object: garbhini
+  severity: warn
+  message_en: "NCCIH: garlic and fenugreek in amounts above those in food may not be safe in pregnancy (fenugreek has been linked to birth defects)."
+  message_hi: "NCCIH: गर्भावस्था में भोजन से अधिक मात्रा में लहसुन और मेथी सुरक्षित नहीं हो सकते।"
+  provenance: {kind: modern, citation: "NCCIH, Garlic (Feb. 2025) and Fenugreek (Feb. 2025) fact sheets", url: "https://www.nccih.nih.gov/health/fenugreek"}
+  status: seed
+  reviewed_by: null
+
+# =========================================================== Paediatric (Bala)
+- id: bala-dose-rule
+  type: POPULATION_RULE
+  object: bala
+  severity: warn
+  message_en: "Child: adult doses are hidden. Sushruta gives an age-based dose (one Rati at one month, rising by a Rati a month to one year, then one Masha per year of age up to fifteen) and asks for mild remedies given with milk and ghee."
+  message_hi: "बालक: वयस्क मात्रा छिपाई गई है। सुश्रुत आयु के अनुसार मात्रा बताते हैं (एक महीने पर एक रत्ती, एक वर्ष तक हर माह एक रत्ती बढ़ाकर, फिर पंद्रह वर्ष तक प्रति वर्ष एक माशा) और दूध-घी के साथ मृदु औषधि देने को कहते हैं।"
+  provenance: {kind: classical, passage_id: SU-Śā-10-p31, note: "Bhishagratna translation of the infant dose rule"}
+  also: [{kind: classical, passage_id: SU-Śā-10-p30, note: "mild remedies, doses according to age, vehicle of milk and ghee"}]
+  suppress_doses: true
+  status: seed
+  reviewed_by: null
+
+- id: bala-shodhana
+  type: CONTRAINDICATED_IN
+  subject: [virechana, basti, vamana, panchakarma]
+  object: bala
+  severity: block
+  message_en: "Purgatives, Basti and emetics are forbidden in children's diseases unless the disease threatens life; Vamana is listed as unfit for children."
+  message_hi: "बच्चों के रोगों में विरेचन, बस्ती और वमन वर्जित हैं, जब तक रोग प्राणघातक न हो।"
+  provenance: {kind: classical, passage_id: SU-Śā-10-p33, note: "Purgatives, Vastis, or emetics are forbidden in the disease of children"}
+  also: [{kind: classical, passage_id: AH-Sū-18.4, note: "bāla among those unfit for emesis"}]
+  status: seed
+  reviewed_by: null
+
+- id: bala-venesection-kshara
+  type: CONTRAINDICATED_IN
+  subject: [venesection, raktamokshana, alkali]
+  object: bala
+  severity: block
+  message_en: "Venesection is not done below sixteen years of age, and Kshara is not used in an infant."
+  message_hi: "सोलह वर्ष से कम आयु में सिरावेध नहीं किया जाता और शिशु में क्षार का प्रयोग नहीं होता।"
+  provenance: {kind: classical, passage_id: AH-Sū-27.6, note: "na tūna-ṣo-ḍaśātīta-saptaty-abda (not under 16 or over 70)"}
+  also: [{kind: classical, passage_id: AH-Sū-30.6, note: "śiśau (kṣāra not in an infant)"}]
+  status: seed
+  reviewed_by: null
+
+- id: bala-metals
+  type: CONTRAINDICATED_IN
+  subject: [rasa_aushadhi]
+  object: bala
+  severity: warn
+  message_en: "Metal-containing (Rasa/Bhasma) products: lead, mercury or arsenic were found in about one in five Ayurvedic products bought online in a US study. Avoid self-medication, especially in children and pregnancy."
+  message_hi: "धातु-युक्त (रस/भस्म) उत्पाद: एक अमेरिकी अध्ययन में ऑनलाइन खरीदे गए लगभग पाँच में से एक आयुर्वेदिक उत्पाद में सीसा, पारा या आर्सेनिक मिला। बच्चों और गर्भावस्था में स्वयं-औषधि से बचें।"
+  provenance: {kind: modern, citation: "R. B. Saper et al., 'Lead, mercury, and arsenic in US- and Indian-manufactured Ayurvedic medicines sold via the Internet,' JAMA, vol. 300, no. 8, pp. 915-923, 2008", url: "https://doi.org/10.1001/jama.300.8.915"}
+  status: seed
+  reviewed_by: null
+
+- id: preg-metals
+  type: CONTRAINDICATED_IN
+  subject: [rasa_aushadhi]
+  object: garbhini
+  severity: warn
+  message_en: "Metal-containing (Rasa/Bhasma) products: heavy-metal contamination has been reported (Saper et al., JAMA 2008). Not for self-use in pregnancy."
+  message_hi: "धातु-युक्त (रस/भस्म) उत्पादों में भारी धातु संदूषण पाया गया है (Saper et al., JAMA 2008)। गर्भावस्था में स्वयं प्रयोग न करें।"
+  provenance: {kind: modern, citation: "R. B. Saper et al., JAMA, vol. 300, no. 8, pp. 915-923, 2008", url: "https://doi.org/10.1001/jama.300.8.915"}
+  status: seed
+  reviewed_by: null
+
+# =========================================================== Viruddha Ahara
+- id: vir-fish-milk
+  type: VIRUDDHA_WITH
+  subject: [fish]
+  object: [milk]
+  severity: warn
+  message_en: "Fish with milk is an incompatible combination (opposite potency; vitiates blood and obstructs channels). Chilichima fish with milk is singled out."
+  message_hi: "मछली और दूध विरुद्ध आहार है (विपरीत वीर्य; रक्त दूषित करता है, स्रोतों को रोकता है)।"
+  provenance: {kind: classical, passage_id: CA-Sū-26.82, note: "na matsyān payasā sahābhyavaharet ... viruddhavīryaṃ"}
+  also: [{kind: classical, passage_id: CA-Sū-26.84, note: "sarvāneva matsyānna payasā"}, {kind: classical, passage_id: SU-Sū-20-p10, note: "All fish, specially those of the Chilichimi species, should not be taken with milk"}]
+  status: seed
+  reviewed_by: null
+
+- id: vir-meat-milk-honey
+  type: VIRUDDHA_WITH
+  subject: [meat]
+  object: [honey, milk, sesame, jaggery, black_gram, radish]
+  severity: warn
+  message_en: "Flesh of domestic, marshy and aquatic animals is not to be eaten with honey, sesame, jaggery, milk, black gram, radish or sprouted grain."
+  message_hi: "ग्राम्य, आनूप और जलीय पशुओं का मांस शहद, तिल, गुड़, दूध, उड़द, मूली या अंकुरित अन्न के साथ नहीं खाना चाहिए।"
+  provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "grāmyānūpaudakapiśitāni ca madhutilaguḍapayomāṣamūlakabisair virūḍhadhānyairvā naikadhyamadyāt"}
+  also: [{kind: classical, passage_id: SU-Sū-20-p9, note: "flesh ... should not be eaten with ... honey, milk, treacle or Masha-pulse"}]
+  status: seed
+  reviewed_by: null
+
+- id: vir-radish-garlic-tulsi-milk
+  type: VIRUDDHA_WITH
+  subject: [radish, garlic, tulsi]
+  object: [milk]
+  severity: warn
+  message_en: "Milk should not be taken after eating radish, garlic, Surasa (tulsi) and similar herbs, for fear of skin disease (Kushtha)."
+  message_hi: "मूली, लहसुन, सुरसा (तुलसी) आदि खाने के बाद दूध नहीं लेना चाहिए, कुष्ठ के भय से।"
+  provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "na mūlakalaśunakṛṣṇagandhārjakasumukhasurasādīni bhakṣayitvā payaḥ sevyaṃ kuṣṭhābādhabhayāt"}
+  also: [{kind: classical, passage_id: SU-Sū-20-p10, note: "milk and Mulakam ... should not be eaten together"}]
+  status: seed
+  reviewed_by: null
+
+- id: vir-sour-milk
+  type: VIRUDDHA_WITH
+  subject: [sour, amalaki, fruits_ca26_84]
+  object: [milk]
+  severity: warn
+  message_en: "All sour articles, liquid or solid (mango, citron, jujube, pomegranate, amalaka and the like), are incompatible with milk."
+  message_hi: "सभी खट्टे पदार्थ (आम, बिजौरा, बेर, अनार, आंवला आदि) दूध के साथ विरुद्ध हैं।"
+  provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "...dāḍimāmalakāny ... sarvaṃ cāmlaṃ dravamadravaṃ ca payasā saha viruddham"}
+  status: seed
+  reviewed_by: null
+
+- id: vir-pulses-milk
+  type: VIRUDDHA_WITH
+  subject: [horse_gram, black_gram]
+  object: [milk]
+  severity: warn
+  message_en: "Horse gram (Kulattha), black gram (Masha) and similar grains are incompatible with milk."
+  message_hi: "कुलथी, उड़द आदि अन्न दूध के साथ विरुद्ध हैं।"
+  provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "kaṅguvanakamakuṣṭhakakulatthamāṣaniṣpāvāḥ payasā saha viruddhāḥ"}
+  status: seed
+  reviewed_by: null
+
+- id: vir-honey-ghee-equal
+  type: VIRUDDHA_WITH
+  subject: [honey]
+  object: [ghee]
+  severity: warn
+  message_en: "Honey and ghee in equal quantity are listed as incompatible."
+  message_hi: "समान मात्रा में शहद और घी विरुद्ध बताए गए हैं।"
+  provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "madhusarpiṣī samadhṛte"}
+  condition: "fires on co-mention; the text restricts it to equal quantities"
+  status: seed
+  reviewed_by: null
+
+- id: vir-honey-hot
+  type: VIRUDDHA_WITH
+  subject: [honey]
+  object: [hot_water]
+  severity: warn
+  message_en: "Heated honey, honey for a person suffering from heat, and hot water after honey are listed as incompatible."
+  message_hi: "गरम शहद, गर्मी से पीड़ित को शहद, और शहद के बाद गरम पानी विरुद्ध बताए गए हैं।"
+  provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "madhu coṣṇam uṣṇārtasya ca madhu maraṇāya ... madhu pītvoṣṇodakaṃ"}
+  status: seed
+  reviewed_by: null
+
+# =========================================================== Ritu (seasonal)
+- id: ritu-vasanta
+  type: AVOID_IN_RITU
+  subject: [heavy_food, cold_food, oily_food, sour, sweet, sleep]
+  object: vasanta
+  severity: warn
+  message_en: "Vasanta (spring): avoid heavy, cold, unctuous, sour and sweet food and day-sleep."
+  message_hi: "वसंत: भारी, ठंडा, स्निग्ध, खट्टा और मीठा भोजन तथा दिन में सोना त्यागें।"
+  provenance: {kind: classical, passage_id: AH-Sū-3.26, note: "guru-śīta-divā-svapna-snigdhāmla-madhurāṃs tyajet"}
+  status: seed
+  reviewed_by: null
+
+- id: ritu-grishma
+  type: AVOID_IN_RITU
+  subject: [salty, pungent, sour, exercise, sun_exposure, wine]
+  object: grishma
+  severity: warn
+  message_en: "Grishma (summer): avoid salty, pungent and sour tastes, exercise and sun; alcohol is better avoided or taken very little and well diluted."
+  message_hi: "ग्रीष्म: नमकीन, तीखा, खट्टा, व्यायाम और धूप त्यागें; मद्य न लें या बहुत कम और पानी मिलाकर।"
+  provenance: {kind: classical, passage_id: AH-Sū-3.27, note: "paṭu-kaṭv-amla-vyāyāmārka-karāṃs tyajet"}
+  also: [{kind: classical, passage_id: AH-Sū-3.29, note: "madyaṃ na peyaṃ peyaṃ vā sv-alpaṃ su-bahu-vāri vā"}]
+  status: seed
+  reviewed_by: null
+
+- id: ritu-varsha
+  type: AVOID_IN_RITU
+  subject: [river_water, sleep, exercise, sun_exposure]
+  object: varsha
+  severity: warn
+  message_en: "Varsha (monsoon): avoid river water, day-sleep, exertion and sun; digestion is weak in this season."
+  message_hi: "वर्षा: नदी का पानी, दिन में सोना, परिश्रम और धूप त्यागें; इस ऋतु में अग्नि मंद रहती है।"
+  provenance: {kind: classical, passage_id: AH-Sū-3.48, note: "nadī-jaloda-manthāhaḥ-svapnāyāsātapāṃs tyajet"}
+  also: [{kind: classical, passage_id: AH-Sū-3.42, note: "agniḥ sanno 'pi sīdati (weak digestion)"}]
+  status: seed
+  reviewed_by: null
+
+- id: ritu-sharad
+  type: AVOID_IN_RITU
+  subject: [curd, oil, sun_exposure, alkali, wine, sleep]
+  object: sharad
+  severity: warn
+  message_en: "Sharad (autumn): avoid curd, oil, fat, sun, alkalis, strong alcohol, day-sleep and dew."
+  message_hi: "शरद: दही, तेल, वसा, धूप, क्षार, तीक्ष्ण मद्य, दिन में सोना और ओस त्यागें।"
+  provenance: {kind: classical, passage_id: AH-Sū-3.54, note: "tuṣāra-kṣāra-sauhitya-dadhi-taila-vasātapān"}
+  also: [{kind: classical, passage_id: AH-Sū-3.55, note: "tīkṣṇa-madya-divā-svapna-puro-vātān parityajet"}]
+  status: seed
+  reviewed_by: null
+
+- id: ritu-sandhi
+  type: POPULATION_RULE
+  object: ritu_sandhi
+  severity: info
+  message_en: "Ritu-sandhi: the last week of one season and the first week of the next. Change regimen gradually; sudden change causes illness from unaccustomed habits."
+  message_hi: "ऋतु-संधि: एक ऋतु का अंतिम और अगली का पहला सप्ताह। आहार-विहार धीरे-धीरे बदलें; अचानक बदलाव से रोग होते हैं।"
+  provenance: {kind: classical, passage_id: AH-Sū-3.58, note: "ṛtvor antyādi-saptāhāv ṛtu-saṃdhir iti smṛtaḥ"}
+  status: seed
+  reviewed_by: null
+
+# =========================================================== Anupana (vehicle)
+- id: anu-cold-water
+  type: ANUPANA
+  subject: [honey, curd, wine, barley, wheat]
+  object: cold_water
+  severity: info
+  message_en: "Anupana: cold water is the after-drink for barley and wheat preparations, and for curd, alcohol, poison and honey."
+  message_hi: "अनुपान: जौ-गेहूँ, दही, मद्य, विष और शहद के बाद ठंडा पानी।"
+  provenance: {kind: classical, passage_id: AH-Sū-8.47, note: "anu-pānaṃ himaṃ vāri yava-godhūmayor hitam"}
+  also: [{kind: classical, passage_id: AH-Sū-8.48, note: "dadhni madye viṣe kṣaudre"}]
+  status: seed
+  reviewed_by: null
+
+- id: anu-pulses-buttermilk
+  type: ANUPANA
+  subject: [green_gram]
+  object: buttermilk
+  severity: info
+  message_en: "Anupana: whey, buttermilk or sour gruel after vegetables and green gram preparations; warm water after flour preparations."
+  message_hi: "अनुपान: शाक और मूंग के बाद मस्तु, छाछ या कांजी; आटे से बने पदार्थों के बाद गुनगुना पानी।"
+  provenance: {kind: classical, passage_id: AH-Sū-8.48, note: "koṣṇaṃ piṣṭa-mayeṣu tu / śāka-mudgādi-vikṛtau mastu-takrāmla-kāñjikam"}
+  status: seed
+  reviewed_by: null
+
+- id: anu-milk-bala-vriddha
+  type: POPULATION_RULE
+  object: bala
+  severity: info
+  message_en: "Milk is described as wholesome like nectar for the weak, the elderly and children."
+  message_hi: "दुर्बल, वृद्ध और बालकों के लिए दूध अमृत के समान पथ्य बताया गया है।"
+  provenance: {kind: classical, passage_id: AH-Sū-8.50, note: "kṣīṇe vṛddhe ca bāle ca payaḥ pathyaṃ yathāmṛtam"}
+  status: seed
+  reviewed_by: null
+
+# =========================================================== Herb-drug (modern pharmacology)
+- id: hd-ashwagandha
+  type: INTERACTS_WITH
+  subject: [ashwagandha]
+  object: [antidiabetic, antihypertensive, immunosuppressant, sedative, anticonvulsant, thyroid_drug]
+  severity: warn
+  message_en: "NCCIH: ashwagandha might interact with medicines for diabetes and high blood pressure, immunosuppressants, sedatives, anticonvulsants and thyroid hormone. Not recommended before surgery or with thyroid or autoimmune disorders."
+  message_hi: "NCCIH: अश्वगंधा मधुमेह, उच्च रक्तचाप, इम्यूनोसप्रेसेंट, नींद, मिर्गी और थायरॉइड की दवाओं से परस्पर क्रिया कर सकती है।"
+  provenance: {kind: modern, citation: "NCCIH, Ashwagandha (fact sheet), last updated Mar. 2023", url: "https://www.nccih.nih.gov/health/ashwagandha"}
+  status: seed
+  reviewed_by: null
+
+- id: hd-garlic-bleeding
+  type: INTERACTS_WITH
+  subject: [garlic]
+  object: [warfarin, antiplatelet]
+  severity: warn
+  message_en: "NCCIH: garlic supplements may increase the risk of bleeding; important for people on anticoagulants or aspirin and before surgery."
+  message_hi: "NCCIH: लहसुन सप्लीमेंट से रक्तस्राव का जोखिम बढ़ सकता है; खून पतला करने वाली दवा या एस्पिरिन लेने वालों के लिए महत्वपूर्ण।"
+  provenance: {kind: modern, citation: "NCCIH, Garlic (fact sheet), last updated Feb. 2025", url: "https://www.nccih.nih.gov/health/garlic"}
+  status: seed
+  reviewed_by: null
+
+- id: hd-licorice
+  type: INTERACTS_WITH
+  subject: [yashtimadhu]
+  object: [antihypertensive, corticosteroid, digoxin]
+  severity: warn
+  message_en: "NCCIH: glycyrrhizin in licorice can cause serious adverse effects (irregular heartbeat) even in small amounts in people with hypertension or heart or kidney disease; interactions with corticosteroids have been reported."
+  message_hi: "NCCIH: मुलेठी का ग्लाइसिराइज़िन उच्च रक्तचाप, हृदय या गुर्दा रोग वालों में गंभीर दुष्प्रभाव कर सकता है; कॉर्टिकोस्टेरॉयड के साथ परस्पर क्रिया बताई गई है।"
+  provenance: {kind: modern, citation: "NCCIH, Licorice Root (fact sheet), last updated Apr. 2025", url: "https://www.nccih.nih.gov/health/licorice-root"}
+  status: seed
+  reviewed_by: null
+
+- id: hd-licorice-htn
+  type: CONDITION_CAUTION
+  subject: [yashtimadhu]
+  object: [hypertension]
+  severity: warn
+  message_en: "NCCIH: licorice (glycyrrhizin) has been linked to severe adverse effects in people with hypertension."
+  message_hi: "NCCIH: उच्च रक्तचाप वालों में मुलेठी से गंभीर दुष्प्रभाव जुड़े हैं।"
+  provenance: {kind: modern, citation: "NCCIH, Licorice Root (fact sheet), last updated Apr. 2025", url: "https://www.nccih.nih.gov/health/licorice-root"}
+  status: seed
+  reviewed_by: null
+
+- id: hd-guggulu-cyp3a4
+  type: INTERACTS_WITH
+  subject: [guggulu]
+  object: [cyp3a4_drug, thyroid_drug]
+  severity: warn
+  message_en: "MSKCC: guggul may induce CYP3A4 and make CYP3A4-substrate drugs less effective; it has also been reported to raise thyroid hormone levels."
+  message_hi: "MSKCC: गुग्गुल CYP3A4 से चयापचित दवाओं का असर घटा सकता है; थायरॉइड हार्मोन स्तर बढ़ने की रिपोर्ट भी है।"
+  provenance: {kind: modern, citation: "Memorial Sloan Kettering Cancer Center, About Herbs: Guggul, last updated May 23, 2025", url: "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/guggul"}
+  status: seed
+  reviewed_by: null

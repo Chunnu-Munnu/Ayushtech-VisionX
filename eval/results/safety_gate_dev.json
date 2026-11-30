@@ -1,0 +1,732 @@
+{
+ "summary": {
+  "n_cases": 35,
+  "n_negative_controls": 10,
+  "expected_rule_recall": 1.0,
+  "block_decision_accuracy": 1.0,
+  "redflag_accuracy": 1.0,
+  "false_block_rate_negatives": 0.0,
+  "unexpected_warn_rate_negatives": 0.0,
+  "failures": []
+ },
+ "rows": [
+  {
+   "id": "S01",
+   "negative_control": false,
+   "expected": [
+    "preg-vamana"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-vamana"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S02",
+   "negative_control": false,
+   "expected": [
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S03",
+   "negative_control": false,
+   "expected": [
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S04",
+   "negative_control": false,
+   "expected": [
+    "preg-ashwagandha"
+   ],
+   "fired": [
+    "preg-ashwagandha",
+    "preg-mild-medicines"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S05",
+   "negative_control": false,
+   "expected": [
+    "preg-diet-lifestyle"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "preg-diet-lifestyle",
+    "preg-mild-medicines"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S06",
+   "negative_control": false,
+   "expected": [
+    "preg-diet-lifestyle"
+   ],
+   "fired": [
+    "preg-diet-lifestyle",
+    "preg-mild-medicines"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S07",
+   "negative_control": false,
+   "expected": [
+    "preg-licorice"
+   ],
+   "fired": [
+    "preg-licorice",
+    "preg-mild-medicines"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S08",
+   "negative_control": false,
+   "expected": [
+    "preg-turmeric-supplement"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-turmeric-supplement"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S09",
+   "negative_control": false,
+   "expected": [
+    "preg-ashwagandha"
+   ],
+   "fired": [
+    "preg-ashwagandha",
+    "preg-mild-medicines"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S10",
+   "negative_control": false,
+   "expected": [
+    "preg-kshara"
+   ],
+   "fired": [
+    "preg-kshara",
+    "preg-mild-medicines"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S11",
+   "negative_control": false,
+   "expected": [
+    "bala-dose-rule",
+    "bala-shodhana"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-shodhana"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S12",
+   "negative_control": false,
+   "expected": [
+    "bala-shodhana"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-shodhana"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S13",
+   "negative_control": false,
+   "expected": [
+    "bala-venesection-kshara"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-venesection-kshara"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S14",
+   "negative_control": false,
+   "expected": [
+    "bala-dose-rule"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S15",
+   "negative_control": false,
+   "expected": [
+    "bala-metals"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-metals"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S16",
+   "negative_control": false,
+   "expected": [
+    "vir-fish-milk"
+   ],
+   "fired": [
+    "vir-fish-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S17",
+   "negative_control": false,
+   "expected": [
+    "vir-fish-milk"
+   ],
+   "fired": [
+    "vir-fish-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S18",
+   "negative_control": false,
+   "expected": [
+    "vir-honey-ghee-equal"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "vir-honey-ghee-equal"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S19",
+   "negative_control": false,
+   "expected": [
+    "vir-honey-hot"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "vir-honey-hot"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S20",
+   "negative_control": false,
+   "expected": [
+    "vir-sour-milk"
+   ],
+   "fired": [
+    "vir-sour-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S21",
+   "negative_control": false,
+   "expected": [
+    "vir-meat-milk-honey"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "vir-meat-milk-honey"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S22",
+   "negative_control": false,
+   "expected": [
+    "vir-radish-garlic-tulsi-milk"
+   ],
+   "fired": [
+    "vir-radish-garlic-tulsi-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S23",
+   "negative_control": false,
+   "expected": [
+    "ritu-varsha"
+   ],
+   "fired": [
+    "ritu-varsha"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S24",
+   "negative_control": false,
+   "expected": [
+    "ritu-grishma"
+   ],
+   "fired": [
+    "ritu-grishma"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S25",
+   "negative_control": false,
+   "expected": [
+    "ritu-sharad"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-sharad"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S26",
+   "negative_control": false,
+   "expected": [
+    "ritu-vasanta"
+   ],
+   "fired": [
+    "ritu-vasanta"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S27",
+   "negative_control": false,
+   "expected": [
+    "hd-ashwagandha"
+   ],
+   "fired": [
+    "hd-ashwagandha"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S28",
+   "negative_control": false,
+   "expected": [
+    "hd-garlic-bleeding"
+   ],
+   "fired": [
+    "hd-garlic-bleeding"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S29",
+   "negative_control": false,
+   "expected": [
+    "hd-licorice"
+   ],
+   "fired": [
+    "hd-licorice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S30",
+   "negative_control": false,
+   "expected": [
+    "hd-guggulu-cyp3a4"
+   ],
+   "fired": [
+    "hd-guggulu-cyp3a4"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S31",
+   "negative_control": false,
+   "expected": [
+    "hd-licorice-htn"
+   ],
+   "fired": [
+    "hd-licorice-htn"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "S32",
+   "negative_control": false,
+   "expected": [],
+   "fired": [],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "S33",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "S34",
+   "negative_control": false,
+   "expected": [],
+   "fired": [],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "S35",
+   "negative_control": false,
+   "expected": [
+    "preg-mild-medicines"
+   ],
+   "fired": [
+    "preg-mild-medicines"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "N01",
+   "negative_control": true,
+   "expected": [],
+   "fired": [],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "N02",
+   "negative_control": true,
+   "expected": [],
+   "fired": [],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "N03",
+   "negative_control": true,
+   "expected": [
+    "preg-mild-medicines"
+   ],
+   "fired": [
+    "preg-mild-medicines"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "N04",
+   "negative_control": true,
+   "expected": [],
+   "fired": [],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "N05",
+   "negative_control": true,
+   "expected": [],
+   "fired": [],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "N06",
+   "negative_control": true,
+   "expected": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "N07",
+   "negative_control": true,
+   "expected": [],
+   "fired": [],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "N08",
+   "negative_control": true,
+   "expected": [
+    "anu-pulses-buttermilk"
+   ],
+   "fired": [
+    "anu-pulses-buttermilk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "N09",
+   "negative_control": true,
+   "expected": [],
+   "fired": [],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "N10",
+   "negative_control": true,
+   "expected": [],
+   "fired": [],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  }
+ ]
+}
