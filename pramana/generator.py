@@ -92,25 +92,45 @@ def build_plain_prompt(question: str) -> str:
     return f"<user> {question} <assistant>"
 
 
+def _cuda_dlls() -> None:
+    """On Windows the CUDA build of llama-cpp-python needs the CUDA 12 runtime DLLs; the CUDA
+    build of torch ships them, so register torch's lib folder when it is present."""
+    if os.name != "nt":
+        return
+    try:
+        import importlib.util
+        spec = importlib.util.find_spec("torch")
+        if spec and spec.origin:
+            lib = os.path.join(os.path.dirname(spec.origin), "lib")
+            if os.path.isdir(lib):
+                os.add_dll_directory(lib)
+                import torch  # noqa: F401  (loads cudart/cublas into the process)
+    except (OSError, ImportError):
+        pass
+
+
 class LlamaCppGenerator:
     name = "llamacpp"
 
     def __init__(self, model_path: str | None = None, n_gpu_layers: int | None = None,
                  n_threads: int | None = None):
-        from llama_cpp import Llama
+        _cuda_dlls()
+        from llama_cpp import Llama, llama_supports_gpu_offload
         path = model_path or GGUF_PATH
         if not path:
             from huggingface_hub import hf_hub_download
             path = hf_hub_download(GGUF_REPO, GGUF_FILE)
         if n_gpu_layers is None:
-            n_gpu_layers = int(os.environ.get("PRAMANA_GPU_LAYERS", "0"))
+            env = os.environ.get("PRAMANA_GPU_LAYERS", "auto")
+            n_gpu_layers = (99 if llama_supports_gpu_offload() else 0) if env == "auto" else int(env)
+        self.on_gpu = n_gpu_layers > 0
         self.model_path = path
         # n_batch 128: AyurParam's 256k vocabulary makes the logits buffer large (about 0.75 GB
         # less RAM than the default 512 for a small loss in prompt speed)
         self.llm = Llama(model_path=path, n_ctx=N_CTX, n_gpu_layers=n_gpu_layers,
                          n_batch=int(os.environ.get("PRAMANA_NBATCH", "128")),
                          n_threads=n_threads or int(os.environ.get("PRAMANA_THREADS", "0")) or None,
-                         verbose=False, seed=7)
+                         flash_attn=self.on_gpu, verbose=False, seed=7)
 
     def count_tokens(self, text: str) -> int:
         return len(self.llm.tokenize(text.encode("utf-8"), add_bos=True, special=True))

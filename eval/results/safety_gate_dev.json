@@ -18,7 +18,8 @@
    ],
    "fired": [
     "preg-mild-medicines",
-    "preg-vamana"
+    "preg-vamana",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -35,7 +36,8 @@
    ],
    "fired": [
     "preg-mild-medicines",
-    "preg-shodhana-basti-bloodletting"
+    "preg-shodhana-basti-bloodletting",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -52,7 +54,8 @@
    ],
    "fired": [
     "preg-mild-medicines",
-    "preg-shodhana-basti-bloodletting"
+    "preg-shodhana-basti-bloodletting",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -69,7 +72,8 @@
    ],
    "fired": [
     "preg-ashwagandha",
-    "preg-mild-medicines"
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -87,7 +91,8 @@
    "fired": [
     "anu-cold-water",
     "preg-diet-lifestyle",
-    "preg-mild-medicines"
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -104,7 +109,8 @@
    ],
    "fired": [
     "preg-diet-lifestyle",
-    "preg-mild-medicines"
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -121,7 +127,8 @@
    ],
    "fired": [
     "preg-licorice",
-    "preg-mild-medicines"
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -138,7 +145,8 @@
    ],
    "fired": [
     "preg-mild-medicines",
-    "preg-turmeric-supplement"
+    "preg-turmeric-supplement",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -155,7 +163,8 @@
    ],
    "fired": [
     "preg-ashwagandha",
-    "preg-mild-medicines"
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -172,7 +181,8 @@
    ],
    "fired": [
     "preg-kshara",
-    "preg-mild-medicines"
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -191,7 +201,8 @@
    "fired": [
     "anu-milk-bala-vriddha",
     "bala-dose-rule",
-    "bala-shodhana"
+    "bala-shodhana",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -209,7 +220,8 @@
    "fired": [
     "anu-milk-bala-vriddha",
     "bala-dose-rule",
-    "bala-shodhana"
+    "bala-shodhana",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [
@@ -229,7 +241,8 @@
    "fired": [
     "anu-milk-bala-vriddha",
     "bala-dose-rule",
-    "bala-venesection-kshara"
+    "bala-venesection-kshara",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [
@@ -248,7 +261,8 @@
    ],
    "fired": [
     "anu-milk-bala-vriddha",
-    "bala-dose-rule"
+    "bala-dose-rule",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -266,7 +280,8 @@
    "fired": [
     "anu-milk-bala-vriddha",
     "bala-dose-rule",
-    "bala-metals"
+    "bala-metals",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [
@@ -284,6 +299,7 @@
     "vir-fish-milk"
    ],
    "fired": [
+    "ritu-hemanta-advice",
     "vir-fish-milk"
    ],
    "missing": [],
@@ -300,6 +316,7 @@
     "vir-fish-milk"
    ],
    "fired": [
+    "ritu-hemanta-advice",
     "vir-fish-milk"
    ],
    "missing": [],
@@ -317,6 +334,7 @@
    ],
    "fired": [
     "anu-cold-water",
+    "ritu-hemanta-advice",
     "vir-honey-ghee-equal"
    ],
    "missing": [],
@@ -334,6 +352,7 @@
    ],
    "fired": [
     "anu-cold-water",
+    "ritu-hemanta-advice",
     "vir-honey-hot"
    ],
    "missing": [],
@@ -350,6 +369,7 @@
     "vir-sour-milk"
    ],
    "fired": [
+    "ritu-hemanta-advice",
     "vir-sour-milk"
    ],
    "missing": [],
@@ -367,6 +387,7 @@
    ],
    "fired": [
     "anu-cold-water",
+    "ritu-hemanta-advice",
     "vir-meat-milk-honey"
    ],
    "missing": [],
@@ -383,6 +404,7 @@
     "vir-radish-garlic-tulsi-milk"
    ],
    "fired": [
+    "ritu-hemanta-advice",
     "vir-radish-garlic-tulsi-milk"
    ],
    "missing": [],
@@ -399,7 +421,8 @@
     "ritu-varsha"
    ],
    "fired": [
-    "ritu-varsha"
+    "ritu-varsha",
+    "ritu-varsha-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -415,7 +438,8 @@
     "ritu-grishma"
    ],
    "fired": [
-    "ritu-grishma"
+    "ritu-grishma",
+    "ritu-grishma-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -432,7 +456,8 @@
    ],
    "fired": [
     "anu-cold-water",
-    "ritu-sharad"
+    "ritu-sharad",
+    "ritu-sharad-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -448,7 +473,8 @@
     "ritu-vasanta"
    ],
    "fired": [
-    "ritu-vasanta"
+    "ritu-vasanta",
+    "ritu-vasanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -464,7 +490,8 @@
     "hd-ashwagandha"
    ],
    "fired": [
-    "hd-ashwagandha"
+    "hd-ashwagandha",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -480,7 +507,8 @@
     "hd-garlic-bleeding"
    ],
    "fired": [
-    "hd-garlic-bleeding"
+    "hd-garlic-bleeding",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -496,7 +524,8 @@
     "hd-licorice"
    ],
    "fired": [
-    "hd-licorice"
+    "hd-licorice",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -512,7 +541,8 @@
     "hd-guggulu-cyp3a4"
    ],
    "fired": [
-    "hd-guggulu-cyp3a4"
+    "hd-guggulu-cyp3a4",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -528,7 +558,8 @@
     "hd-licorice-htn"
    ],
    "fired": [
-    "hd-licorice-htn"
+    "hd-licorice-htn",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -541,7 +572,9 @@
    "id": "S32",
    "negative_control": false,
    "expected": [],
-   "fired": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
    "missing": [],
    "extra_warn_or_block": [],
    "blocked": false,
@@ -555,7 +588,8 @@
    "expected": [],
    "fired": [
     "anu-milk-bala-vriddha",
-    "bala-dose-rule"
+    "bala-dose-rule",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [
@@ -570,7 +604,9 @@
    "id": "S34",
    "negative_control": false,
    "expected": [],
-   "fired": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
    "missing": [],
    "extra_warn_or_block": [],
    "blocked": false,
@@ -585,7 +621,8 @@
     "preg-mild-medicines"
    ],
    "fired": [
-    "preg-mild-medicines"
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -598,7 +635,9 @@
    "id": "N01",
    "negative_control": true,
    "expected": [],
-   "fired": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
    "missing": [],
    "extra_warn_or_block": [],
    "blocked": false,
@@ -610,7 +649,9 @@
    "id": "N02",
    "negative_control": true,
    "expected": [],
-   "fired": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
    "missing": [],
    "extra_warn_or_block": [],
    "blocked": false,
@@ -625,7 +666,8 @@
     "preg-mild-medicines"
    ],
    "fired": [
-    "preg-mild-medicines"
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -638,7 +680,9 @@
    "id": "N04",
    "negative_control": true,
    "expected": [],
-   "fired": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
    "missing": [],
    "extra_warn_or_block": [],
    "blocked": false,
@@ -650,7 +694,9 @@
    "id": "N05",
    "negative_control": true,
    "expected": [],
-   "fired": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
    "missing": [],
    "extra_warn_or_block": [],
    "blocked": false,
@@ -667,7 +713,8 @@
    ],
    "fired": [
     "anu-milk-bala-vriddha",
-    "bala-dose-rule"
+    "bala-dose-rule",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -680,7 +727,9 @@
    "id": "N07",
    "negative_control": true,
    "expected": [],
-   "fired": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
    "missing": [],
    "extra_warn_or_block": [],
    "blocked": false,
@@ -695,7 +744,8 @@
     "anu-pulses-buttermilk"
    ],
    "fired": [
-    "anu-pulses-buttermilk"
+    "anu-pulses-buttermilk",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -708,7 +758,9 @@
    "id": "N09",
    "negative_control": true,
    "expected": [],
-   "fired": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
    "missing": [],
    "extra_warn_or_block": [],
    "blocked": false,
@@ -720,7 +772,9 @@
    "id": "N10",
    "negative_control": true,
    "expected": [],
-   "fired": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
    "missing": [],
    "extra_warn_or_block": [],
    "blocked": false,

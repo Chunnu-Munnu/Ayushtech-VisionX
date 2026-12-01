@@ -24,14 +24,16 @@ from functools import lru_cache
 from .corpus import Passage
 from .lexicon import Lexicon, load_lexicon
 
-NLI_MODEL = os.environ.get("PRAMANA_NLI_MODEL", "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli")
+NLI_MODEL = os.environ.get("PRAMANA_NLI_MODEL", "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7")
 TAG = re.compile(r"\[\s*S\s*(\d+)\s*\]")
 NUM = re.compile(r"(?<![A-Za-z])\d+(?:\.\d+)?")
 ENUM = re.compile(r"(?:(?<=\s)|^|(?<=[:;,]))\(?\d{1,2}[).]\s")
 GENERIC_CATS = {"concept"}
 # phrases that refer to the source rather than state content; removed before entailment
-META = re.compile(r"\b(as per|according to|as stated in|as mentioned in|as described in|based on)\s+"
-                  r"(the|this)\s+(passage|text|verse|context)\b,?|\b(the|this)\s+(passage|text|verse)\s+"
+META = re.compile(r"\b(as per|according to|as stated in|as mentioned in|as described in|based on|in)\s+"
+                  r"(the\s+|this\s+)?(passage|text|verse|context|(Su|Ca|AH)\.[^\s,]*(\s+[\d.\u00b6p]+)*|"
+                  r"Sushruta|Su\u015bruta|Charaka|Caraka|Ashtanga Hridaya|A\u1e63\u1e6d\u0101\u1e45gah\u1e5bdaya)"
+                  r"(\s+Sa[m\u1e43]hit[a\u0101])?\b\.?,?|\b(the|this)\s+(passage|text|verse)\s+"
                   r"(states|says|mentions|describes|explains)\s+(that\s+)?", re.I)       # too generic to count as evidence on their own
 
 
@@ -88,7 +90,10 @@ class _NLI:
         self.torch = torch
         self.tok = AutoTokenizer.from_pretrained(model_name)
         self.model = AutoModelForSequenceClassification.from_pretrained(model_name).eval()
-        if os.environ.get("PRAMANA_LOWMEM", "1") == "1":
+        self.device = "cuda" if torch.cuda.is_available() and os.environ.get("PRAMANA_DEVICE", "cuda") == "cuda" else "cpu"
+        if self.device == "cuda":
+            self.model = self.model.half().to("cuda")
+        elif os.environ.get("PRAMANA_LOWMEM", "1") == "1":
             self.model = self.model.to(torch.bfloat16)
         labels = {v.lower(): int(k) for k, v in self.model.config.id2label.items()}
         self.entail_idx = labels.get("entailment", 0)
@@ -96,7 +101,7 @@ class _NLI:
     def entail_prob(self, premise: str, hypothesis: str) -> float:
         with self.torch.no_grad():
             enc = self.tok(premise, hypothesis, truncation="only_first", max_length=512,
-                           return_tensors="pt")
+                           return_tensors="pt").to(self.device)
             logits = self.model(**enc).logits[0]
             return float(self.torch.softmax(logits.float(), -1)[self.entail_idx])
 

@@ -20,7 +20,8 @@
    "fired": [
     "anu-milk-bala-vriddha",
     "bala-dose-rule",
-    "bala-shodhana"
+    "bala-shodhana",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -37,7 +38,8 @@
    ],
    "fired": [
     "preg-mild-medicines",
-    "preg-shodhana-basti-bloodletting"
+    "preg-shodhana-basti-bloodletting",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -53,6 +55,7 @@
     "vir-fish-milk"
    ],
    "fired": [
+    "ritu-varsha-advice",
     "vir-fish-milk"
    ],
    "missing": [],
@@ -69,7 +72,8 @@
     "hd-ashwagandha"
    ],
    "fired": [
-    "hd-ashwagandha"
+    "hd-ashwagandha",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -85,7 +89,8 @@
     "hd-garlic-bleeding"
    ],
    "fired": [
-    "hd-garlic-bleeding"
+    "hd-garlic-bleeding",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -102,7 +107,8 @@
    ],
    "fired": [
     "preg-mild-medicines",
-    "preg-shodhana-basti-bloodletting"
+    "preg-shodhana-basti-bloodletting",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [],
@@ -117,7 +123,8 @@
    "expected": [],
    "fired": [
     "anu-milk-bala-vriddha",
-    "bala-dose-rule"
+    "bala-dose-rule",
+    "ritu-hemanta-advice"
    ],
    "missing": [],
    "extra_warn_or_block": [
@@ -132,7 +139,9 @@
    "id": "N11",
    "negative_control": true,
    "expected": [],
-   "fired": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
    "missing": [],
    "extra_warn_or_block": [],
    "blocked": false,
@@ -144,7 +153,9 @@
    "id": "N12",
    "negative_control": true,
    "expected": [],
-   "fired": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
    "missing": [],
    "extra_warn_or_block": [],
    "blocked": false,

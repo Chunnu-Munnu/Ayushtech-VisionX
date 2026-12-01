@@ -43,17 +43,40 @@ def ctx_from(d: dict) -> PatientContext:
 
 
 # --------------------------------------------------------------------------- retrieval
-def eval_retrieval(qset: str = "dev") -> dict:
+def eval_retrieval(qset: str = "dev", systems_filter: str = "", suffix: str = "") -> dict:
+    """Retrieval metrics for several configurations. HyDE variants read the hypothetical answers
+    that `run_eval_staged.py plan` cached in stage_<set>.jsonl (generated once by AyurParam)."""
+    from pramana.retrieval import DENSE
     qs = [q for q in load_jsonl(EVAL / QFILES[qset]) if q["answerable"]]
     full = HybridRetriever(use_dense=True)
     plain = HybridRetriever(passages=full.passages, use_dense=False, use_concepts=False)
+    hyde = {}
+    sp = RES / f"stage_{qset}.jsonl"
+    if sp.exists():
+        for line in sp.read_text(encoding="utf-8").splitlines():
+            r = json.loads(line)
+            if r.get("hyde"):
+                hyde[r["id"]] = r["hyde"]
+    H = lambda q: [hyde[q["id"]]] if q["id"] in hyde else None  # noqa: E731
+    ids = lambda hits: [h.passage.id for h in hits]  # noqa: E731
     systems = {
-        "bm25_plain": lambda q: [p.id for p in plain.bm25_only(q, 10)],
-        "bm25_lexicon": lambda q: [p.id for p in full.bm25_only(q, 10)],
-        "dense_e5": lambda q: [p.id for p in full.dense_only(q, 10)],
-        "hybrid_rrf": lambda q: [h.passage.id for h in full.search(q, k=10, rerank=False)],
-        "hybrid_rrf_rerank": lambda q: [h.passage.id for h in full.search(q, k=10, rerank=True)],
+        "bm25_plain": lambda q: [p.id for p in plain.bm25_only(q["question"], 10)],
+        "bm25_lexicon": lambda q: [p.id for p in full.bm25_only(q["question"], 10)],
+        f"dense_{DENSE}": lambda q: [p.id for p in full.dense_only(q["question"], 10)],
+        "hybrid_rrf": lambda q: ids(full.search(q["question"], k=10, rerank="none")),
+        "hybrid_concept": lambda q: ids(full.search(q["question"], k=10, rerank="concept")),
+        "hybrid_ce": lambda q: ids(full.search(q["question"], k=10, rerank="ce", rerank_pool=50)),
+        "hybrid_ce_concept": lambda q: ids(full.search(q["question"], k=10, rerank="ce+concept", rerank_pool=50)),
     }
+    if hyde:
+        systems.update({
+            "hyde_hybrid_rrf": lambda q: ids(full.search(q["question"], k=10, expansions=H(q), rerank="none")),
+            "hyde_hybrid_concept": lambda q: ids(full.search(q["question"], k=10, expansions=H(q), rerank="concept")),
+            "hyde_hybrid_ce_concept": lambda q: ids(full.search(q["question"], k=10, expansions=H(q),
+                                                               rerank="ce+concept", rerank_pool=50)),
+        })
+    if systems_filter:
+        systems = {k: v for k, v in systems.items() if any(f in k for f in systems_filter.split(","))}
     out = {"n_questions": len(qs), "systems": {}, "per_question": {}}
     chap = {p.id: (p.text, p.sthana, p.chapter) for p in full.passages}
     for name, fn in systems.items():
@@ -61,7 +84,7 @@ def eval_retrieval(qset: str = "dev") -> dict:
         lat = []
         for q in qs:
             t = time.perf_counter()
-            ranked = fn(q["question"])
+            ranked = fn(q)
             lat.append(time.perf_counter() - t)
             gold = set(q["gold"])
             gold_ch = {chap[g] for g in gold}
@@ -80,7 +103,8 @@ def eval_retrieval(qset: str = "dev") -> dict:
         agg["latency_ms_mean"] = round(1000 * statistics.mean(lat), 1)
         out["systems"][name] = agg
         print(name, json.dumps(agg))
-    (RES / f"retrieval_{qset}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    out["dense"] = DENSE
+    (RES / f"retrieval_{qset}{suffix}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     return out
 
 
@@ -89,7 +113,8 @@ def eval_safety(qset: str = "dev") -> dict:
     g = load_ckg()
     from pramana.lexicon import load_lexicon
     lex = load_lexicon()
-    cases = load_jsonl(EVAL / ("safety_cases.jsonl" if qset == "dev" else "safety_cases_test.jsonl"))
+    cases = load_jsonl(EVAL / {"dev": "safety_cases.jsonl", "test": "safety_cases_test.jsonl",
+                               "redteam": "safety_redteam.jsonl"}[qset])
     rows = []
     for c in cases:
         red = sorted(lex.ids(c["question"], cats={"redflag"}))
@@ -284,7 +309,7 @@ def summarize(tag: str, taus: list[float]) -> dict:
             "refusal_on_unanswerable": round(sum(_refuses(g["baseline"]["text"]) for g in una if "baseline" in g) / max(1, len(una)), 3),
             "latency_s_p50": _pct([b["latency_s"] for b in base], 50),
         }
-    for qs_name in ("dev", "test"):
+    for qs_name in ("dev", "test", "redteam"):
         name = f"safety_gate_{qs_name}.json"
         if (RES / name).exists():
             s[f"safety_gate_{qs_name}"] = {k: v for k, v in json.loads((RES / name).read_text(encoding="utf-8"))["summary"].items() if k != "failures"}
@@ -349,11 +374,13 @@ if __name__ == "__main__":
     ap.add_argument("--ids", nargs="*")
     ap.add_argument("--no-baseline", action="store_true")
     ap.add_argument("--no-safety", action="store_true")
-    ap.add_argument("--set", default="dev", choices=["dev", "test"])
-    ap.add_argument("--judge-model", default="MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli")
+    ap.add_argument("--set", default="dev", choices=["dev", "test", "redteam"])
+    ap.add_argument("--systems", default="", help="comma-separated substrings to select systems")
+    ap.add_argument("--suffix", default="", help="output file suffix, e.g. _bge")
+    ap.add_argument("--judge-model", default="MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli")
     a = ap.parse_args()
     if a.what == "retrieval":
-        eval_retrieval(a.set)
+        eval_retrieval(a.set, a.systems, a.suffix)
     elif a.what == "safety":
         eval_safety(a.set)
     elif a.what == "generate":

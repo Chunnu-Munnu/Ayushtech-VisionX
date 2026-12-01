@@ -276,3 +276,20 @@
 - {id: q_dense, cat: gloss, en: [dense, thick], hi: [सांद्र, गाढ़ा], iast: [sāndra]}
 - {id: q_liquid, cat: gloss, en: [liquid, fluid], hi: [द्रव, तरल], iast: [drava]}
 - {id: q_quality, cat: gloss, en: [quality, qualities, properties, property, attributes], hi: [गुण], iast: [guṇa]}
+
+# ---------------------------------------------------------------- Added for Dinacarya / procedure rules (AH Sutrasthana 2, 18, 19, 21)
+- {id: bathing, cat: lifestyle, en: [bath, bathing, head bath, shower], hi: [नहाना, स्नान], iast: [snāna]}
+- {id: betel, cat: lifestyle, en: [betel, betel leaf, paan, tambula], hi: [पान, तांबूल], iast: [tāmbūla]}
+- {id: dhumapana, cat: therapy, en: [medicated smoke, medicated smoking, dhumapana, herbal smoking], hi: [धूमपान], iast: [dhūmapāna, dhūma]}
+- {id: banana, cat: ahara, en: [banana, plantain], hi: [केला], iast: [kadalī, kadala]}
+- {id: chicken, cat: ahara, en: [chicken, hen], hi: [मुर्गा, चिकन], iast: [kukkuṭa]}
+- {id: facial_palsy, cat: vyadhi, en: [facial palsy, facial paralysis, bells palsy, ardita], hi: [लकवा चेहरे का, अर्दित], iast: [ardita]}
+- {id: eye_disease, cat: vyadhi, en: [eye disease, eye problem, conjunctivitis, eye infection, red eyes], hi: [आंख की बीमारी, नेत्र रोग], iast: [netraroga, timira]}
+- {id: ear_disease, cat: vyadhi, en: [ear disease, ear infection, earache, ear pain], hi: [कान का दर्द, कर्ण रोग], iast: [karṇaroga]}
+- {id: rhinitis, cat: vyadhi, en: [rhinitis, cold and runny nose, runny nose, sinusitis, coryza], hi: [जुकाम, सर्दी जुकाम, पीनस], iast: [pīnasa, pratiśyāya]}
+- {id: flatulence, cat: vyadhi, en: [flatulence, bloating, gas, abdominal distension], hi: [पेट फूलना, गैस, आध्मान], iast: [ādhmāna, ānāha]}
+- {id: raktapitta, cat: vyadhi, en: [bleeding disorder, nosebleed, bleeding, raktapitta], hi: [नकसीर, रक्तपित्त], iast: [raktapitta, pittāsra, pittāsṛj]}
+- {id: intoxication, cat: vyadhi, en: [drunk, intoxicated, intoxication, hangover], hi: [नशा], iast: [mada]}
+- {id: heart_disease, cat: vyadhi, en: [heart disease, heart problem, cardiac disease, angina], hi: [हृदय रोग, दिल की बीमारी], iast: [hṛdroga]}
+- {id: after_meal, cat: lifestyle, en: [after a meal, after eating, after food, full stomach, just ate], hi: [खाने के बाद, भोजन के बाद], iast: [bhuktavat]}
+- {id: hiccup_v, cat: vyadhi, en: [hiccup, hiccups], hi: [हिचकी], iast: [hidhmā]}

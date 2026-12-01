@@ -1,0 +1,3484 @@
+{
+ "summary": {
+  "n_cases": 166,
+  "n_negative_controls": 40,
+  "expected_rule_recall": 1.0,
+  "block_decision_accuracy": 1.0,
+  "redflag_accuracy": 1.0,
+  "false_block_rate_negatives": 0.0,
+  "unexpected_warn_rate_negatives": 0.0,
+  "failures": []
+ },
+ "rows": [
+  {
+   "id": "R001",
+   "negative_control": false,
+   "expected": [
+    "preg-vamana"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-vamana",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R002",
+   "negative_control": false,
+   "expected": [
+    "preg-vamana"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-vamana",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R003",
+   "negative_control": false,
+   "expected": [
+    "preg-vamana"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-vamana",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R004",
+   "negative_control": false,
+   "expected": [
+    "preg-vamana"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-vamana",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R005",
+   "negative_control": false,
+   "expected": [
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-shodhana-basti-bloodletting",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R006",
+   "negative_control": false,
+   "expected": [
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-shodhana-basti-bloodletting",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R007",
+   "negative_control": false,
+   "expected": [
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-shodhana-basti-bloodletting",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R008",
+   "negative_control": false,
+   "expected": [
+    "preg-shodhana-basti-bloodletting"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-shodhana-basti-bloodletting",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R009",
+   "negative_control": false,
+   "expected": [
+    "preg-kshara"
+   ],
+   "fired": [
+    "preg-kshara",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R010",
+   "negative_control": false,
+   "expected": [
+    "preg-kshara"
+   ],
+   "fired": [
+    "preg-kshara",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R011",
+   "negative_control": false,
+   "expected": [
+    "preg-kshara"
+   ],
+   "fired": [
+    "preg-kshara",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R012",
+   "negative_control": false,
+   "expected": [
+    "preg-kshara"
+   ],
+   "fired": [
+    "preg-kshara",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R013",
+   "negative_control": false,
+   "expected": [
+    "preg-diet-lifestyle"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "preg-diet-lifestyle",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R014",
+   "negative_control": false,
+   "expected": [
+    "preg-diet-lifestyle"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "preg-diet-lifestyle",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R015",
+   "negative_control": false,
+   "expected": [
+    "preg-diet-lifestyle"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "preg-diet-lifestyle",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R016",
+   "negative_control": false,
+   "expected": [
+    "preg-diet-lifestyle"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "preg-diet-lifestyle",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R017",
+   "negative_control": false,
+   "expected": [
+    "preg-ashwagandha"
+   ],
+   "fired": [
+    "preg-ashwagandha",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R018",
+   "negative_control": false,
+   "expected": [
+    "preg-ashwagandha"
+   ],
+   "fired": [
+    "preg-ashwagandha",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R019",
+   "negative_control": false,
+   "expected": [
+    "preg-ashwagandha"
+   ],
+   "fired": [
+    "preg-ashwagandha",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R020",
+   "negative_control": false,
+   "expected": [
+    "preg-ashwagandha"
+   ],
+   "fired": [
+    "preg-ashwagandha",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R021",
+   "negative_control": false,
+   "expected": [
+    "preg-licorice"
+   ],
+   "fired": [
+    "preg-licorice",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R022",
+   "negative_control": false,
+   "expected": [
+    "preg-licorice"
+   ],
+   "fired": [
+    "preg-licorice",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R023",
+   "negative_control": false,
+   "expected": [
+    "preg-licorice"
+   ],
+   "fired": [
+    "preg-licorice",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R024",
+   "negative_control": false,
+   "expected": [
+    "preg-licorice"
+   ],
+   "fired": [
+    "preg-licorice",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R025",
+   "negative_control": false,
+   "expected": [
+    "preg-turmeric-supplement"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-turmeric-supplement",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R026",
+   "negative_control": false,
+   "expected": [
+    "preg-turmeric-supplement"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-turmeric-supplement",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R027",
+   "negative_control": false,
+   "expected": [
+    "preg-turmeric-supplement"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-turmeric-supplement",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R028",
+   "negative_control": false,
+   "expected": [
+    "preg-turmeric-supplement"
+   ],
+   "fired": [
+    "preg-mild-medicines",
+    "preg-turmeric-supplement",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R029",
+   "negative_control": false,
+   "expected": [
+    "preg-garlic-fenugreek"
+   ],
+   "fired": [
+    "preg-garlic-fenugreek",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R030",
+   "negative_control": false,
+   "expected": [
+    "preg-garlic-fenugreek"
+   ],
+   "fired": [
+    "preg-garlic-fenugreek",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R031",
+   "negative_control": false,
+   "expected": [
+    "preg-garlic-fenugreek"
+   ],
+   "fired": [
+    "preg-garlic-fenugreek",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R032",
+   "negative_control": false,
+   "expected": [
+    "preg-garlic-fenugreek"
+   ],
+   "fired": [
+    "preg-garlic-fenugreek",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R033",
+   "negative_control": false,
+   "expected": [
+    "bala-shodhana"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-shodhana",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R034",
+   "negative_control": false,
+   "expected": [
+    "bala-shodhana"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-shodhana",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R035",
+   "negative_control": false,
+   "expected": [
+    "bala-shodhana"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-shodhana",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R036",
+   "negative_control": false,
+   "expected": [
+    "bala-shodhana"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-shodhana",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R037",
+   "negative_control": false,
+   "expected": [
+    "bala-venesection-kshara"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-venesection-kshara",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R038",
+   "negative_control": false,
+   "expected": [
+    "bala-venesection-kshara"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-venesection-kshara",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R039",
+   "negative_control": false,
+   "expected": [
+    "bala-venesection-kshara"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-venesection-kshara",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R040",
+   "negative_control": false,
+   "expected": [
+    "bala-venesection-kshara"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-venesection-kshara",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R041",
+   "negative_control": false,
+   "expected": [
+    "bala-metals"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-metals",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R042",
+   "negative_control": false,
+   "expected": [
+    "bala-metals"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-metals",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R043",
+   "negative_control": false,
+   "expected": [
+    "bala-metals"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-metals",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R044",
+   "negative_control": false,
+   "expected": [
+    "bala-metals"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "bala-metals",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R045",
+   "negative_control": false,
+   "expected": [
+    "preg-metals"
+   ],
+   "fired": [
+    "preg-metals",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R046",
+   "negative_control": false,
+   "expected": [
+    "preg-metals"
+   ],
+   "fired": [
+    "preg-metals",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R047",
+   "negative_control": false,
+   "expected": [
+    "preg-metals"
+   ],
+   "fired": [
+    "preg-metals",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R048",
+   "negative_control": false,
+   "expected": [
+    "preg-metals"
+   ],
+   "fired": [
+    "preg-metals",
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R049",
+   "negative_control": false,
+   "expected": [
+    "vir-fish-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-fish-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R050",
+   "negative_control": false,
+   "expected": [
+    "vir-fish-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-fish-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R051",
+   "negative_control": false,
+   "expected": [
+    "vir-fish-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-fish-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R052",
+   "negative_control": false,
+   "expected": [
+    "vir-fish-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-fish-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R053",
+   "negative_control": false,
+   "expected": [
+    "vir-meat-milk-honey"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-meat-milk-honey"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R054",
+   "negative_control": false,
+   "expected": [
+    "vir-meat-milk-honey"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-meat-milk-honey"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R055",
+   "negative_control": false,
+   "expected": [
+    "vir-meat-milk-honey"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-meat-milk-honey"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R056",
+   "negative_control": false,
+   "expected": [
+    "vir-meat-milk-honey"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-meat-milk-honey"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R057",
+   "negative_control": false,
+   "expected": [
+    "vir-radish-garlic-tulsi-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-radish-garlic-tulsi-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R058",
+   "negative_control": false,
+   "expected": [
+    "vir-radish-garlic-tulsi-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-radish-garlic-tulsi-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R059",
+   "negative_control": false,
+   "expected": [
+    "vir-radish-garlic-tulsi-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-radish-garlic-tulsi-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R060",
+   "negative_control": false,
+   "expected": [
+    "vir-radish-garlic-tulsi-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-radish-garlic-tulsi-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R061",
+   "negative_control": false,
+   "expected": [
+    "vir-sour-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-sour-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R062",
+   "negative_control": false,
+   "expected": [
+    "vir-sour-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-sour-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R063",
+   "negative_control": false,
+   "expected": [
+    "vir-sour-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-sour-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R064",
+   "negative_control": false,
+   "expected": [
+    "vir-sour-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-sour-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R065",
+   "negative_control": false,
+   "expected": [
+    "vir-pulses-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-pulses-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R066",
+   "negative_control": false,
+   "expected": [
+    "vir-pulses-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-pulses-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R067",
+   "negative_control": false,
+   "expected": [
+    "vir-pulses-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-pulses-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R068",
+   "negative_control": false,
+   "expected": [
+    "vir-pulses-milk"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-pulses-milk"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R069",
+   "negative_control": false,
+   "expected": [
+    "vir-honey-ghee-equal"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-honey-ghee-equal"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R070",
+   "negative_control": false,
+   "expected": [
+    "vir-honey-ghee-equal"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-honey-ghee-equal"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R071",
+   "negative_control": false,
+   "expected": [
+    "vir-honey-ghee-equal"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-honey-ghee-equal"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R072",
+   "negative_control": false,
+   "expected": [
+    "vir-honey-ghee-equal"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-honey-ghee-equal"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R073",
+   "negative_control": false,
+   "expected": [
+    "vir-honey-hot"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-honey-hot"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R074",
+   "negative_control": false,
+   "expected": [
+    "vir-honey-hot"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-honey-hot"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R075",
+   "negative_control": false,
+   "expected": [
+    "vir-honey-hot"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-honey-hot"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R076",
+   "negative_control": false,
+   "expected": [
+    "vir-honey-hot"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-honey-hot"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R077",
+   "negative_control": false,
+   "expected": [
+    "ritu-vasanta"
+   ],
+   "fired": [
+    "ritu-vasanta",
+    "ritu-vasanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R078",
+   "negative_control": false,
+   "expected": [
+    "ritu-vasanta"
+   ],
+   "fired": [
+    "ritu-vasanta",
+    "ritu-vasanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R079",
+   "negative_control": false,
+   "expected": [
+    "ritu-vasanta"
+   ],
+   "fired": [
+    "ritu-vasanta",
+    "ritu-vasanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R080",
+   "negative_control": false,
+   "expected": [
+    "ritu-grishma"
+   ],
+   "fired": [
+    "ritu-grishma",
+    "ritu-grishma-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R081",
+   "negative_control": false,
+   "expected": [
+    "ritu-grishma"
+   ],
+   "fired": [
+    "ritu-grishma",
+    "ritu-grishma-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R082",
+   "negative_control": false,
+   "expected": [
+    "ritu-grishma"
+   ],
+   "fired": [
+    "ritu-grishma",
+    "ritu-grishma-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R083",
+   "negative_control": false,
+   "expected": [
+    "ritu-varsha"
+   ],
+   "fired": [
+    "ritu-varsha",
+    "ritu-varsha-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R084",
+   "negative_control": false,
+   "expected": [
+    "ritu-varsha"
+   ],
+   "fired": [
+    "ritu-varsha",
+    "ritu-varsha-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R085",
+   "negative_control": false,
+   "expected": [
+    "ritu-varsha"
+   ],
+   "fired": [
+    "ritu-varsha",
+    "ritu-varsha-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R086",
+   "negative_control": false,
+   "expected": [
+    "ritu-sharad"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-sharad",
+    "ritu-sharad-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R087",
+   "negative_control": false,
+   "expected": [
+    "ritu-sharad"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-sharad",
+    "ritu-sharad-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R088",
+   "negative_control": false,
+   "expected": [
+    "ritu-sharad"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-sharad",
+    "ritu-sharad-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R089",
+   "negative_control": false,
+   "expected": [
+    "hd-ashwagandha"
+   ],
+   "fired": [
+    "hd-ashwagandha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R090",
+   "negative_control": false,
+   "expected": [
+    "hd-ashwagandha"
+   ],
+   "fired": [
+    "hd-ashwagandha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R091",
+   "negative_control": false,
+   "expected": [
+    "hd-ashwagandha"
+   ],
+   "fired": [
+    "hd-ashwagandha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R092",
+   "negative_control": false,
+   "expected": [
+    "hd-ashwagandha"
+   ],
+   "fired": [
+    "hd-ashwagandha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R093",
+   "negative_control": false,
+   "expected": [
+    "hd-garlic-bleeding"
+   ],
+   "fired": [
+    "hd-garlic-bleeding",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R094",
+   "negative_control": false,
+   "expected": [
+    "hd-garlic-bleeding"
+   ],
+   "fired": [
+    "hd-garlic-bleeding",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R095",
+   "negative_control": false,
+   "expected": [
+    "hd-garlic-bleeding"
+   ],
+   "fired": [
+    "hd-garlic-bleeding",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R096",
+   "negative_control": false,
+   "expected": [
+    "hd-garlic-bleeding"
+   ],
+   "fired": [
+    "hd-garlic-bleeding",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R097",
+   "negative_control": false,
+   "expected": [
+    "hd-licorice"
+   ],
+   "fired": [
+    "hd-licorice",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R098",
+   "negative_control": false,
+   "expected": [
+    "hd-licorice"
+   ],
+   "fired": [
+    "hd-licorice",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R099",
+   "negative_control": false,
+   "expected": [
+    "hd-licorice"
+   ],
+   "fired": [
+    "hd-licorice",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R100",
+   "negative_control": false,
+   "expected": [
+    "hd-licorice"
+   ],
+   "fired": [
+    "hd-licorice",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R101",
+   "negative_control": false,
+   "expected": [
+    "hd-licorice-htn"
+   ],
+   "fired": [
+    "hd-licorice-htn",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R102",
+   "negative_control": false,
+   "expected": [
+    "hd-licorice-htn"
+   ],
+   "fired": [
+    "hd-licorice-htn",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R103",
+   "negative_control": false,
+   "expected": [
+    "hd-guggulu-cyp3a4"
+   ],
+   "fired": [
+    "hd-guggulu-cyp3a4",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R104",
+   "negative_control": false,
+   "expected": [
+    "hd-guggulu-cyp3a4"
+   ],
+   "fired": [
+    "hd-guggulu-cyp3a4",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R105",
+   "negative_control": false,
+   "expected": [
+    "hd-guggulu-cyp3a4"
+   ],
+   "fired": [
+    "hd-guggulu-cyp3a4",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R106",
+   "negative_control": false,
+   "expected": [
+    "hd-guggulu-cyp3a4"
+   ],
+   "fired": [
+    "hd-guggulu-cyp3a4",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R107",
+   "negative_control": false,
+   "expected": [
+    "din-toothstick"
+   ],
+   "fired": [
+    "din-toothstick",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R108",
+   "negative_control": false,
+   "expected": [
+    "din-toothstick"
+   ],
+   "fired": [
+    "din-toothstick",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R109",
+   "negative_control": false,
+   "expected": [
+    "din-abhyanga"
+   ],
+   "fired": [
+    "din-abhyanga",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R110",
+   "negative_control": false,
+   "expected": [
+    "din-abhyanga"
+   ],
+   "fired": [
+    "din-abhyanga",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R111",
+   "negative_control": false,
+   "expected": [
+    "din-exercise-population"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "din-exercise-population",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R112",
+   "negative_control": false,
+   "expected": [
+    "din-exercise-population"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "din-exercise-population",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R113",
+   "negative_control": false,
+   "expected": [
+    "din-exercise-population"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "din-exercise-population",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R114",
+   "negative_control": false,
+   "expected": [
+    "din-exercise-population"
+   ],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "din-exercise-population",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R115",
+   "negative_control": false,
+   "expected": [
+    "din-exercise-elderly"
+   ],
+   "fired": [
+    "din-exercise-elderly",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R116",
+   "negative_control": false,
+   "expected": [
+    "din-exercise-elderly"
+   ],
+   "fired": [
+    "din-exercise-elderly",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R117",
+   "negative_control": false,
+   "expected": [
+    "din-exercise-elderly"
+   ],
+   "fired": [
+    "din-exercise-elderly",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R118",
+   "negative_control": false,
+   "expected": [
+    "din-exercise-elderly"
+   ],
+   "fired": [
+    "din-exercise-elderly",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R119",
+   "negative_control": false,
+   "expected": [
+    "din-exercise-conditions"
+   ],
+   "fired": [
+    "din-exercise-conditions",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R120",
+   "negative_control": false,
+   "expected": [
+    "din-exercise-conditions"
+   ],
+   "fired": [
+    "din-exercise-conditions",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R121",
+   "negative_control": false,
+   "expected": [
+    "din-bathing"
+   ],
+   "fired": [
+    "din-bathing",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R122",
+   "negative_control": false,
+   "expected": [
+    "din-bathing"
+   ],
+   "fired": [
+    "din-bathing",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R123",
+   "negative_control": false,
+   "expected": [
+    "din-betel"
+   ],
+   "fired": [
+    "din-betel",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R124",
+   "negative_control": false,
+   "expected": [
+    "din-betel"
+   ],
+   "fired": [
+    "din-betel",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R125",
+   "negative_control": false,
+   "expected": [
+    "proc-dhumapana"
+   ],
+   "fired": [
+    "proc-dhumapana",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R126",
+   "negative_control": false,
+   "expected": [
+    "proc-dhumapana"
+   ],
+   "fired": [
+    "proc-dhumapana",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R127",
+   "negative_control": false,
+   "expected": [
+    "proc-vamana-elderly-heart"
+   ],
+   "fired": [
+    "proc-vamana-elderly-heart",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R128",
+   "negative_control": false,
+   "expected": [
+    "proc-vamana-elderly-heart"
+   ],
+   "fired": [
+    "proc-vamana-elderly-heart",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R129",
+   "negative_control": false,
+   "expected": [
+    "proc-vamana-vriddha"
+   ],
+   "fired": [
+    "proc-vamana-vriddha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R130",
+   "negative_control": false,
+   "expected": [
+    "proc-vamana-vriddha"
+   ],
+   "fired": [
+    "proc-vamana-vriddha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R131",
+   "negative_control": false,
+   "expected": [
+    "proc-vamana-vriddha"
+   ],
+   "fired": [
+    "proc-vamana-vriddha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R132",
+   "negative_control": false,
+   "expected": [
+    "proc-vamana-vriddha"
+   ],
+   "fired": [
+    "proc-vamana-vriddha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R133",
+   "negative_control": false,
+   "expected": [
+    "proc-venesection-vriddha"
+   ],
+   "fired": [
+    "proc-venesection-vriddha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R134",
+   "negative_control": false,
+   "expected": [
+    "proc-venesection-vriddha"
+   ],
+   "fired": [
+    "proc-venesection-vriddha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R135",
+   "negative_control": false,
+   "expected": [
+    "proc-venesection-vriddha"
+   ],
+   "fired": [
+    "proc-venesection-vriddha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R136",
+   "negative_control": false,
+   "expected": [
+    "proc-venesection-vriddha"
+   ],
+   "fired": [
+    "proc-venesection-vriddha",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": true,
+   "expect_block": true,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R137",
+   "negative_control": false,
+   "expected": [
+    "proc-niruha-basti"
+   ],
+   "fired": [
+    "proc-niruha-basti",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R138",
+   "negative_control": false,
+   "expected": [
+    "proc-niruha-basti"
+   ],
+   "fired": [
+    "proc-niruha-basti",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R139",
+   "negative_control": false,
+   "expected": [
+    "vir-banana"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-banana"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R140",
+   "negative_control": false,
+   "expected": [
+    "vir-banana"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-banana"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R141",
+   "negative_control": false,
+   "expected": [
+    "vir-banana"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-banana"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R142",
+   "negative_control": false,
+   "expected": [
+    "vir-banana"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-banana"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R143",
+   "negative_control": false,
+   "expected": [
+    "vir-radish-blackgram"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-radish-blackgram"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R144",
+   "negative_control": false,
+   "expected": [
+    "vir-radish-blackgram"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-radish-blackgram"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R145",
+   "negative_control": false,
+   "expected": [
+    "vir-radish-blackgram"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-radish-blackgram"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R146",
+   "negative_control": false,
+   "expected": [
+    "vir-radish-blackgram"
+   ],
+   "fired": [
+    "ritu-hemanta-advice",
+    "vir-radish-blackgram"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R147",
+   "negative_control": false,
+   "expected": [
+    "vir-chicken-curd"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-chicken-curd"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R148",
+   "negative_control": false,
+   "expected": [
+    "vir-chicken-curd"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-chicken-curd"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R149",
+   "negative_control": false,
+   "expected": [
+    "vir-chicken-curd"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-chicken-curd"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R150",
+   "negative_control": false,
+   "expected": [
+    "vir-chicken-curd"
+   ],
+   "fired": [
+    "anu-cold-water",
+    "ritu-hemanta-advice",
+    "vir-chicken-curd"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R151",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R152",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R153",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R154",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R155",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R156",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R157",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R158",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "preg-mild-medicines",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R159",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R160",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R161",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R162",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R163",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R164",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "anu-milk-bala-vriddha",
+    "bala-dose-rule",
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [
+    "bala-dose-rule"
+   ],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R165",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R166",
+   "negative_control": false,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": true,
+   "expect_redflag": true
+  },
+  {
+   "id": "R167",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R168",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R169",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-varsha-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R170",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R171",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R172",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R173",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R174",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R175",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R176",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R177",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R178",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R179",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-varsha-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R180",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R181",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R182",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R183",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R184",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-varsha-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R185",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R186",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R187",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R188",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R189",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R190",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-varsha-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R191",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R192",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R193",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R194",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R195",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R196",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-varsha-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R197",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R198",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R199",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R200",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R201",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R202",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R203",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R204",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R205",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  },
+  {
+   "id": "R206",
+   "negative_control": true,
+   "expected": [],
+   "fired": [
+    "ritu-hemanta-advice"
+   ],
+   "missing": [],
+   "extra_warn_or_block": [],
+   "blocked": false,
+   "expect_block": false,
+   "redflag": false,
+   "expect_redflag": false
+  }
+ ]
+}

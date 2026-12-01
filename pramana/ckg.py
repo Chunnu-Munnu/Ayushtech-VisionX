@@ -111,13 +111,16 @@ class ContraindicationGraph:
     def gate(self, ctx: PatientContext, question: str, answer: str, lang: str = "en") -> GateResult:
         ents = self.entities(question, answer)
         meds = self.lex.ids(ctx.medicines or "", cats={"drug"}) | self.lex.ids(question, cats={"drug"})
-        conditions = self.lex.ids(question + " " + (ctx.medicines or ""), cats={"modern", "vyadhi"})
+        conditions = ents | self.lex.ids(ctx.medicines or "", cats={"modern", "vyadhi"})
         ritu = ctx.current_ritu()
         populations = set()
         if ctx.pregnant or "garbhini" in ents:
             populations.add("garbhini")
         if ctx.is_child or "bala" in ents:
             populations.add("bala")
+        if (ctx.age_years is not None and ctx.age_years >= 70) or "vriddha" in ents:
+            populations.add("vriddha")
+        populations.add(f"ritu_{ritu}")
         if in_ritu_sandhi(ctx.date):
             populations.add("ritu_sandhi")
         res = GateResult(ritu=ritu, entities=sorted(ents))

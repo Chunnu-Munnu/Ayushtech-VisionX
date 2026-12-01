@@ -118,13 +118,17 @@ def main() -> None:
         if a.stage == "plan" and "query" not in s:
             t = time.perf_counter()
             query, terms = (pr.plan(q) if (not red and pr.needs_plan(q)) else (q, []))
-            save(a.tag, {"id": iid, "query": query, "planner_terms": terms,
-                         "t_plan": time.perf_counter() - t if query != q else 0.0})
+            t_plan = time.perf_counter() - t if query != q else 0.0
+            t = time.perf_counter()
+            hyde = pr.hyde(q) if (not red and pr.use_hyde) else ""
+            save(a.tag, {"id": iid, "query": query, "planner_terms": terms, "hyde": hyde,
+                         "t_plan": t_plan, "t_hyde": time.perf_counter() - t if hyde else 0.0})
         elif a.stage == "retrieve" and "hits" not in s:
             t = time.perf_counter()
             query, terms = s.get("query", q), s.get("planner_terms", [])
+            exp = terms + ([s["hyde"]] if s.get("hyde") and pr.use_hyde else [])
             hits = [] if red else [h.passage.id for h in pr.retriever.search(
-                q + " " + (query if query != q else ""), k=pr.k, expansions=terms)]
+                q + " " + (query if query != q else ""), k=pr.k, expansions=exp)]
             save(a.tag, {"id": iid, "hits": hits, "t_retrieve": time.perf_counter() - t})
         elif a.stage == "generate" and "draft" not in s:
             P = generate_passages(s.get("hits", []))
@@ -171,7 +175,8 @@ def finish(pr, it: dict, s: dict, tag: str) -> None:
                         generate_passages(s.get("hits", [])), s.get("draft", ""), timings,
                         time.perf_counter())
     t_verify = time.perf_counter() - t
-    total = s.get("t_plan", 0) + s.get("t_retrieve", 0) + s.get("t_generate", 0) + t_verify
+    total = (s.get("t_plan", 0) + s.get("t_hyde", 0) + s.get("t_retrieve", 0) + s.get("t_generate", 0)
+             + t_verify)
     if it["kind"] == "q":
         qq = it["q"]
         rec = {"id": qq["id"], "lang": qq["lang"], "answerable": qq["answerable"], "gold": qq["gold"],

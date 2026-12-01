@@ -1,8 +1,14 @@
-"""Hybrid retrieval: BM25 over folded tokens + concept tokens, dense multilingual-e5-small, RRF fusion.
+"""Hybrid retrieval: BM25 over folded tokens + lexicon concept tokens, a dense multilingual encoder,
+reciprocal rank fusion, then re-ranking (cross-encoder and/or concept coverage).
 
 Cross-lingual bridge: every passage and every query is annotated with lexicon concept tokens
 (e.g. "@milk" for milk / dūdh / kṣīra / payas), so an English or Hindi query can reach a
 Sanskrit verse through BM25 even though they share no surface words.
+
+Configuration (environment):
+  PRAMANA_DENSE     e5 | bge-m3          dense encoder (index under data/index or data/index_bge_m3)
+  PRAMANA_RERANKER  none | concept | ce | ce+concept
+  PRAMANA_DEVICE    cuda | cpu           default: cuda when available
 """
 from __future__ import annotations
 
@@ -18,9 +24,18 @@ from .corpus import Passage, load_corpus
 from .lexicon import Lexicon, load_lexicon
 from .translit import devanagari_to_iast, has_devanagari, tokens
 
-INDEX_DIR = Path(__file__).resolve().parents[1] / "data" / "index"
-EMBED_MODEL = os.environ.get("PRAMANA_EMBED_MODEL", "intfloat/multilingual-e5-small")
-# bfloat16 weights for the query encoder and the NLI model (about 450 MB less RAM)
+DATA = Path(__file__).resolve().parents[1] / "data"
+DENSE_MODELS = {
+    # key: (hub id, query prefix, passage prefix, index folder, max tokens)
+    "e5": ("intfloat/multilingual-e5-small", "query: ", "passage: ", DATA / "index", 256),
+    "bge-m3": ("BAAI/bge-m3", "", "", DATA / "index_bge_m3", 512),
+}
+DENSE = os.environ.get("PRAMANA_DENSE", "e5")
+RERANKER = os.environ.get("PRAMANA_RERANKER", "concept")
+CE_MODEL = os.environ.get("PRAMANA_CE_MODEL", "BAAI/bge-reranker-v2-m3")
+INDEX_DIR = DENSE_MODELS[DENSE][3]
+EMBED_MODEL = DENSE_MODELS[DENSE][0]
+# bfloat16 weights for CPU-side torch models (about 450 MB less RAM for e5 + NLI)
 LOW_MEM = os.environ.get("PRAMANA_LOWMEM", "1") == "1"
 
 STOP = set("""the a an and or of to in on for with by is are was were be been it its this that these
@@ -30,15 +45,26 @@ also such any all each other some more most very upto up out about over under af
 same only own so too just one two three upon thus""".split())
 
 
+def device() -> str:
+    want = os.environ.get("PRAMANA_DEVICE")
+    if want:
+        return want
+    try:
+        import torch
+        return "cuda" if torch.cuda.is_available() else "cpu"
+    except ImportError:
+        return "cpu"
+
+
 def concept_tokens(lex: Lexicon, text: str) -> list[str]:
     return ["@" + t for t in lex.detect(text)]
 
 
 def passage_index_text(lex: Lexicon, p: Passage) -> str:
-    """Text fed to the dense encoder for a passage: chapter topic + passage + concept labels.
-    Sanskrit verses are encoded in Devanagari (the multilingual encoder has seen Hindi, which
-    shares much Ayurvedic vocabulary with Sanskrit) and carry English labels of the lexicon
-    concepts they name."""
+    """Text fed to the dense encoder and the cross-encoder for a passage: chapter topic +
+    passage + concept labels. Sanskrit verses are given in Devanagari (multilingual encoders have
+    seen Hindi, which shares much Ayurvedic vocabulary with Sanskrit) with English labels of the
+    lexicon concepts they name."""
     title = p.extra.get("chapter_title", "")
     head = f"{p.text}, {p.sthana} {p.chapter}: {title}"
     if p.lang == "sa":
@@ -57,12 +83,16 @@ class Hit:
 
 class HybridRetriever:
     def __init__(self, passages: list[Passage] | None = None, lex: Lexicon | None = None,
-                 use_dense: bool = True, index_dir: Path = INDEX_DIR, use_concepts: bool = True):
+                 use_dense: bool = True, dense: str | None = None, use_concepts: bool = True,
+                 reranker: str | None = None):
         self.passages = passages if passages is not None else load_corpus()
         self.lex = lex or load_lexicon()
         self.use_concepts = use_concepts      # False = plain BM25 (ablation)
+        self.dense_key = dense or DENSE
+        self.reranker = reranker or RERANKER
         self.rerank_weight = float(os.environ.get("PRAMANA_RERANK_WEIGHT", "1.0"))
         self._concept_cache: dict[int, set[str]] = {}
+        self._ce = None
         docs = []
         for p in self.passages:
             toks = [t for t in tokens(p.body) if t not in STOP]
@@ -75,29 +105,34 @@ class HybridRetriever:
         self.encoder = None
         self.emb = None
         if use_dense:
-            self._load_dense(index_dir)
+            self._load_dense()
 
     # ------------------------------------------------------------------ dense
-    def _load_dense(self, index_dir: Path) -> None:
+    def _load_dense(self) -> None:
+        model_id, self.q_prefix, _, index_dir, max_len = DENSE_MODELS[self.dense_key]
         emb_path, ids_path = index_dir / "embeddings.npy", index_dir / "ids.json"
         if not emb_path.exists():
             return
         ids = json.loads(ids_path.read_text(encoding="utf-8"))
         if ids != [p.id for p in self.passages]:
-            raise RuntimeError("Dense index is stale: rebuild with scripts/build_index.py")
+            raise RuntimeError(f"Dense index {index_dir} is stale: rebuild with scripts/build_index.py")
+        import torch
         from sentence_transformers import SentenceTransformer
         from . import set_torch_threads
         set_torch_threads()
-        self.encoder = SentenceTransformer(EMBED_MODEL, device="cpu")
-        if LOW_MEM:
-            import torch
-            self.encoder = self.encoder.to(torch.bfloat16)   # halves RAM; query-side only
+        dev = device()
+        self.encoder = SentenceTransformer(model_id, device=dev)
+        self.encoder.max_seq_length = max_len
+        if dev == "cuda":
+            self.encoder = self.encoder.half()
+        elif LOW_MEM:
+            self.encoder = self.encoder.to(torch.bfloat16)
         self.emb = np.load(emb_path).astype(np.float32)
 
     def _dense_scores(self, query: str) -> np.ndarray | None:
         if self.encoder is None:
             return None
-        q = self.encoder.encode(["query: " + query], normalize_embeddings=True,
+        q = self.encoder.encode([self.q_prefix + query], normalize_embeddings=True,
                                 convert_to_tensor=True)[0].float().cpu().numpy()
         return self.emb @ q.astype(np.float32)
 
@@ -111,11 +146,11 @@ class HybridRetriever:
             return toks
         for e in (expansions or []) + self.lex.expand_query(query):
             toks.extend(tokens(e))
-        return toks + concept_tokens(self.lex, query) * 2
+        return toks + concept_tokens(self.lex, query + " " + " ".join(expansions or [])) * 2
 
     def search(self, query: str, k: int = 5, expansions: list[str] | None = None,
                texts: set[str] | None = None, rrf_k: int = 60, pool: int = 50,
-               dense_weight: float = 1.0, rerank: bool = True, rerank_pool: int = 30) -> list[Hit]:
+               dense_weight: float = 1.0, rerank: bool | str = True, rerank_pool: int = 30) -> list[Hit]:
         qt = self.query_tokens(query, expansions)
         bm = self.bm25.get_scores(qt) if qt else np.zeros(len(self.passages))
         allowed = np.ones(len(self.passages), dtype=bool)
@@ -136,27 +171,42 @@ class HybridRetriever:
             for r, i in enumerate(dn_order):
                 fused[i] = fused.get(i, 0.0) + dense_weight / (rrf_k + r + 1)
         cand = sorted(fused, key=lambda i: -fused[i])[:max(k, rerank_pool)]
-        if rerank and cand:
-            cand = self.rerank(query, cand, fused)
+        mode = self.reranker if rerank is True else (rerank or "none")
+        if cand and mode != "none":
+            cand = self.rerank(query, cand, fused, mode)
         order = cand[:k]
         return [Hit(self.passages[i], fused[i], ranks_bm.get(i), ranks_dn.get(i)) for i in order]
 
-    def rerank(self, query: str, cand: list[int], fused: dict[int, float]) -> list[int]:
-        """Concept-coverage re-ranker: fused score plus the share of the query's Ayurvedic
-        concepts (lexicon ids, any language) that the passage or its chapter topic names.
-        Works across English, Hindi and Sanskrit, unlike an English-only cross-encoder."""
-        qc = {t for t in self.lex.ids(query) if self.lex.terms[t].cat not in ("concept",)}
-        if not qc:
-            return cand
+    # ------------------------------------------------------------------ re-ranking
+    def rerank(self, query: str, cand: list[int], fused: dict[int, float], mode: str) -> list[int]:
+        """concept: fused score plus the share of the query's Ayurvedic concepts (lexicon ids, any
+        language) that the passage or its chapter topic names.
+        ce: multilingual cross-encoder (bge-reranker-v2-m3) score on (question, passage text).
+        ce+concept: the two normalised scores added."""
         top = max(fused[i] for i in cand)
-        scored = []
-        for i in cand:
-            p = self.passages[i]
-            pc = self._concepts(i)
-            cov = len(qc & pc) / len(qc)
-            scored.append((fused[i] / top + self.rerank_weight * cov, i))
-        scored.sort(key=lambda x: -x[0])
-        return [i for _, i in scored]
+        score = {i: fused[i] / top for i in cand}
+        if "ce" in mode:
+            ce = self._ce_scores(query, cand)
+            lo, hi = min(ce.values()), max(ce.values())
+            score = {i: (ce[i] - lo) / (hi - lo + 1e-9) + (0.25 * score[i] if mode == "ce" else 0.0)
+                     for i in cand}
+        if "concept" in mode:
+            qc = {t for t in self.lex.ids(query) if self.lex.terms[t].cat != "concept"}
+            if qc:
+                for i in cand:
+                    score[i] += self.rerank_weight * len(qc & self._concepts(i)) / len(qc)
+        return sorted(cand, key=lambda i: -score[i])
+
+    def _ce_scores(self, query: str, cand: list[int]) -> dict[int, float]:
+        if self._ce is None:
+            from sentence_transformers import CrossEncoder
+            dev = device()
+            self._ce = CrossEncoder(CE_MODEL, device=dev, max_length=384)
+            if dev == "cuda":
+                self._ce.model.half()
+        pairs = [(query, passage_index_text(self.lex, self.passages[i])[:1200]) for i in cand]
+        s = self._ce.predict(pairs, batch_size=16, show_progress_bar=False)
+        return {i: float(v) for i, v in zip(cand, s)}
 
     def _concepts(self, i: int) -> set[str]:
         if i not in self._concept_cache:
@@ -176,21 +226,25 @@ class HybridRetriever:
         return [self.passages[i] for i in np.argsort(-s)[:k]]
 
 
-def build_dense_index(passages: list[Passage], lex: Lexicon, out_dir: Path = INDEX_DIR,
+def build_dense_index(passages: list[Passage], lex: Lexicon, key: str | None = None,
                       batch_size: int = 32) -> None:
-    from sentence_transformers import SentenceTransformer
-    out_dir.mkdir(parents=True, exist_ok=True)
     import torch
+    from sentence_transformers import SentenceTransformer
+    key = key or DENSE
+    model_id, _, p_prefix, out_dir, max_len = DENSE_MODELS[key]
+    out_dir.mkdir(parents=True, exist_ok=True)
     torch.set_num_threads(int(os.environ.get("PRAMANA_THREADS", "4")))
-    enc = SentenceTransformer(EMBED_MODEL, device="cpu")
-    enc.max_seq_length = 256          # passages are short verses or ~70-word paragraphs
-    texts = ["passage: " + passage_index_text(lex, p)[:1200] for p in passages]
-    emb = enc.encode(texts, batch_size=batch_size, normalize_embeddings=True,
-                     show_progress_bar=True)
-    np.save(out_dir / "embeddings.npy", emb.astype(np.float16))
+    dev = device()
+    enc = SentenceTransformer(model_id, device=dev)
+    enc.max_seq_length = max_len
+    if dev == "cuda":
+        enc = enc.half()
+    texts = [p_prefix + passage_index_text(lex, p)[:1200] for p in passages]
+    emb = enc.encode(texts, batch_size=batch_size, normalize_embeddings=True, show_progress_bar=True)
+    np.save(out_dir / "embeddings.npy", np.asarray(emb, dtype=np.float16))
     (out_dir / "ids.json").write_text(json.dumps([p.id for p in passages]), encoding="utf-8")
     (out_dir / "index_meta.json").write_text(json.dumps(
-        {"model": EMBED_MODEL, "n": len(passages), "dim": int(emb.shape[1])}), encoding="utf-8")
+        {"model": model_id, "n": len(passages), "dim": int(emb.shape[1])}), encoding="utf-8")
 
 
 def reciprocal_rank(ranked_ids: list[str], gold: set[str]) -> float:
@@ -202,5 +256,3 @@ def reciprocal_rank(ranked_ids: list[str], gold: set[str]) -> float:
 
 def recall_at(ranked_ids: list[str], gold: set[str], k: int) -> float:
     return 1.0 if any(pid in gold for pid in ranked_ids[:k]) else 0.0
-
-

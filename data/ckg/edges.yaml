@@ -409,3 +409,250 @@
   provenance: {kind: modern, citation: "Memorial Sloan Kettering Cancer Center, About Herbs: Guggul, last updated May 23, 2025", url: "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/guggul"}
   status: seed
   reviewed_by: null
+
+# =========================================================== Daily regimen and procedure contraindications (added 1 Dec)
+- id: din-toothstick
+  type: CONDITION_CAUTION
+  subject: [tooth_brushing]
+  object: [ajirna, chardi, shvasa, kasa, jvara, facial_palsy, trishna, eye_disease, ear_disease, shiroroga, heart_disease]
+  severity: warn
+  message_en: "The tooth-cleaning twig is not to be used in indigestion, vomiting, breathlessness, cough, fever, facial palsy, thirst, mouth ulcers, or diseases of the heart, eyes, head or ears."
+  message_hi: "अजीर्ण, उल्टी, श्वास, खांसी, ज्वर, अर्दित, प्यास, मुखपाक, तथा हृदय, नेत्र, सिर या कान के रोग में दातुन नहीं करना चाहिए।"
+  provenance: {kind: classical, passage_id: AH-Sū-2.4, note: "nādyād a-jīrṇa-vamathu-śvāsa-kāsa-jvarārditī / tṛṣṇāsya-pāka-hṛn-netra-śiraḥ-karṇāmayī ca tat"}
+  also: [{kind: classical, passage_id: SU-Ci-24-p3, note: "Cases where tooth-brushing is forbidden"}]
+  status: seed
+  reviewed_by: null
+
+- id: din-abhyanga
+  type: CONDITION_CAUTION
+  subject: [massage]
+  object: [ajirna, kapha]
+  severity: warn
+  message_en: "Oil massage is to be avoided by those afflicted by Kapha, those who have just undergone purification therapy, and those with indigestion."
+  message_hi: "कफ से पीड़ित, अभी-अभी शोधन कराए हुए, और अजीर्ण वाले व्यक्ति को अभ्यंग नहीं करना चाहिए।"
+  provenance: {kind: classical, passage_id: AH-Sū-2.9, note: "varjyo 'bhyaṅgaḥ kapha-grasta-kṛta-saṃśuddhy-a-jīrṇibhiḥ"}
+  status: seed
+  reviewed_by: null
+
+- id: din-exercise-population
+  type: CONTRAINDICATED_IN
+  subject: [exercise]
+  object: bala
+  severity: warn
+  message_en: "Exercise is to be avoided by children, the elderly, people with indigestion and those with Vata or Pitta disorders; others should use half their strength."
+  message_hi: "बालक, वृद्ध, अजीर्ण वाले और वात-पित्त रोगी व्यायाम न करें; अन्य लोग आधी शक्ति तक व्यायाम करें।"
+  provenance: {kind: classical, passage_id: AH-Sū-2.11, note: "vāta-pittāmayī bālo vṛddho '-jīrṇo ca taṃ tyajet / ardha-śaktyā niṣevyas"}
+  status: seed
+  reviewed_by: null
+
+- id: din-exercise-elderly
+  type: CONTRAINDICATED_IN
+  subject: [exercise]
+  object: vriddha
+  severity: warn
+  message_en: "Exercise is to be avoided by the elderly, by people with indigestion and by those with Vata or Pitta disorders."
+  message_hi: "वृद्ध, अजीर्ण वाले और वात-पित्त रोगी व्यायाम न करें।"
+  provenance: {kind: classical, passage_id: AH-Sū-2.11, note: "vṛddho '-jīrṇo ca taṃ tyajet"}
+  status: seed
+  reviewed_by: null
+
+- id: din-exercise-conditions
+  type: CONDITION_CAUTION
+  subject: [exercise]
+  object: [ajirna, vata, pitta]
+  severity: warn
+  message_en: "Exercise is to be avoided by people with indigestion and by those with Vata or Pitta disorders."
+  message_hi: "अजीर्ण और वात-पित्त रोग में व्यायाम न करें।"
+  provenance: {kind: classical, passage_id: AH-Sū-2.11, note: "vāta-pittāmayī ... '-jīrṇo ca taṃ tyajet"}
+  status: seed
+  reviewed_by: null
+
+- id: din-bathing
+  type: CONDITION_CAUTION
+  subject: [bathing]
+  object: [facial_palsy, eye_disease, ear_disease, atisara, flatulence, rhinitis, ajirna, after_meal]
+  severity: warn
+  message_en: "Bathing is disapproved in facial palsy, diseases of the eyes, mouth and ears, diarrhoea, flatulence, rhinitis, indigestion and immediately after a meal."
+  message_hi: "अर्दित, नेत्र, मुख व कान के रोग, अतिसार, आध्मान, पीनस, अजीर्ण और भोजन के तुरंत बाद स्नान वर्जित है।"
+  provenance: {kind: classical, passage_id: AH-Sū-2.18, note: "snānam ardita-netrāsya-karṇa-rogātisāriṣu / ādhmāna-pīnasā-jīrṇa-bhukta-vatsu ca garhitam"}
+  status: seed
+  reviewed_by: null
+
+- id: din-hot-water-head
+  type: CONDITION_CAUTION
+  subject: [hot_water]
+  object: [g_head]
+  severity: info
+  message_en: "Hot water poured over the body below the head gives strength, but poured over the head it harms the hair and the eyes."
+  message_hi: "गर्म पानी शरीर पर डालना बलदायक है, पर सिर पर डालने से बाल और आंखों की शक्ति घटती है।"
+  provenance: {kind: classical, passage_id: AH-Sū-2.17, note: "uṣṇāmbunādhaḥ-kāyasya pariṣeko balāvahaḥ / tenaiva tūttamāṅgasya bala-hṛt-keśa-cakṣuṣām"}
+  status: seed
+  reviewed_by: null
+
+- id: din-betel
+  type: CONDITION_CAUTION
+  subject: [betel]
+  object: [raktapitta, eye_disease, visha, g_fainting, intoxication, g_wasting]
+  severity: warn
+  message_en: "Betel (tāmbūla) is unwholesome for people with injuries, bleeding disorders, dry or inflamed eyes, poisoning, fainting, intoxication and wasting disease."
+  message_hi: "क्षत, रक्तपित्त, रूखी या कुपित आंखें, विष, मूर्छा, मद और शोष में तांबूल अपथ्य है।"
+  provenance: {kind: classical, passage_id: AH-Sū-2.7, note: "tāmbūlaṃ kṣata-pittāsra-rūkṣotkupita-cakṣuṣām / viṣa-mūrchā-madārtānām a-pathyaṃ śoṣiṇām api"}
+  status: seed
+  reviewed_by: null
+
+- id: proc-dhumapana
+  type: CONDITION_CAUTION
+  subject: [dhumapana]
+  object: [raktapitta, prameha, eye_disease, flatulence, fish, wine, curd, milk, honey, visha]
+  severity: warn
+  message_en: "Medicated smoking is not to be used in bleeding disorders, after purgation, in abdominal enlargement, diabetes (Prameha), eye disease (timira), flatulence, after an enema, or after taking fish, wine, curd, milk, honey, fats or poison."
+  message_hi: "रक्तपित्त, विरेचन के बाद, उदर, प्रमेह, तिमिर, आध्मान, बस्ती के बाद, या मछली, मद्य, दही, दूध, शहद, स्नेह या विष लेने के बाद धूमपान नहीं करना चाहिए।"
+  provenance: {kind: classical, passage_id: AH-Sū-21.2, note: "yojyo na rakta-pittārti-viriktodara-mehiṣu"}
+  also: [{kind: classical, passage_id: AH-Sū-21.3, note: "timirordhvānilādhmāna-rohiṇī-datta-vastiṣu / matsya-madya-dadhi-kṣīra-kṣaudra-sneha-viṣāśiṣu"}]
+  status: seed
+  reviewed_by: null
+
+- id: proc-vamana-elderly-heart
+  type: CONDITION_CAUTION
+  subject: [vamana]
+  object: [heart_disease, g_wasting, chardi]
+  severity: block
+  message_en: "Emesis is listed as unfit for the elderly, the emaciated and the obese, people with heart disease, injury or weakness, and those with persistent vomiting."
+  message_hi: "वृद्ध, कृश, स्थूल, हृदय रोगी, क्षत, दुर्बल और लगातार उल्टी वाले व्यक्ति को वमन नहीं देना चाहिए।"
+  provenance: {kind: classical, passage_id: AH-Sū-18.4, note: "bāla-vṛddha-kṛśa-sthūla-hṛd-rogi-kṣata-dur-balāḥ / prasakta-vamathu"}
+  status: seed
+  reviewed_by: null
+
+- id: proc-vamana-vriddha
+  type: CONTRAINDICATED_IN
+  subject: [vamana]
+  object: vriddha
+  severity: block
+  message_en: "Emesis is listed as unfit for the elderly."
+  message_hi: "वृद्ध व्यक्ति को वमन नहीं देना चाहिए।"
+  provenance: {kind: classical, passage_id: AH-Sū-18.4, note: "bāla-vṛddha-..."}
+  status: seed
+  reviewed_by: null
+
+- id: proc-venesection-vriddha
+  type: CONTRAINDICATED_IN
+  subject: [venesection, raktamokshana]
+  object: vriddha
+  severity: block
+  message_en: "Venesection is not done above seventy years of age."
+  message_hi: "सत्तर वर्ष से अधिक आयु में सिरावेध नहीं किया जाता।"
+  provenance: {kind: classical, passage_id: AH-Sū-27.6, note: "na tūna-ṣo-ḍaśātīta-saptaty-abda"}
+  status: seed
+  reviewed_by: null
+
+- id: proc-niruha-basti
+  type: CONDITION_CAUTION
+  subject: [basti]
+  object: [atisara, chardi, shvasa, kasa, arsha, hiccup_v, flatulence, prameha, kushtha, g_wasting]
+  severity: warn
+  message_en: "Decoction enema (āsthāpana) is listed as unfit in diarrhoea with Āma, vomiting, breathlessness, cough, piles, hiccup, flatulence, weak digestion, severe emaciation, diabetes and skin disease."
+  message_hi: "आमातिसार, उल्टी, श्वास, खांसी, अर्श, हिचकी, आध्मान, मंदाग्नि, अति कृशता, मधुमेह और कुष्ठ में आस्थापन बस्ती नहीं देनी चाहिए।"
+  provenance: {kind: classical, passage_id: AH-Sū-19.4, note: "an-āsthāpyās tv ati-snigdhaḥ kṣatorasko bhṛśaṃ kṛśaḥ / āmātīsārī vami-mān"}
+  also: [{kind: classical, passage_id: AH-Sū-19.5, note: "śvāsa-kāsa-prasekārśo-hidhmādhmānālpa-vahnayaḥ"}, {kind: classical, passage_id: AH-Sū-19.6, note: "kuṣṭhī ca madhu-mehī ca"}]
+  status: seed
+  reviewed_by: null
+
+# =========================================================== More Viruddha Ahara (added 1 Dec)
+- id: vir-banana
+  type: VIRUDDHA_WITH
+  subject: [banana]
+  object: [buttermilk, curd, milk]
+  severity: warn
+  message_en: "Banana is listed as incompatible with buttermilk or curd (Aṣṭāṅgahṛdaya), and the plantain fruit with milk or whey (Suśruta)."
+  message_hi: "केला छाछ या दही के साथ (अष्टांगहृदय), और दूध या मट्ठे के साथ (सुश्रुत) विरुद्ध बताया गया है।"
+  provenance: {kind: classical, passage_id: AH-Sū-7.35, note: "phalaṃ kadalyās takreṇa dadhnā tāla-phalena vā"}
+  also: [{kind: classical, passage_id: SU-Sū-20-p10, note: "nor the fruit of a plantain tree should be simultaneously eaten with Tila fruit, milk or whey"}]
+  status: seed
+  reviewed_by: null
+
+- id: vir-radish-blackgram
+  type: VIRUDDHA_WITH
+  subject: [radish]
+  object: [black_gram]
+  severity: warn
+  message_en: "Radish is not to be eaten with black gram (māṣa) soup."
+  message_hi: "मूली को उड़द की दाल के साथ नहीं खाना चाहिए।"
+  provenance: {kind: classical, passage_id: AH-Sū-7.33, note: "māṣa-sūpena mūlakam"}
+  status: seed
+  reviewed_by: null
+
+- id: vir-chicken-curd
+  type: VIRUDDHA_WITH
+  subject: [chicken]
+  object: [curd]
+  severity: warn
+  message_en: "Deer (pṛṣata) and chicken (kukkuṭa) meat are not to be eaten with curd."
+  message_hi: "हिरण (पृषत) और मुर्गे (कुक्कुट) का मांस दही के साथ नहीं खाना चाहिए।"
+  provenance: {kind: classical, passage_id: AH-Sū-7.33, note: "dadhnā pṛṣata-kukkuṭau"}
+  status: seed
+  reviewed_by: null
+
+# =========================================================== Seasonal advice for the current Ritu (info)
+- id: ritu-hemanta-advice
+  type: POPULATION_RULE
+  object: ritu_hemanta
+  severity: info
+  message_en: "Hemanta: digestion is strong in this season, so sweet, sour and salty tastes are advised, with oil massage and warm clothing."
+  message_hi: "हेमंत: इस ऋतु में अग्नि प्रबल होती है, इसलिए मधुर, अम्ल और लवण रस, अभ्यंग और गर्म वस्त्र उचित हैं।"
+  provenance: {kind: classical, passage_id: AH-Sū-3.8, note: "ato hime 'smin seveta svādv-amla-lavaṇān rasān"}
+  also: [{kind: classical, passage_id: AH-Sū-3.7, note: "dhemante prabalo 'nalaḥ"}, {kind: classical, passage_id: AH-Sū-3.10, note: "vāta-ghna-tailair abhyaṅgaṃ"}]
+  status: seed
+  reviewed_by: null
+
+- id: ritu-shishira-advice
+  type: POPULATION_RULE
+  object: ritu_shishira
+  severity: info
+  message_en: "Śiśira: follow the Hemanta regimen more strictly, because cold and dryness are greater."
+  message_hi: "शिशिर: हेमंत की विधि और अधिक दृढ़ता से अपनाएं, क्योंकि शीत और रूक्षता अधिक होती है।"
+  provenance: {kind: classical, passage_id: AH-Sū-3.17, note: "ayam eva vidhiḥ kāryaḥ śiśire 'pi viśeṣataḥ"}
+  status: seed
+  reviewed_by: null
+
+- id: ritu-vasanta-advice
+  type: POPULATION_RULE
+  object: ritu_vasanta
+  severity: info
+  message_en: "Vasanta: Kapha accumulated in winter is liquefied; it is cleared with strong emesis and nasal therapy, light and dry food, and exercise."
+  message_hi: "वसंत: शिशिर में संचित कफ पिघलता है; तीक्ष्ण वमन-नस्य, लघु-रूक्ष भोजन और व्यायाम से उसे जीतें।"
+  provenance: {kind: classical, passage_id: AH-Sū-3.18, note: "kaphaś cito hi śiśire vasante 'rkāṃśu-tāpitaḥ"}
+  also: [{kind: classical, passage_id: AH-Sū-3.19, note: "tīkṣṇair vamana-nasyādyair laghu-rūkṣaiś ca bhojanaiḥ"}]
+  status: seed
+  reviewed_by: null
+
+- id: ritu-grishma-advice
+  type: POPULATION_RULE
+  object: ritu_grishma
+  severity: info
+  message_en: "Grīṣma: take sweet, light, unctuous, cold and liquid food."
+  message_hi: "ग्रीष्म: मधुर, लघु, स्निग्ध, शीतल और द्रव भोजन लें।"
+  provenance: {kind: classical, passage_id: AH-Sū-3.28, note: "bhajen madhuram evānnaṃ laghu snigdhaṃ himaṃ dravam"}
+  status: seed
+  reviewed_by: null
+
+- id: ritu-varsha-advice
+  type: POPULATION_RULE
+  object: ritu_varsha
+  severity: info
+  message_en: "Varṣā: digestion is weak; take old grains, meat soups of dry-land animals, and boiled or rain water, and use what kindles the digestive fire."
+  message_hi: "वर्षा: अग्नि मंद रहती है; पुराना अन्न, जांगल मांस-रस, उबला या वर्षा का जल लें और अग्नि-दीपक आहार अपनाएं।"
+  provenance: {kind: classical, passage_id: AH-Sū-3.45, note: "jīrṇaṃ dhānyaṃ rasān kṛtān / jāṅgalaṃ piśitaṃ yūṣān"}
+  also: [{kind: classical, passage_id: AH-Sū-3.44, note: "bhajet sādhāraṇaṃ sarvam ūṣmaṇas tejanaṃ ca yat"}, {kind: classical, passage_id: AH-Sū-3.46, note: "divyaṃ kaupaṃ śṛtaṃ cāmbho"}]
+  status: seed
+  reviewed_by: null
+
+- id: ritu-sharad-advice
+  type: POPULATION_RULE
+  object: ritu_sharad
+  severity: info
+  message_en: "Śarad: Pitta accumulated in the rains is aggravated; it is treated with bitter ghee, purgation and bloodletting, and light food of bitter, sweet and astringent taste."
+  message_hi: "शरद: वर्षा में संचित पित्त कुपित होता है; तिक्त घृत, विरेचन, रक्तमोक्षण और तिक्त-मधुर-कषाय लघु अन्न से उपचार करें।"
+  provenance: {kind: classical, passage_id: AH-Sū-3.50, note: "taj-jayāya ghṛtaṃ tiktaṃ vireko rakta-mokṣaṇam"}
+  also: [{kind: classical, passage_id: AH-Sū-3.49, note: "saṃcitaṃ vṛṣṭau pittaṃ śaradi kupyati"}]
+  status: seed
+  reviewed_by: null

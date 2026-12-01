@@ -208,3 +208,27 @@ def render_trace(res: PramanaResult) -> str:
             f"{''.join(rows)}</table><p style='font-size:.8rem'>Supported share: "
             f"{res.verified.kept_share:.0%}{(' · ' + esc(res.verified.reason)) if res.verified.reason else ''}"
             f"<br>{tm}</p>")
+
+
+def render_prakriti(answers: list) -> str:
+    """Result card for the educational Prakriti self-assessment, with the verse behind each answer."""
+    from .corpus import by_id, load_corpus
+    from .prakriti import DISCLAIMER, score
+    r = score(answers)
+    if not r["answered"]:
+        return "<div class='pr-card'><i>Choose at least one answer. · कम से कम एक उत्तर चुनें।</i></div>"
+    P = by_id(load_corpus())
+    names = {"vata": "Vāta · वात", "pitta": "Pitta · पित्त", "kapha": "Kapha · कफ"}
+    bars = "".join(
+        f"<div style='margin:4px 0'><b style='display:inline-block;width:9rem'>{names[k]}</b>"
+        f"<span style='display:inline-block;height:12px;width:{int(240 * v)}px;background:var(--pr-accent)'></span>"
+        f" {v:.0%}</div>" for k, v in r["share"].items())
+    label = " + ".join(names[x].split(" ·")[0] for x in r["label"].split("-"))
+    rows = "".join(f"<tr><td>{esc(c['item'])}</td><td>{esc(names[c['dosha']])}</td>"
+                   f"<td>{esc(P[c['verse']].address)}</td><td class='sa'><i>{esc(c['quote'])}</i></td></tr>"
+                   for c in r["cited"])
+    return (f"<div class='pr-card'><h3>Your answers match the classical description of · आपके उत्तर इससे मिलते हैं</h3>"
+            f"<p style='font-size:1.2rem'><b>{esc(label)}</b> ({r['answered']} answers)</p>{bars}"
+            f"<table class='pr-trace' style='margin-top:8px'><tr><th>item</th><th>dosha</th><th>verse</th>"
+            f"<th>words in the verse</th></tr>{rows}</table>"
+            f"<p style='font-size:.8rem;margin-top:6px'>{esc(DISCLAIMER['en'])}<br>{esc(DISCLAIMER['hi'])}</p></div>")

@@ -57,6 +57,8 @@ class PramanaResult:
     removed_for_child: int = 0
     mode: str = "vaidya"
     mode_notes: list[str] = field(default_factory=list)
+    hyde: str = ""
+    hit_scores: list[float] = field(default_factory=list)
 
     def to_json(self) -> dict:
         return {
@@ -68,6 +70,8 @@ class PramanaResult:
             "deleted": [asdict(c) for c in (self.verified.sentences if self.verified else []) if not c.kept],
             "rules": [f.edge_id for f in (self.gate.flags if self.gate else [])],
             "timings": self.timings,
+            "mode": self.mode,
+            "hyde": self.hyde,
         }
 
 
@@ -85,6 +89,7 @@ class Pramana:
         self.use_planner = use_planner
         self.audit = audit
         self.mode = mode            # "per_verse" (default) or "joint"
+        self.use_hyde = os.environ.get("PRAMANA_HYDE", "1") == "1"
         self.k_gen = k_gen          # passages sent to the generator in per-verse mode
 
     @property
@@ -142,6 +147,14 @@ class Pramana:
             return "SHASTRA-SILENT"
         return " ".join(f"{t} {''.join(f'[S{i}]' for i in tags)}." for t, tags in merged.values())
 
+    def hyde(self, question: str) -> str:
+        """HyDE: AyurParam writes a short hypothetical English answer in Ayurvedic terms. It is used
+        only as a retrieval query (embedded and added to BM25), never shown or cited."""
+        prompt = build_plain_prompt(
+            f"{question}\nAnswer in two short English sentences using the Ayurvedic Sanskrit terms "
+            "a classical text would use.")
+        return self.gen.generate(prompt, max_tokens=70, temperature=0.0).text.strip().replace("\n", " ")[:400]
+
     def translate_hi(self, sentence: str) -> str:
         prompt = build_plain_prompt(
             "Translate the following sentence into simple Hindi. Keep Sanskrit and Ayurvedic terms "
@@ -170,9 +183,19 @@ class Pramana:
             query, planner_terms = self.plan(question)
             timings["plan"] = time.perf_counter() - t
 
+        hyde_text = ""
+        if self.use_hyde:
+            t = time.perf_counter()
+            hyde_text = self.hyde(question)
+            timings["hyde"] = time.perf_counter() - t
+
         t = time.perf_counter()
-        hits = [h.passage for h in self.retriever.search(question + " " + (query if query != question else ""),
-                                                          k=self.k, expansions=planner_terms)]
+        raw_hits = self.retriever.search(
+            question + " " + (query if query != question else ""), k=self.k,
+            expansions=planner_terms + ([hyde_text] if hyde_text else []))
+        hits = [h.passage for h in raw_hits]
+        self._last_hit_scores = [round(float(h.score), 5) for h in raw_hits]
+        self._last_hyde = hyde_text
         timings["retrieve"] = time.perf_counter() - t
 
         t = time.perf_counter()
@@ -233,6 +256,9 @@ class Pramana:
                             verified.abstained or not sentences, gate, sentences, concepts, timings,
                             blocked=gate.blocked, removed_for_child=removed, mode=mode,
                             mode_notes=notes)
+        res.hyde = getattr(self, "_last_hyde", "")
+        res.hit_scores = getattr(self, "_last_hit_scores", [])
+        self._last_hyde, self._last_hit_scores = "", []
         if self.audit:
             self._audit(res)
         return res

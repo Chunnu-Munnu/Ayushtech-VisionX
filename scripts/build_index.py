@@ -20,7 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pramana import set_torch_threads  # noqa: E402
 from pramana.corpus import load_corpus  # noqa: E402
 from pramana.lexicon import load_lexicon  # noqa: E402
-from pramana.retrieval import EMBED_MODEL, INDEX_DIR, build_dense_index, passage_index_text  # noqa: E402
+from pramana.retrieval import DENSE_MODELS, EMBED_MODEL, INDEX_DIR, build_dense_index, passage_index_text  # noqa: E402
 
 
 def text_hash(t: str) -> str:
@@ -57,6 +57,7 @@ def incremental(passages, lex, extra_changed: set[str]):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--incremental", action="store_true")
+    ap.add_argument("--dense", default=None, choices=list(DENSE_MODELS), help="e5 (default) or bge-m3")
     ap.add_argument("--changed", default="", help="JSON file with ids to re-encode in any case")
     a = ap.parse_args()
     t0 = time.time()
@@ -66,6 +67,7 @@ if __name__ == "__main__":
         extra = set(json.loads(Path(a.changed).read_text())) if a.changed else set()
         incremental(passages, lex, extra)
     else:
-        build_dense_index(passages, lex)
-    write_hashes(passages, lex)
+        build_dense_index(passages, lex, a.dense)
+    if not a.dense or a.dense == "e5":
+        write_hashes(passages, lex)
     print(f"indexed {len(passages)} passages in {time.time() - t0:.0f}s")

@@ -38,3 +38,14 @@ def test_ritu_boundaries():
     assert ritu_for_date(dt.date(2026, 8, 1)) == "varsha"
     assert ritu_for_date(dt.date(2026, 12, 1)) == "hemanta"
     assert in_ritu_sandhi(dt.date(2026, 7, 12)) and not in_ritu_sandhi(dt.date(2026, 8, 15))
+
+
+def test_prakriti_quotes_are_in_their_verses():
+    from pramana.prakriti import ITEMS, score
+    P = {p.id: p for p in load_corpus()}
+    for _, _, opts in ITEMS:
+        for o in opts:
+            for part in o.quote.split("..."):
+                assert part.strip("-").strip() in P[o.verse].iast, (o.verse, part)
+    r = score([0] * len(ITEMS))
+    assert r["label"] == "vata" and r["answered"] == len(ITEMS)
