@@ -85,12 +85,39 @@ class Pramana:
         self._retriever = retriever          # loaded on first use (keeps staged runs small)
         self._verifier = verifier
         self.ckg = ckg or load_ckg()
-        self.k = k
+        self.k = int(os.environ.get("PRAMANA_K", k))
         self.use_planner = use_planner
+        self.neighbors = os.environ.get("PRAMANA_NEIGHBORS", "0") == "1"
+        self._pos = None
         self.audit = audit
         self.mode = mode            # "per_verse" (default) or "joint"
         self.use_hyde = os.environ.get("PRAMANA_HYDE", "1") == "1"
-        self.k_gen = k_gen          # passages sent to the generator in per-verse mode
+        self.k_gen = int(os.environ.get("PRAMANA_KGEN", k_gen))   # passages sent to the generator
+
+    def expand_context(self, passages: list[Passage]) -> list[Passage]:
+        """Add the previous and next passage of the same chapter to what AyurParam reads and what
+        the verifier checks against (a statement often runs across two verses). The id and address
+        stay those of the retrieved passage."""
+        if not self.neighbors or not passages:
+            return passages
+        import dataclasses
+        from .corpus import load_corpus
+        C = load_corpus()
+        if self._pos is None:
+            self._pos = {p.id: i for i, p in enumerate(C)}
+        out = []
+        for p in passages:
+            i = self._pos.get(p.id)
+            if i is None:
+                out.append(p)
+                continue
+            same = lambda q: q.text == p.text and q.sthana == p.sthana and q.chapter == p.chapter
+            prev = C[i - 1] if i > 0 and same(C[i - 1]) else None
+            nxt = C[i + 1] if i + 1 < len(C) and same(C[i + 1]) else None
+            field = "english" if p.lang == "en" else "iast"
+            parts = [getattr(x, field) or "" for x in (prev, p, nxt) if x is not None]
+            out.append(dataclasses.replace(p, **{field: " / ".join(parts) if p.lang != "en" else " ".join(parts)}))
+        return out
 
     @property
     def retriever(self) -> HybridRetriever:
@@ -119,9 +146,11 @@ class Pramana:
     def generate_per_verse(self, question: str, passages: list[Passage], stream_cb=None,
                            style: str = "vaidya") -> str:
         """Ask AyurParam about each passage separately; tag each reply with its passage."""
+        passages = self.expand_context(passages)
         merged: dict[str, tuple[str, list[int]]] = {}     # normalised sentence -> (text, tags)
         for i, p in enumerate(passages, 1):
-            out = self.gen.generate(build_verse_prompt(question, p, style=style), max_tokens=110,
+            out = self.gen.generate(build_verse_prompt(question, p, style=style,
+                                                       max_chars=1400 if self.neighbors else 700), max_tokens=110,
                                     temperature=0.1).text.strip()
             if not out or out.upper().startswith("NONE") or "SHASTRA-SILENT" in out.upper():
                 continue
@@ -224,7 +253,11 @@ class Pramana:
         if "SHASTRA-SILENT" in draft.upper().replace(" ", "-") and len(draft) < 40:
             verified = VerifiedAnswer([], 0.0, True, "model reported the passages are silent", [])
         else:
-            verified = self.verifier.verify(draft, hits)
+            try:
+                verified = self.verifier.verify(
+                    draft, self.expand_context(hits), question=question + (" " + query if query != question else ""))
+            except TypeError:                     # verifier without the relevance filter
+                verified = self.verifier.verify(draft, hits)
         timings["verify"] = time.perf_counter() - t
 
         kept = [c for c in verified.sentences if c.kept] if not verified.abstained else []

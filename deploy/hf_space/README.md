@@ -12,12 +12,14 @@ short_description: Citation-locked Ayurveda assistant built on AyurParam
 models:
   - bharatgenai/AyurParam
   - arunmcops/AyurParam-GGUF
-  - intfloat/multilingual-e5-small
-  - MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli
+  - BAAI/bge-m3
+  - MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7
+  - MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli
 preload_from_hub:
   - arunmcops/AyurParam-GGUF AyurParam-Q4_K_M.gguf
-  - intfloat/multilingual-e5-small
-  - MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli
+  - BAAI/bge-m3
+  - MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7
+  - MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli
 startup_duration_timeout: 1h
 ---
 
@@ -26,7 +28,7 @@ startup_duration_timeout: 1h
 Team VISION-X, Techfest IIT Bombay AyushTech Innovate 2026-27 (Team ID TM-0A3B123C717).
 
 Every sentence of an answer is tied to a classical passage (Caraka Saṃhitā, Suśruta Saṃhitā,
-Aṣṭāṅgahṛdaya). Sentences the passage does not support are deleted; if too little survives,
+Aṣṭāṅgahṛdaya). Sentences that two NLI models do not both find supported by the passage are deleted; if too little survives,
 PRAMANA says the texts are silent ("Shastra-silent"). A sourced contraindication graph checks
 pregnancy, children, Ritu (season), incompatible food (Viruddha Ahara), Anupana and herb-drug
 interactions before anything is shown.

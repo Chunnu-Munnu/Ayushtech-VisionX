@@ -1,0 +1,27 @@
+2026-12-02 01:51:01 RUN BEGIN
+2026-12-02 01:51:01 START scripts/run_eval.py retrieval --set dev
+2026-12-02 01:54:30 START scripts/run_eval.py safety --set dev
+2026-12-02 01:54:40 START scripts/run_eval.py retrieval --set test
+2026-12-02 01:58:29 START scripts/run_eval.py safety --set test
+2026-12-02 01:58:39 START scripts/run_eval_staged.py plan --set dev --tag dev
+2026-12-02 02:00:59 START scripts/run_eval_staged.py retrieve --set dev --tag dev
+2026-12-02 02:03:21 START scripts/run_eval_staged.py generate --set dev --tag dev
+2026-12-02 02:11:20 START scripts/run_eval_staged.py verify --set dev --tag dev
+2026-12-02 02:12:09 START scripts/run_eval_staged.py plan --set test --tag test
+2026-12-02 02:14:19 START scripts/run_eval_staged.py retrieve --set test --tag test
+2026-12-02 02:16:34 START scripts/run_eval_staged.py generate --set test --tag test
+2026-12-02 02:24:34 START scripts/run_eval_staged.py verify --set test --tag test
+2026-12-02 02:25:31 START scripts/run_eval.py judge --tag dev
+2026-12-02 02:27:00 START scripts/run_eval.py summary --tag dev
+2026-12-02 02:27:07 START scripts/run_eval.py judge --tag test
+2026-12-02 02:27:39 START scripts/run_eval.py summary --tag test
+2026-12-02 02:27:46 ALL_DONE
+2026-12-02 02:31:12 RERUN BEGIN (two-model verifier)
+2026-12-02 02:31:12 START scripts/run_eval_staged.py verify --set dev --tag dev
+2026-12-02 02:32:32 START scripts/run_eval_staged.py verify --set test --tag test
+2026-12-02 02:33:21 START scripts/run_eval.py judge --tag dev
+2026-12-02 02:33:45 START scripts/run_eval.py summary --tag dev
+2026-12-02 02:33:52 START scripts/run_eval.py judge --tag test
+2026-12-02 02:34:17 START scripts/run_eval.py summary --tag test
+2026-12-02 02:34:25 START -m pytest -q
+2026-12-02 02:37:33 ALL_DONE2

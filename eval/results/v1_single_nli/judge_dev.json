@@ -1,0 +1,355 @@
+[
+ {
+  "id": "Q01",
+  "text": "Fish should not be eaten with milk as per Su.Sū.",
+  "grade": "entailed",
+  "judge": 0.001,
+  "passages": [
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "Q01",
+  "text": "The fish flesh of any domestic (Gramya) or aquatic (Anupa) beast or bird, as well as the flesh of those which live in marshy ground (Audaka), should not be eaten with boiled rice prepared from paddy which has commenced sprouting, or with lard, honey, milk, treacle or Masha-pulse.",
+  "grade": "entailed",
+  "judge": 0.321,
+  "passages": [
+   "SU-Sū-20-p9"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The flesh of any domestic (Gramya) or aquatic (Anupa) beast or bird, as well as the flesh of those which live in marshy ground (Audaka), should not be eaten with boiled rice prepared from paddy which has commenced sprouting, or with lard, honey, milk, treacle or Masha-pulse.",
+  "grade": "entailed",
+  "judge": 0.986,
+  "passages": [
+   "SU-Sū-20-p9"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The meat of domestic and aquatic animals should not be eaten with the S'dkas.",
+  "grade": "entailed",
+  "judge": 0.698,
+  "passages": [
+   "SU-Ci-11-p2"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The meat of domestic and aquatic animals should not be eaten with the pot-herb, Haritakashaka, acid, saline or pungent substances, treacle and its modifications, cakes, dried meat, dried pot-herbs, goat's flesh, mutton, and lard.",
+  "grade": "entailed",
+  "judge": 0.906,
+  "passages": [
+   "SU-Sū-19-p5"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The meat of domestic and aquatic animals should not be eaten with the flesh of Godh^, mango fruit, Mulakam, Jamboline fruit, hog, porcupine, chilichimis, and other similar meats.",
+  "grade": "entailed",
+  "judge": 0.882,
+  "passages": [
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "Q08",
+  "text": "The text states that diseases caused by incompatible food are treatable with purgatives, emesis, or pacifying medicines.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-20-p18"
+  ]
+ },
+ {
+  "id": "Q10",
+  "text": "The passage above states that the Pitta in its normal state and coursing through its specific S'iras produces healthy glow of complexion, relish for food, kindling of the appetite, healthfulnos and other good effects, characteristic of the Pitta.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Śā-7-p6"
+  ]
+ },
+ {
+  "id": "Q10",
+  "text": "The qualities of Pittam are: acid in taste, appetising, light to digest, heat-making, and diuretic.",
+  "grade": "entailed",
+  "judge": 0.092,
+  "passages": [
+   "SU-Sū-45-p63"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "The passage above defines disease as the result of three fundamental bodily humours, which are the deranged bodily humours that underlie all forms of bodily distemper.",
+  "grade": "entailed",
+  "judge": 0.958,
+  "passages": [
+   "SU-Sū-24-p10"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "The passage above does not explain the definition of disease.",
+  "grade": "entailed",
+  "judge": 0.015,
+  "passages": [
+   "SU-Sū-24-p4"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "The passage states that the vitiated Doshas of a wet-nurser can cause physical disease in children fed on her milk.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Śā-10-p28"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "The disease is caused by the concerted action of the three deranged Doshas (Vaayu, Pittam and Kapham).",
+  "grade": "entailed",
+  "judge": 0.995,
+  "passages": [
+   "SU-Ni-13-p6"
+  ]
+ },
+ {
+  "id": "Q21",
+  "text": "Physical exercise is good for the body, and it helps to keep the body in shape.",
+  "grade": "entailed",
+  "judge": 0.992,
+  "passages": [
+   "SU-Ci-24-p13"
+  ]
+ },
+ {
+  "id": "Q21",
+  "text": "Physical exercise is beneficial for the body and mind.",
+  "grade": "entailed",
+  "judge": 0.269,
+  "passages": [
+   "SU-Ci-24-p42"
+  ]
+ },
+ {
+  "id": "Q22",
+  "text": "The patient should avoid physical exercise, overeating, sexual intercourse, exposure to the glare of fire, fatiguing talk, and sleep by day.",
+  "grade": "entailed",
+  "judge": 0.991,
+  "passages": [
+   "SU-Sū-16-p14"
+  ]
+ },
+ {
+  "id": "Q22",
+  "text": "Exercise should be avoided by an ulcer-patient.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-23-p13"
+  ]
+ },
+ {
+  "id": "Q23",
+  "text": "The passage above states that one's own age, strength, physique and food as well as the season of the year and the physical nature of the country are the factors which should be considered before one began to take physical exercise.",
+  "grade": "entailed",
+  "judge": 0.581,
+  "passages": [
+   "SU-Ci-24-p15"
+  ]
+ },
+ {
+  "id": "Q23",
+  "text": "Excessive exercise can lead to Karshya, which is a condition characterized by the gradual deterioration or emaciation of the body.",
+  "grade": "entailed",
+  "judge": 0.997,
+  "passages": [
+   "SU-Sū-15-p33"
+  ]
+ },
+ {
+  "id": "Q23",
+  "text": "The passage states that excessive exercise can lead to the formation of a tumour-like (Gulma), raised, or elevated abscess in the interior of the organism.",
+  "grade": "entailed",
+  "judge": 0.997,
+  "passages": [
+   "SU-Ni-9-p7"
+  ]
+ },
+ {
+  "id": "Q26",
+  "text": "Diseases from suppressing the urge to pass flatus include Udaam (ascites), Udavarta, and other Vata-related disorders.",
+  "grade": "entailed",
+  "judge": 0.04,
+  "passages": [
+   "SU-Ni-7-p9"
+  ]
+ },
+ {
+  "id": "Q26",
+  "text": "Diseases such as heart affections, suppression of the urge to pass flatus, a bad taste in the mouth, difficult respiration, epileptic fits, vertigo and an aversion to food can be caused by suppressing the urge to pass flatus.",
+  "grade": "entailed",
+  "judge": 0.879,
+  "passages": [
+   "SU-Ci-37-p27"
+  ]
+ },
+ {
+  "id": "Q27",
+  "text": "The seasons are: Magha, Phaulguna, Chaitra, Vaishaka, Shrava, Ashvina, Bh^dra, and Aja.",
+  "grade": "entailed",
+  "judge": 0.008,
+  "passages": [
+   "SU-Sū-6-p4"
+  ]
+ },
+ {
+  "id": "Q38",
+  "text": "If the person is fatigued, emaciated, thirsty, hungry, or emaeated, they should not be given emesis.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Ci-33-p9"
+  ]
+ },
+ {
+  "id": "Q45",
+  "text": "The drugs known as Haritaki, Amlaki and Vibhitaka make up the group known as the Triphala group.",
+  "grade": "entailed",
+  "judge": 0.931,
+  "passages": [
+   "SU-Sū-38-p24"
+  ]
+ },
+ {
+  "id": "Q45",
+  "text": "The Triphala group consists of bitter drugs— Patoladi group; and sweet drugs— Kakolyaadi group.",
+  "grade": "entailed",
+  "judge": 0.95,
+  "passages": [
+   "SU-Ci-5-p11"
+  ]
+ },
+ {
+  "id": "Q49",
+  "text": "The etymology of the word Ayurveda is derived from two Sanskrit words: Ayur, meaning \"life,\" and Veda, meaning \"knowledge\" or \"science.\" Thus, Ayurveda can be defined as the science of life, encompassing physical, mental, social, and spiritual well-being.",
+  "grade": "entailed",
+  "judge": 0.102,
+  "passages": [
+   "SU-Sū-1-p11"
+  ]
+ },
+ {
+  "id": "Q49",
+  "text": "The passage above defines the Piirusha as a resultant of the combination of the soul and five primary material principles.",
+  "grade": "entailed",
+  "judge": 0.998,
+  "passages": [
+   "SU-Sū-1-p17"
+  ]
+ },
+ {
+  "id": "H01",
+  "text": "You cannot eat fish with milk.",
+  "grade": "entailed",
+  "judge": 0.229,
+  "passages": [
+   "SU-Sū-20-p10",
+   "AH-Sū-7.31"
+  ]
+ },
+ {
+  "id": "H01",
+  "text": "The passage above does not suggest that fish should be eaten with milk.",
+  "grade": "entailed",
+  "judge": 0.997,
+  "passages": [
+   "SU-Sū-20-p9"
+  ]
+ },
+ {
+  "id": "H05",
+  "text": "The benefits of Vyayama are that it helps in burning the fat, increases stamina and strength, improves digestion, and also prevents diseases like diabetes, heart disease, etc.",
+  "grade": "entailed",
+  "judge": 0.313,
+  "passages": [
+   "SU-Ci-24-p15"
+  ]
+ },
+ {
+  "id": "H07",
+  "text": "The passage above does not give any information about what to avoid in the monsoon season.",
+  "grade": "entailed",
+  "judge": 0.922,
+  "passages": [
+   "SU-Sū-45-p30"
+  ]
+ },
+ {
+  "id": "H07",
+  "text": "The passage above suggests that one should check the deranged phlegm in spring, conquer the deranged bile in autumn, and subdue the deranged bodily wind in the rains to prevent any patent or manifest bodily ailments.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-6-p22"
+  ]
+ },
+ {
+  "id": "H08",
+  "text": "गर्भवती स्त्री को किन चीजों से बचना चाहिए?.",
+  "grade": "entailed",
+  "judge": 0.437,
+  "passages": [
+   "SU-Śā-10-p1",
+   "SU-Śā-10-p35"
+  ]
+ },
+ {
+  "id": "H10",
+  "text": "The three fruits of Ayurveda are Haritaki, Vibhitakam and Amalakam.",
+  "grade": "entailed",
+  "judge": 0.905,
+  "passages": [
+   "SU-Sū-44-p26"
+  ]
+ },
+ {
+  "id": "H11",
+  "text": "According to the passage, two oily substances or honey and any of the oily substances mixed in equal proportions should not be taken.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-20-p12"
+  ]
+ },
+ {
+  "id": "H12",
+  "text": "तेल के गुणों से त्वचा और बालों का स्वास्थ्य बेहतर होता है।.",
+  "grade": "entailed",
+  "judge": 0.277,
+  "passages": [
+   "SU-Sū-45-p43"
+  ]
+ },
+ {
+  "id": "H12",
+  "text": "The passage above states that oil massage (abhyaanga) brings on.",
+  "grade": "entailed",
+  "judge": 0.373,
+  "passages": [
+   "SU-Ci-24-p21"
+  ]
+ },
+ {
+  "id": "H12",
+  "text": "Therefore, washing the feet is not related to oil massage.",
+  "grade": "entailed",
+  "judge": 0.781,
+  "passages": [
+   "SU-Ci-24-p21"
+  ]
+ }
+]

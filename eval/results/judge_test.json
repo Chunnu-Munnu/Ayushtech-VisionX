@@ -1,0 +1,245 @@
+[
+ {
+  "id": "T02",
+  "text": "Rain water should not be drunk immediately after having taken honey and clarified-butter.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-20-p12"
+  ]
+ },
+ {
+  "id": "T02",
+  "text": "Water that is contaminated with natural or unnatural causes should not be drunk.",
+  "grade": "entailed",
+  "judge": 0.985,
+  "passages": [
+   "SU-Sū-6-p14"
+  ]
+ },
+ {
+  "id": "T03",
+  "text": "The water of rivers, which have their sources in the Sajhya mountains, produces cutaneous affections.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Sū-45-p12"
+  ]
+ },
+ {
+  "id": "T03",
+  "text": "The water of rivers that flow into the western sea and are light, clear, cool, and free from smell or taste is considered wholesome.",
+  "grade": "entailed",
+  "judge": 0.998,
+  "passages": [
+   "SU-Sū-45-p11"
+  ]
+ },
+ {
+  "id": "T04",
+  "text": "Cow's milk is demulcible, does not set up or increase slimy secretions in the internal channels of the body, is heavy and a good emollient, is cold, sweet both in taste and chemical reaction, subdues both Vayu and Pitta, and is one of the most efficient vitalising agents.",
+  "grade": "entailed",
+  "judge": 0.969,
+  "passages": [
+   "SU-Sū-45-p22"
+  ]
+ },
+ {
+  "id": "T04",
+  "text": "Cow's milk is sweet, cooling and astringent; it improves the eye-sight, and proves curative in haemoptysis and eye-disease.",
+  "grade": "entailed",
+  "judge": 0.085,
+  "passages": [
+   "SU-Sū-45-p35"
+  ]
+ },
+ {
+  "id": "T04",
+  "text": "Cow's milk is heavy, sweet, slimy, cold, glossy, emollient, laxative and mild.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Sū-45-p19"
+  ]
+ },
+ {
+  "id": "T07",
+  "text": "The sweet taste is recognised in the mouth by its ability to produce a sense of comfort and satisfaction, as well as by the immediate sensation of softness and moisture.",
+  "grade": "entailed",
+  "judge": 0.973,
+  "passages": [
+   "SU-Sū-42-p7"
+  ]
+ },
+ {
+  "id": "T10",
+  "text": "The normal functions of Vata in the body are: 1) It maintains equilibrium between the different Doshas and the root principles of the body (Dhatu), 2) It helps the organs of sense-percetion in discharding their specific functions.",
+  "grade": "entailed",
+  "judge": 0.198,
+  "passages": [
+   "SU-Ni-1-p3"
+  ]
+ },
+ {
+  "id": "T12",
+  "text": "When Vata is increased, it can cause a variety of symptoms depending on the site.",
+  "grade": "entailed",
+  "judge": 0.964,
+  "passages": [
+   "SU-Ni-9-p9"
+  ]
+ },
+ {
+  "id": "T12",
+  "text": "However, if we are discussing the signs related to the suppression of flatus and urinary difficulty these would include: - - Suppression of flatus (Vata) - Difficulty in urination (Vata affecting Mutravaha Srotas).",
+  "grade": "entailed",
+  "judge": 0.931,
+  "passages": [
+   "SU-Ni-9-p9"
+  ]
+ },
+ {
+  "id": "T12",
+  "text": "The signs of increased Vata include: 1) Slowing down of the body functions, 2) Loss of appetite, and 3) Indigestion.",
+  "grade": "entailed",
+  "judge": 0.373,
+  "passages": [
+   "SU-Ka-2-p10"
+  ]
+ },
+ {
+  "id": "T15",
+  "text": "Pittam is located in the region between the stomach (Am^shaya < and the intestines (Pakvashaya), helps the digestion of the four kinds of food such as drink and edibles etc.",
+  "grade": "entailed",
+  "judge": 0.994,
+  "passages": [
+   "SU-Sū-21-p6"
+  ]
+ },
+ {
+  "id": "T15",
+  "text": "The vital humour of Pitta is located in the region of the stomach, liver and spleen.",
+  "grade": "entailed",
+  "judge": 0.068,
+  "passages": [
+   "SU-Sū-21-p4"
+  ]
+ },
+ {
+  "id": "T19",
+  "text": "The treatment of aggravated Vata is to be found above.",
+  "grade": "entailed",
+  "judge": 0.985,
+  "passages": [
+   "SU-Ci-4-p5"
+  ]
+ },
+ {
+  "id": "T19",
+  "text": "The treatment of aggravated Vata includes purgatives of fatty matters, Sodhana Vaasti, and diet rich in salt.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Ci-4-p2"
+  ]
+ },
+ {
+  "id": "T19",
+  "text": "The treatment of aggravated Vata is to administer emetics, purgatives and enemas.",
+  "grade": "entailed",
+  "judge": 0.931,
+  "passages": [
+   "SU-Ci-5-p5"
+  ]
+ },
+ {
+  "id": "T21",
+  "text": "Oleaginous substances are characterized by their ability to impart oiliness, gloss, and smoothness, as well as their capacity to act as emollients, tonics, and cosmetics.",
+  "grade": "entailed",
+  "judge": 0.981,
+  "passages": [
+   "SU-Sū-46-p162"
+  ]
+ },
+ {
+  "id": "T22",
+  "text": "The passage above states that Suśrutasaṃhitā recommends X One Karsha measure of each drug should be taken.",
+  "grade": "entailed",
+  "judge": 0.558,
+  "passages": [
+   "SU-Ci-25-p13"
+  ]
+ },
+ {
+  "id": "T25",
+  "text": "the specific symptoms of each internal abscess are marked by their respective seats in the organism.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Ni-9-p9"
+  ]
+ },
+ {
+  "id": "T25",
+  "text": "The passage indicates that Pratyashthilana, which obstructs the passage of stool, urine and flatus, is located laterally or across the region of the abdomen (Jathara) and specifically obstructs the passage of Vata.",
+  "grade": "entailed",
+  "judge": 0.956,
+  "passages": [
+   "SU-Ni-1-p36"
+  ]
+ },
+ {
+  "id": "T25",
+  "text": "The vital humour Vata is located in the region of the head, neck and chest.",
+  "grade": "entailed",
+  "judge": 0.006,
+  "passages": [
+   "SU-Sū-21-p4"
+  ]
+ },
+ {
+  "id": "T33",
+  "text": "A substance is considered superior to taste and other properties because it can be digested in an organic body, whereas the six tastes cannot.",
+  "grade": "entailed",
+  "judge": 0.995,
+  "passages": [
+   "SU-Sū-40-p13"
+  ]
+ },
+ {
+  "id": "T33",
+  "text": "A substance (dravya) is considered superior to taste and other properties because it has a definite and continuous existence, which its attributes such as taste do not possess.",
+  "grade": "entailed",
+  "judge": 0.964,
+  "passages": [
+   "SU-Sū-40-p1"
+  ]
+ },
+ {
+  "id": "T34",
+  "text": "each of the preceding elements possesses properties less by one than those of the one immediately succeeding it in the order of enumeration.",
+  "grade": "entailed",
+  "judge": 0.737,
+  "passages": [
+   "SU-Sū-42-p1"
+  ]
+ },
+ {
+  "id": "T47",
+  "text": "The synonyms of disease are: 1) Agantuka, 2) Sharira, 3) Manasa, and 4) Svabhavi.",
+  "grade": "entailed",
+  "judge": 0.909,
+  "passages": [
+   "SU-Sū-1-p21"
+  ]
+ },
+ {
+  "id": "T48",
+  "text": "Upashaya is a symptom that accompanies an original disease.",
+  "grade": "entailed",
+  "judge": 0.936,
+  "passages": [
+   "SU-Sū-35-p21"
+  ]
+ }
+]

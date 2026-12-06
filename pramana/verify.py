@@ -25,6 +25,7 @@ from .corpus import Passage
 from .lexicon import Lexicon, load_lexicon
 
 NLI_MODEL = os.environ.get("PRAMANA_NLI_MODEL", "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7")
+NLI2_MODEL = os.environ.get("PRAMANA_NLI2_MODEL", "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli")
 TAG = re.compile(r"\[\s*S\s*(\d+)\s*\]")
 NUM = re.compile(r"(?<![A-Za-z])\d+(?:\.\d+)?")
 ENUM = re.compile(r"(?:(?<=\s)|^|(?<=[:;,]))\(?\d{1,2}[).]\s")
@@ -118,6 +119,33 @@ def _windows(text: str, size: int = 90, stride: int = 60) -> list[str]:
     return [" ".join(w[i:i + size]) for i in range(0, max(1, len(w) - size + stride), stride)]
 
 
+# words too generic to show that a sentence is about the question
+GENERIC_WORDS = set("""can could should would will shall must may might does did done have has had been being
+eaten eat eating take taken taking taker used use using given give good bad also which what when where
+whom whose that this these those there their they them then than with without from into onto about
+other such some more most very much many like person people body thing things time times ayurveda
+ayurvedic according classical texts text verse passage says said state states stated describe described
+should combination together along while after before during""".split())
+DANGLING = re.compile(r"\b(with|and|or|of|the|a|an|to|in|by|for|from|as|nor|is|are|be)\s*[.,;:]?\s*$", re.I)
+
+
+NOT_A_CLAIM = re.compile(r"\b(passage|text|verse|context)s?\b.{0,30}\b(does not|doesn't|do not|is not)\b"
+                         r"|\bnot (mentioned|stated|explained|described) (in|by)\b", re.I)
+
+
+def _content(text: str) -> set[str]:
+    from .translit import tokens
+    generic = _generic_folded()
+    return {t[:5] for t in tokens(text) if len(t) >= 3 and t not in generic}
+
+
+@lru_cache(maxsize=1)
+def _generic_folded() -> frozenset:
+    from .translit import tokens
+    return frozenset(t for w in GENERIC_WORDS for t in tokens(w)) | frozenset(
+        tokens('not the and for are was were its his her him our you your who how why all any'))
+
+
 class CitationVerifier:
     def __init__(self, lex: Lexicon | None = None, nli_threshold: float = 0.5,
                  term_coverage: float = 0.6, tau: float = 0.5, use_nli: bool = True,
@@ -137,6 +165,11 @@ class CitationVerifier:
         nli = get_nli()
         hyp = META.sub(" ", re.sub(r"^(yes|no)\s*[,.:-]\s*", "", sentence, flags=re.I)).strip()
         best = max(nli.entail_prob(w, hyp) for w in _windows(p.body))
+        if NLI2_MODEL and best >= self.nli_threshold:
+            # second, English-only NLI model must agree (two-model agreement cuts false keeps)
+            nli2 = get_nli(NLI2_MODEL)
+            best = min(best, max(nli2.entail_prob(w, hyp) for w in _windows(p.body)))
+            return best, "nli x2"
         return best, "nli"
 
     def _lexical_overlap(self, sentence: str, body: str) -> float:
@@ -156,14 +189,39 @@ class CitationVerifier:
         return cov, ("missing: " + ", ".join(missing)) if missing else "all terms found"
 
     # ------------------------------------------------------------------ main
-    def verify(self, draft: str, context: list[Passage]) -> VerifiedAnswer:
+    def on_topic(self, sentence: str, question: str) -> bool:
+        """A sentence is on topic if it shares an Ayurvedic concept or a content word with the
+        question. Sentences copied from a passage that is about something else are dropped."""
+        q_ids = {t for t in self.lex.ids(question) if self.lex.terms[t].cat not in GENERIC_CATS}
+        q_words = _content(question)
+        if not q_ids and not q_words:
+            return True
+        s_words = _content(sentence)
+        if q_words and s_words and not any("ऀ" <= ch <= "ॿ" for ch in question + sentence):
+            return bool(q_words & s_words)        # same-language: exact content-word overlap
+        return bool(q_ids & self.lex.ids(sentence)) or bool(q_words & s_words)
+
+    def verify(self, draft: str, context: list[Passage], question: str | None = None) -> VerifiedAnswer:
         tagmap = {i + 1: p for i, p in enumerate(context)}
         checks: list[SentenceCheck] = []
+        self.off_topic: list[str] = []
         for raw in split_sentences(draft):
             tags = [int(t) for t in TAG.findall(raw)]
             text = TAG.sub("", raw).strip()
             text = re.sub(r"\s+([.,;:!?।])", r"\1", text).strip()
             if not text or len(text.split()) < 3:
+                continue
+            text = META.sub(" ", text)
+            text = re.sub(r"\s+([.,;:!?।])", r"\1", re.sub(r"\s{2,}", " ", text)).strip(" ,")
+            if text.rstrip(". ").endswith("?") or NOT_A_CLAIM.search(text):
+                self.off_topic.append(text)           # a question echoed back, or "the passage does not say"
+                continue
+            if DANGLING.search(text):
+                # a sentence cut off mid-list ("should not be eaten in combination with.")
+                self.off_topic.append(text)
+                continue
+            if question and not self.on_topic(text, question):
+                self.off_topic.append(text)
                 continue
             if not tags:
                 checks.append(SentenceCheck(text, [], [], False, "deleted: no citation"))

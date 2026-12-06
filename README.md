@@ -15,11 +15,13 @@ incompatible foods) before anything is displayed.
 question (EN / HI / Sanskrit)
   -> red-flag triage (emergency words stop here)
   -> query planning (AyurParam rewrites Hindi/colloquial questions into Ayurvedic terms)
-  -> hybrid retrieval: BM25 + trilingual concept lexicon + multilingual-e5-small, RRF fusion,
+  -> HyDE: AyurParam writes a hypothetical answer, used only as an extra search query
+  -> hybrid retrieval: BM25 + trilingual concept lexicon + bge-m3, RRF fusion, bge-reranker-v2-m3,
      concept-coverage re-ranking                                   (pramana/retrieval.py)
   -> per-verse generation: AyurParam reads ONE passage at a time and says what it says
      about the question, or NONE                                     (pramana/pipeline.py)
-  -> citation lock: NLI entailment for English passages, term matching for Sanskrit verses,
+  -> citation lock: two NLI models must agree (mDeBERTa-v3 multilingual + DeBERTa-v3 English) for
+     English passages, term matching for Sanskrit verses, off-topic and echoed sentences dropped,
      numbers must appear verbatim, unsupported sentences deleted, abstain below tau
                                                                      (pramana/verify.py)
   -> contraindication graph gate: block / warn / info, every rule with its source
@@ -31,7 +33,26 @@ Three modes: **Vaidya** (full detail), **Student** (study view, doses hidden), *
 (simple wording, doses hidden, procedures referred to a Vaidya). Interface in English and Hindi;
 questions in English, Hindi or Sanskrit (Devanagari or IAST).
 
-## Quick start (CPU, about 4 GB RAM)
+## Results (held-out test set, laptop RTX 3050)
+
+All numbers come from `eval/results/summary_test.json` and `judge_test.json` (dev in `summary_dev.json`).
+
+| | AyurParam alone | PRAMANA, one NLI verifier | **PRAMANA final (two-NLI)** |
+|---|---|---|---|
+| Answers answerable questions | 100% | 47% | 31% |
+| Declines unanswerable questions | 0% | 71% | **86%** |
+| Displayed sentences entailed (independent DeBERTa-v3-large judge) | n/a | 49% | **82%** |
+| Names a classical source | 12% | every sentence cited | every sentence cited |
+| Median latency | 0.9 s | 6.8 s | 6.8 s |
+
+Safety gate: 166 red-team cases, 35 dev and 7 held-out cases, all expected rules fired, 0 false blocks.
+Retrieval (test, verse-exact): R@5 0.41, chapter-level R@5 0.54. Retrieval is the main limit on coverage.
+
+The first full evaluation showed that a single multilingual NLI verifier let through too much
+(49% judge agreement), so the final verifier needs a second model to agree. That raised precision
+and lowered coverage; the earlier results are kept in `eval/results/v1_single_nli/`.
+
+## Quick start (GPU recommended; CPU works, about 4 GB RAM)
 
 ```bash
 python -m venv .venv && . .venv/bin/activate        # Windows: .venv\Scripts\activate
@@ -42,7 +63,9 @@ python app.py                                        # http://127.0.0.1:7860
 The first run downloads the 4-bit AyurParam GGUF (1.8 GB, `arunmcops/AyurParam-GGUF`), the
 embedding model and the NLI model from Hugging Face. To use a local file:
 `PRAMANA_GGUF_PATH=/path/AyurParam-Q4_K_M.gguf python app.py`. With a CUDA build of
-llama-cpp-python, `PRAMANA_GPU_LAYERS=99` offloads the model to the GPU.
+llama-cpp-python (0.3.4 cu12 wheel on Windows) the model goes to the GPU automatically; the CUDA DLLs are
+taken from the installed CUDA build of torch. One answer then takes about 5 to 10 s instead of 1 to 2 minutes.
+Full GPU evaluation in one go: `bash scripts/run_gpu_eval.sh` (about 40 minutes).
 
 Command line: `python scripts/ask.py "Can fish be eaten with milk?" --pregnant --meds warfarin`
 
@@ -74,10 +97,10 @@ Results are written to `eval/results/`. The numbers in the report come from thos
 |---|---|
 | `app.py` | Gradio web app (also the Hugging Face Space entry point) |
 | `pramana/` | Library: corpus, lexicon, retrieval, generator backends, verifier, safety graph, pipeline, rendering, i18n, Ritu |
-| `data/corpus/` | Verse-addressed corpus (10,721 passages) with `SOURCES.md` (sources, hashes, licences) |
+| `data/corpus/` | Verse-addressed corpus (10,718 passages) with `SOURCES.md` (sources, hashes, licences) |
 | `data/lexicon/terms.yaml` | Trilingual term lexicon (English / Hindi / IAST) |
-| `data/ckg/edges.yaml` | Contraindication graph: 34 seed edges, each with a classical passage id or a modern citation |
-| `data/index/` | Precomputed multilingual-e5-small embeddings |
+| `data/ckg/edges.yaml` | Contraindication graph: 56 edges, each with a classical passage id or a modern citation |
+| `data/index_bge_m3/`, `data/index/` | Precomputed bge-m3 (default) and multilingual-e5-small embeddings |
 | `eval/` | Gold questions (dev and held-out test), safety cases, results |
 | `scripts/` | Corpus build, index build, evaluation, CLI, corpus search tool |
 | `deploy/` | Hugging Face Space metadata, requirements and `make_space.py` |

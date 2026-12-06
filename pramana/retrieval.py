@@ -30,8 +30,19 @@ DENSE_MODELS = {
     "e5": ("intfloat/multilingual-e5-small", "query: ", "passage: ", DATA / "index", 256),
     "bge-m3": ("BAAI/bge-m3", "", "", DATA / "index_bge_m3", 512),
 }
-DENSE = os.environ.get("PRAMANA_DENSE", "e5")
-RERANKER = os.environ.get("PRAMANA_RERANKER", "concept")
+def _has_cuda() -> bool:
+    try:
+        import torch
+        return torch.cuda.is_available() and os.environ.get("PRAMANA_DEVICE", "cuda") == "cuda"
+    except ImportError:
+        return False
+
+
+# Defaults chosen on the dev set (eval/results/retrieval_dev_bge.json): bge-m3 dense + BM25 +
+# lexicon, RRF, then cross-encoder + concept re-ranking. The cross-encoder needs a GPU to be fast,
+# so on a CPU-only host (e.g. the free Hugging Face Space) the concept re-ranker is used alone.
+DENSE = os.environ.get("PRAMANA_DENSE", "bge-m3")
+RERANKER = os.environ.get("PRAMANA_RERANKER", "ce+concept" if _has_cuda() else "concept")
 CE_MODEL = os.environ.get("PRAMANA_CE_MODEL", "BAAI/bge-reranker-v2-m3")
 INDEX_DIR = DENSE_MODELS[DENSE][3]
 EMBED_MODEL = DENSE_MODELS[DENSE][0]
@@ -111,7 +122,8 @@ class HybridRetriever:
     def _load_dense(self) -> None:
         model_id, self.q_prefix, _, index_dir, max_len = DENSE_MODELS[self.dense_key]
         emb_path, ids_path = index_dir / "embeddings.npy", index_dir / "ids.json"
-        if not emb_path.exists():
+        parts = sorted(index_dir.glob("embeddings.part*.npy"))   # split to stay under 10 MB per file
+        if not emb_path.exists() and not parts:
             return
         ids = json.loads(ids_path.read_text(encoding="utf-8"))
         if ids != [p.id for p in self.passages]:
@@ -127,7 +139,8 @@ class HybridRetriever:
             self.encoder = self.encoder.half()
         elif LOW_MEM:
             self.encoder = self.encoder.to(torch.bfloat16)
-        self.emb = np.load(emb_path).astype(np.float32)
+        self.emb = (np.load(emb_path) if emb_path.exists()
+                    else np.concatenate([np.load(x) for x in parts])).astype(np.float32)
 
     def _dense_scores(self, query: str) -> np.ndarray | None:
         if self.encoder is None:

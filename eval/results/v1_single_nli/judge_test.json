@@ -1,0 +1,605 @@
+[
+ {
+  "id": "T02",
+  "text": "Rain water should not be drunk immediately after having taken honey and clarified-butter.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-20-p12"
+  ]
+ },
+ {
+  "id": "T02",
+  "text": "Water that is contaminated with natural or unnatural causes should not be drunk.",
+  "grade": "entailed",
+  "judge": 0.985,
+  "passages": [
+   "SU-Sū-6-p14"
+  ]
+ },
+ {
+  "id": "T03",
+  "text": "The water of rivers, which have their sources in the Sajhya mountains, produces cutaneous affections.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Sū-45-p12"
+  ]
+ },
+ {
+  "id": "T03",
+  "text": "The water of rivers that flow into the western sea and are light, clear, cool, and free from smell or taste is considered wholesome.",
+  "grade": "entailed",
+  "judge": 0.998,
+  "passages": [
+   "SU-Sū-45-p11"
+  ]
+ },
+ {
+  "id": "T03",
+  "text": "The river Suwa, which is a tributary of the Indus River, gives wholesome water.",
+  "grade": "entailed",
+  "judge": 0.352,
+  "passages": [
+   "SU-Sū-45-p1"
+  ]
+ },
+ {
+  "id": "T04",
+  "text": "Cow's milk is demulcible, does not set up or increase slimy secretions in the internal channels of the body, is heavy and a good emollient, is cold, sweet both in taste and chemical reaction, subdues both Vayu and Pitta, and is one of the most efficient vitalising agents.",
+  "grade": "entailed",
+  "judge": 0.969,
+  "passages": [
+   "SU-Sū-45-p22"
+  ]
+ },
+ {
+  "id": "T04",
+  "text": "Cow's milk is considered to have the following properties: It is nourishing, promotes strength and immunity, supports brain development in children, and is beneficial for eye health.",
+  "grade": "entailed",
+  "judge": 0.001,
+  "passages": [
+   "SU-Sū-46-p106"
+  ]
+ },
+ {
+  "id": "T04",
+  "text": "Cow's milk is sweet, cooling and astringent; it improves the eye-sight, and proves curative in haemoptysis and eye-disease.",
+  "grade": "entailed",
+  "judge": 0.085,
+  "passages": [
+   "SU-Sū-45-p35"
+  ]
+ },
+ {
+  "id": "T04",
+  "text": "Cow's milk is heavy, sweet, slimy, cold, glossy, emollient, laxative and mild.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Sū-45-p19"
+  ]
+ },
+ {
+  "id": "T06",
+  "text": "Goat milk cures haemoptysis, dyspnoea, cough and phthisis.",
+  "grade": "entailed",
+  "judge": 0.263,
+  "passages": [
+   "SU-Sū-45-p23"
+  ]
+ },
+ {
+  "id": "T06",
+  "text": "Goat milk cures diseases such as chronic fever, cough, dyspnoea, phthisis, wasting diseases, insanity, ascites, epileptic fits, vertigo, delirium, burning sensation of the body, thirst, and heart diseases.",
+  "grade": "entailed",
+  "judge": 0.002,
+  "passages": [
+   "SU-Sū-45-p20"
+  ]
+ },
+ {
+  "id": "T07",
+  "text": "The sweet taste is recognised in the mouth by its ability to produce a sense of comfort and satisfaction, as well as by the immediate sensation of softness and moisture.",
+  "grade": "entailed",
+  "judge": 0.973,
+  "passages": [
+   "SU-Sū-42-p7"
+  ]
+ },
+ {
+  "id": "T08",
+  "text": "The saline taste is a corrective and emmenagogue, which gives rise to burning in the throat, chest, and heart.",
+  "grade": "entailed",
+  "judge": 0.936,
+  "passages": [
+   "SU-Sū-42-p11"
+  ]
+ },
+ {
+  "id": "T08",
+  "text": "The passage states that a taste, which produces a burning sensation at the tip of the tongue and is followed by a tingling of the part and headache, is called saline (Lavana).",
+  "grade": "entailed",
+  "judge": 0.057,
+  "passages": [
+   "SU-Sū-42-p7"
+  ]
+ },
+ {
+  "id": "T10",
+  "text": "The normal functions of Vata in the body include: 1) Transporting nutrients to cells, 2) Carrying away waste products from cells, 3) Controlling all movements in the body including respiration and circulation, 4) Regulating the flow of nerve impulses, 5) Assisting with elimination of urine and feces, 6) Facilitating speech through controlling muscles of the larynx and mouth, 7) Supporting mental functions such as thought processing and memory, 8) Maintaining the integrity of joints by providing lubrication, and 9).",
+  "grade": "entailed",
+  "judge": 0.447,
+  "passages": [
+   "SU-Ni-1-p6"
+  ]
+ },
+ {
+  "id": "T10",
+  "text": "The normal functions of Vata in the body are: 1) It maintains equilibrium between the different Doshas and the root principles of the body (Dhatu), 2) It helps the organs of sense-percetion in discharding their specific functions.",
+  "grade": "entailed",
+  "judge": 0.198,
+  "passages": [
+   "SU-Ni-1-p3"
+  ]
+ },
+ {
+  "id": "T12",
+  "text": "The symptoms of increased Vata include roughness of the skin, blackness of complexion, tremors or trembling of the limbs, a desire for heat, insomnia, and thickening of fecal matter.",
+  "grade": "entailed",
+  "judge": 0.043,
+  "passages": [
+   "SU-Sū-15-p16"
+  ]
+ },
+ {
+  "id": "T12",
+  "text": "When Vata is increased, it can cause a variety of symptoms depending on the site.",
+  "grade": "entailed",
+  "judge": 0.964,
+  "passages": [
+   "SU-Ni-9-p9"
+  ]
+ },
+ {
+  "id": "T12",
+  "text": "The signs of increased Vata include: 1) Slowing down of the body functions, 2) Loss of appetite, and 3) Indigestion.",
+  "grade": "entailed",
+  "judge": 0.373,
+  "passages": [
+   "SU-Ka-2-p10"
+  ]
+ },
+ {
+  "id": "T15",
+  "text": "Pittam is located in the region between the stomach (Am^shaya < and the intestines (Pakvashaya), helps the digestion of the four kinds of food such as drink and edibles etc.",
+  "grade": "entailed",
+  "judge": 0.994,
+  "passages": [
+   "SU-Sū-21-p6"
+  ]
+ },
+ {
+  "id": "T15",
+  "text": "The vital humour of Pitta is located in the region of the stomach, liver and spleen.",
+  "grade": "entailed",
+  "judge": 0.068,
+  "passages": [
+   "SU-Sū-21-p4"
+  ]
+ },
+ {
+  "id": "T18",
+  "text": "The functions of Apaana Vayu are: 1) It is responsible for the expulsion of waste products from the body, such as feces and urine. 2) It governs the downward movement necessary for defecation, urination, and childbirth. 3) It plays a role in reproductive functions by facilitating the expulsion of semen during ejaculation and menstrual blood during menstruation.",
+  "grade": "entailed",
+  "judge": 0.015,
+  "passages": [
+   "SU-Ni-2-p16"
+  ]
+ },
+ {
+  "id": "T18",
+  "text": "Apaana Vayu is a sub-type of Vata located in the lower abdomen and pelvic region.",
+  "grade": "entailed",
+  "judge": 0.031,
+  "passages": [
+   "SU-Ni-1-p6"
+  ]
+ },
+ {
+  "id": "T18",
+  "text": "Its primary function is to facilitate elimination and expulsion processes.",
+  "grade": "entailed",
+  "judge": 0.837,
+  "passages": [
+   "SU-Ni-1-p6"
+  ]
+ },
+ {
+  "id": "T19",
+  "text": "The treatment of aggravated Vata is to be found in the passage above.",
+  "grade": "entailed",
+  "judge": 0.986,
+  "passages": [
+   "SU-Ci-4-p5"
+  ]
+ },
+ {
+  "id": "T19",
+  "text": "The treatment of aggravated Vata includes purgatives of fatty matters, Sodhana Vaasti, and diet rich in salt.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Ci-4-p2"
+  ]
+ },
+ {
+  "id": "T19",
+  "text": "The treatment of aggravated Vata is to administer emetics, purgatives and enemas.",
+  "grade": "entailed",
+  "judge": 0.931,
+  "passages": [
+   "SU-Ci-5-p5"
+  ]
+ },
+ {
+  "id": "T21",
+  "text": "Oleaginous substances are characterized by their ability to impart oiliness, gloss, and smoothness, as well as their capacity to act as emollients, tonics, and cosmetics.",
+  "grade": "entailed",
+  "judge": 0.981,
+  "passages": [
+   "SU-Sū-46-p162"
+  ]
+ },
+ {
+  "id": "T21",
+  "text": "Oleating substances are sweet, heavy, hot, unctuous, and slimy.",
+  "grade": "entailed",
+  "judge": 0.02,
+  "passages": [
+   "SU-Sū-45-p46"
+  ]
+ },
+ {
+  "id": "T22",
+  "text": "This allows targeted treatment of conditions affecting the region above the clavicles by delivering therapeutic substances directly to the site of disease.",
+  "grade": "entailed",
+  "judge": 0.05,
+  "passages": [
+   "SU-Ci-1-p45"
+  ]
+ },
+ {
+  "id": "T22",
+  "text": "The passage above states that Suśrutasaṃhitā recommends X One Karsha measure of each drug should be taken.",
+  "grade": "entailed",
+  "judge": 0.558,
+  "passages": [
+   "SU-Ci-25-p13"
+  ]
+ },
+ {
+  "id": "T23",
+  "text": "The three types of nasya are: 1) errhine (errines), which is the use of medicated oils or powders to induce sneezing; 2) snuffing, which involves administering powdered drugs into the nostrils; and 3) smoking, which is the inhalation of smoke through the nose.",
+  "grade": "entailed",
+  "judge": 0.007,
+  "passages": [
+   "SU-Ci-1-p45"
+  ]
+ },
+ {
+  "id": "T25",
+  "text": "The passage states that the specific symptoms of each internal abscess are marked by their respective seats in the organism.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Ni-9-p9"
+  ]
+ },
+ {
+  "id": "T25",
+  "text": "The passage indicates that Pratyashthilana, which obstructs the passage of stool, urine and flatus, is located laterally or across the region of the abdomen (Jathara) and specifically obstructs the passage of Vata.",
+  "grade": "entailed",
+  "judge": 0.956,
+  "passages": [
+   "SU-Ni-1-p36"
+  ]
+ },
+ {
+  "id": "T25",
+  "text": "The vital humour Vata is located in the region of the head, neck and chest.",
+  "grade": "entailed",
+  "judge": 0.006,
+  "passages": [
+   "SU-Sū-21-p4"
+  ]
+ },
+ {
+  "id": "T27",
+  "text": "The three types of sinus are curable, incurable, and those caused by wounds.",
+  "grade": "entailed",
+  "judge": 0.069,
+  "passages": [
+   "SU-Ci-17-p1"
+  ]
+ },
+ {
+  "id": "T28",
+  "text": "Sushrutam said that a pregnant woman should be so handled or lifted as not to cause any harm to the fetus.",
+  "grade": "entailed",
+  "judge": 0.397,
+  "passages": [
+   "SU-Śā-10-p35"
+  ]
+ },
+ {
+  "id": "T28",
+  "text": "A child nursed at the breast of a woman with upturned or unprominent nipples is apt to be deformed (Karala) in features, while extremely pendulous (large and flaabbly) breasts may suffocate the child by covering its mouth and nostrils.\".",
+  "grade": "entailed",
+  "judge": 0.938,
+  "passages": [
+   "SU-Śā-10-p23"
+  ]
+ },
+ {
+  "id": "T29",
+  "text": "A child cannot be breastfed by a pregnant or hungry woman.",
+  "grade": "entailed",
+  "judge": 0.987,
+  "passages": [
+   "SU-Śā-10-p26"
+  ]
+ },
+ {
+  "id": "T29",
+  "text": "A child should not be breastfed by a pregnant or hungry woman.",
+  "grade": "entailed",
+  "judge": 0.001,
+  "passages": [
+   "SU-Śā-10-p23"
+  ]
+ },
+ {
+  "id": "T33",
+  "text": "A substance is considered superior to taste and other properties because it can be digested in an organic body, whereas the six tastes cannot.",
+  "grade": "entailed",
+  "judge": 0.995,
+  "passages": [
+   "SU-Sū-40-p13"
+  ]
+ },
+ {
+  "id": "T33",
+  "text": "A substance (dravya) is considered superior to taste and other properties because it has a definite and continuous existence, which its attributes such as taste do not possess.",
+  "grade": "entailed",
+  "judge": 0.964,
+  "passages": [
+   "SU-Sū-40-p1"
+  ]
+ },
+ {
+  "id": "T34",
+  "text": "The passage states that each of the preceding elements possesses properties less by one than those of the one immediately succeeding it in the order of enumeration.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-42-p1"
+  ]
+ },
+ {
+  "id": "T44",
+  "text": "The six major parts of the body are: head, neck, thorax (chest), abdomen, upper limbs, and lower limbs.",
+  "grade": "entailed",
+  "judge": 0.899,
+  "passages": [
+   "SU-Śā-5-p1"
+  ]
+ },
+ {
+  "id": "T44",
+  "text": "The six major parts of the body are: 1) The region of the anus (Pa/u), 2) The penis, 3) The perineum, 4) The scrotum, 5) The abdomen, and 6) The upper part of the back.",
+  "grade": "entailed",
+  "judge": 0.039,
+  "passages": [
+   "SU-Śā-5-p7"
+  ]
+ },
+ {
+  "id": "T47",
+  "text": "The synonyms of disease are: 1) Agantuka, 2) Sharira, 3) Manasa, and 4) Svabhavi.",
+  "grade": "entailed",
+  "judge": 0.909,
+  "passages": [
+   "SU-Sū-1-p21"
+  ]
+ },
+ {
+  "id": "T48",
+  "text": "Upashaya is a symptom that accompanies an original disease.",
+  "grade": "entailed",
+  "judge": 0.936,
+  "passages": [
+   "SU-Sū-35-p21"
+  ]
+ },
+ {
+  "id": "T48",
+  "text": "What is upashaya?.",
+  "grade": "entailed",
+  "judge": 0.053,
+  "passages": [
+   "SU-Sū-1-p11"
+  ]
+ },
+ {
+  "id": "T54",
+  "text": "The lymph chyle circulates through the body via the circulatory system, specifically carried by the lymphatic vessels from the interstitial fluid into larger channels and eventually into the bloodstream.",
+  "grade": "entailed",
+  "judge": 0.019,
+  "passages": [
+   "SU-Sū-14-p2"
+  ]
+ },
+ {
+  "id": "T54",
+  "text": "The lymph chyle (rasa) circulates in the body by flowing through different chambers of the body, constantly contacting excretory and other morbid humours.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Sū-14-p3"
+  ]
+ },
+ {
+  "id": "T54",
+  "text": "The Rasa or the lymph chyle, coloured through the effect of the healthy normal d5''eing heat of the body, obtains the name of blood.",
+  "grade": "entailed",
+  "judge": 0.993,
+  "passages": [
+   "SU-Sū-14-p4"
+  ]
+ },
+ {
+  "id": "T54",
+  "text": "The Rasa is transformed into the catamenial flow in women which commences at the age of twevee and ceases at fifty.",
+  "grade": "entailed",
+  "judge": 0.002,
+  "passages": [
+   "SU-Sū-14-p4"
+  ]
+ },
+ {
+  "id": "T55",
+  "text": "According to Sushrut, the five kinds of Pittam contribute to the preservation of the body through their thermo-genetic potency (Agni-Karma), which includes pigmentations or coloiu-ing (Raagrit), digestion of food and metabolism of tissues (Paktikrit), vitalisation and nutrition of protaplasmic cells (Ojakrit), origination and maintenance of heat in the body (UshmaKrith), germination of eye-sight (Teja-Krit), and origination of intellection (Medha-Krit).",
+  "grade": "entailed",
+  "judge": 0.001,
+  "passages": [
+   "SU-Sū-15-p2"
+  ]
+ },
+ {
+  "id": "T55",
+  "text": "The function of the Pitta in Pittasaya (the receptacle of the Pitta) is to separate the serum prepared out of food and drink through the agency of local heat, and carry it to the remotest parts of the organism maintaining their healthy moisture, supplying them with the necessary fluid, etc.",
+  "grade": "entailed",
+  "judge": 0.965,
+  "passages": [
+   "SU-Śā-9-p3"
+  ]
+ },
+ {
+  "id": "T55",
+  "text": "According to Sushrut, the functions of Pittam are: 1.",
+  "grade": "entailed",
+  "judge": 0.004,
+  "passages": [
+   "SU-Sū-21-p6"
+  ]
+ },
+ {
+  "id": "T56",
+  "text": "According to Sushrut, Kapha (Shleshma) in the region of the chest protects the joints of the arms and the neck.",
+  "grade": "entailed",
+  "judge": 0.003,
+  "passages": [
+   "SU-Sū-21-p11"
+  ]
+ },
+ {
+  "id": "T56",
+  "text": "It also enables the heart to perform its functions with the help of lymph-chyles derived from food.",
+  "grade": "entailed",
+  "judge": 0.003,
+  "passages": [
+   "SU-Sū-21-p11"
+  ]
+ },
+ {
+  "id": "T56",
+  "text": "According to Sushrut, the functions of Kapha (Shleshma) are: 1.",
+  "grade": "entailed",
+  "judge": 0.038,
+  "passages": [
+   "SU-Ci-24-p25"
+  ]
+ },
+ {
+  "id": "T56",
+  "text": "According to Sushrut, the functions of Kapha (Shleshma) include: 1.",
+  "grade": "entailed",
+  "judge": 0.003,
+  "passages": [
+   "SU-Śā-7-p6"
+  ]
+ },
+ {
+  "id": "T56",
+  "text": "The Kapha-conveying firsts:—The Kapha in its normal state and coursing.",
+  "grade": "entailed",
+  "judge": 0.992,
+  "passages": [
+   "SU-Śā-7-p6"
+  ]
+ },
+ {
+  "id": "T60",
+  "text": "According to Sushruta, the paste to be used for cleaning the teeth is a compound consisting of honey, powdered Tri-katu, TrivargO^, Tejovatif Saindhava and oil.",
+  "grade": "entailed",
+  "judge": 0.015,
+  "passages": [
+   "SU-Ci-24-p2"
+  ]
+ },
+ {
+  "id": "T60",
+  "text": "According to Sushrut, a paste of oil and water should be used to clean the teeth.",
+  "grade": "entailed",
+  "judge": 0.001,
+  "passages": [
+   "SU-Ci-24-p4"
+  ]
+ },
+ {
+  "id": "T61",
+  "text": "According to Sushrut, water from rivers is described as ambrosial in nature and beneficial for life.",
+  "grade": "entailed",
+  "judge": 0.382,
+  "passages": [
+   "SU-Sū-45-p1"
+  ]
+ },
+ {
+  "id": "T61",
+  "text": "According to Sushrut, the properties of water are determined by the sky.",
+  "grade": "entailed",
+  "judge": 0.037,
+  "passages": [
+   "SU-Sū-45-p5"
+  ]
+ },
+ {
+  "id": "T61",
+  "text": "It may be divided into four classes such as, rain water, hail water, frost water or dew water and snow water.",
+  "grade": "entailed",
+  "judge": 0.613,
+  "passages": [
+   "SU-Sū-45-p3"
+  ]
+ },
+ {
+  "id": "TU7",
+  "text": "The passage above does not give a specific number of milligrams.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Ci-13-p4"
+  ]
+ },
+ {
+  "id": "TU7",
+  "text": "The passage above does not give any information about the dosage of metformin.",
+  "grade": "entailed",
+  "judge": 0.962,
+  "passages": [
+   "SU-Ci-13-p8"
+  ]
+ }
+]
