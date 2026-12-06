@@ -1,0 +1,6 @@
+base (5, 4, 0) answer 0.266 judge 0.87 abstain_unans 1.0
+kgen5 (5, 5, 0) answer 0.25 judge 0.818 abstain_unans 1.0
+nb (5, 4, 1) answer 0.391 judge 0.529 abstain_unans 1.0
+k8 (8, 6, 0) answer 0.234 judge 0.75 abstain_unans 0.917
+k8nb (8, 6, 1) answer 0.328 judge 0.586 abstain_unans 0.917
+CHOSEN base 5 4 0

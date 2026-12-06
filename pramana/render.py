@@ -124,7 +124,8 @@ def render_flags(res: PramanaResult, lang: str) -> str:
                 srcs.append(f"{esc(s['label'])}" + (f" — <i>{esc(s['note'])}</i>" if s.get("note") else ""))
             else:
                 srcs.append(f"<a href='{esc(s['url'])}' target='_blank' rel='noopener'>{esc(s['label'])}</a>")
-        review = ("" if f.reviewed_by else
+        who = (f.reviewed_by or "").split(",")[0].split("(")[0].strip()
+        review = ({"en": f" · reviewed by {esc(who)}", "hi": f" · समीक्षक: {esc(who)}"}[lang] if f.reviewed_by else
                   {"en": " · seed rule, pending clinical review", "hi": " · प्रारंभिक नियम, वैद्य समीक्षा शेष"}[lang])
         out.append(f"<div class='pr-flag {f.severity}'><b>{SEV_LABEL[f.severity][lang]}</b> {esc(f.message)}"
                    f"<div class='src'>{' | '.join(srcs)}<span>{review}</span></div></div>")

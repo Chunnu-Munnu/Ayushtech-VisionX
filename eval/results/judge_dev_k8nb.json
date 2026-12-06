@@ -1,0 +1,265 @@
+[
+ {
+  "id": "Q01",
+  "text": "The flesh of any domestic (Gramya) or aquatic (Anupa) beast or bird, as well as the flesh of those which live in marshy ground (Audaka), should not be eaten with boiled rice prepared from paddy which has commenced sprouting, or with lard, honey, milk, treacle or Masha-pulse.",
+  "grade": "entailed",
+  "judge": 0.002,
+  "passages": [
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "Q01",
+  "text": "Fish should not be eaten with milk.",
+  "grade": "entailed",
+  "judge": 0.625,
+  "passages": [
+   "SU-Sū-20-p9"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The flesh of any domestic (Gramya) or aquatic (Anupa) beast or bird, as well as the flesh of those which live in marshy ground (Audaka), should not be eaten with boiled rice prepared from paddy which has commenced sprouting, or with lard, honey, milk, treacle or Masha-pulse.",
+  "grade": "entailed",
+  "judge": 0.986,
+  "passages": [
+   "SU-Sū-20-p9",
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The flesh of domestic and aquatic animals should not be eaten with the flesh of a heron prepared by boiling it in sesamuam.",
+  "grade": "entailed",
+  "judge": 0.004,
+  "passages": [
+   "SU-Sū-20-p11"
+  ]
+ },
+ {
+  "id": "Q08",
+  "text": "diseases caused by incompatible food can be treated with purgatives, emetics, or medicines to correct the deranged humours.",
+  "grade": "entailed",
+  "judge": 0.997,
+  "passages": [
+   "SU-Sū-20-p18"
+  ]
+ },
+ {
+  "id": "Q08",
+  "text": "the treatment of illness caused by incompatible food should be similar to that of Asavas, Yavagu, etc.",
+  "grade": "entailed",
+  "judge": 0.002,
+  "passages": [
+   "SU-Ci-11-p11"
+  ]
+ },
+ {
+  "id": "Q08",
+  "text": "the treatment of illness caused by incompatible food involves avoiding (the use of) Sauviraka, Tushodaka, Sukta, Maireya, Surd, and Asava, water, clarified butter, milk, expressed juice of sugarcane, cakes, curds, acid, pork flesh, and other meats.",
+  "grade": "entailed",
+  "judge": 0.037,
+  "passages": [
+   "SU-Ci-11-p1"
+  ]
+ },
+ {
+  "id": "Q10",
+  "text": "The passage above states that the Pitta-carrying Sirds (channels) are 7.",
+  "grade": "entailed",
+  "judge": 0.002,
+  "passages": [
+   "SU-Śā-7-p6"
+  ]
+ },
+ {
+  "id": "Q10",
+  "text": "The qualities of Pitta are: 1.",
+  "grade": "entailed",
+  "judge": 0.938,
+  "passages": [
+   "SU-Sū-21-p6"
+  ]
+ },
+ {
+  "id": "Q13",
+  "text": "The six tastes (rasa) are sweet, sour, salty, pungent, bitter and astringent.",
+  "grade": "entailed",
+  "judge": 0.957,
+  "passages": [
+   "SU-Sū-42-p2"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "The passage above defines disease as any inherent defect in the semen or the ovum of one's parent, which forms one of the original and primary factors of \" being \" and includes leprosy (Kuśh.H.K.P), hemorrhoids, phthisis etc.",
+  "grade": "entailed",
+  "judge": 0.001,
+  "passages": [
+   "SU-Sū-24-p4"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "The passage above defines the disease as a condition that is caused by the deranged doshas.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Ni-13-p6"
+  ]
+ },
+ {
+  "id": "Q19",
+  "text": "The tooth-cleaning twig should not be used by a person who has just eaten, or one who is suffering from a sore mouth.",
+  "grade": "entailed",
+  "judge": 0.003,
+  "passages": [
+   "SU-Ka-1-p14"
+  ]
+ },
+ {
+  "id": "Q19",
+  "text": "If the tooth-cleaning twig is made of a plant that has any of the four tastes as sweet, bitter, astringent and pungent.",
+  "grade": "entailed",
+  "judge": 0.988,
+  "passages": [
+   "SU-Ci-24-p1"
+  ]
+ },
+ {
+  "id": "Q22",
+  "text": "The patient should avoid physical exercise, overeating, sexual intercourse, exposure to or basking in the glare of fire, fatiguing talk, and sleep by day.",
+  "grade": "entailed",
+  "judge": 0.988,
+  "passages": [
+   "SU-Sū-16-p14"
+  ]
+ },
+ {
+  "id": "Q22",
+  "text": "Exercise should be avoided by an ulcer-patient.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-23-p13"
+  ]
+ },
+ {
+  "id": "Q22",
+  "text": "Exercise should be avoided by those who are hungry, thirsty, angry, grieving, or suffering from a disease.",
+  "grade": "entailed",
+  "judge": 0.362,
+  "passages": [
+   "SU-Ci-24-p36"
+  ]
+ },
+ {
+  "id": "Q25",
+  "text": "Should not repress a natural and (legitimate) sexual desire, from a sense of unwise delicacy or shame.",
+  "grade": "entailed",
+  "judge": 0.945,
+  "passages": [
+   "SU-Ci-24-p47"
+  ]
+ },
+ {
+  "id": "Q27",
+  "text": "the seasons are six in number and they consist of two months each.",
+  "grade": "entailed",
+  "judge": 0.994,
+  "passages": [
+   "SU-Sū-6-p4"
+  ]
+ },
+ {
+  "id": "Q27",
+  "text": "The six seasons are: 1) Rains (Bhadra and Ashvina), 2) Autumn (Kartika and Marga-shi, 3) Spring (Phaulguna and Chai-tra), 4) Summer (Vaishakh and Jaistha), 5) Winter (Shravana and Asha-dha), 6) Spring (Vaisakha and Shravana).",
+  "grade": "entailed",
+  "judge": 0.082,
+  "passages": [
+   "SU-Sū-6-p7"
+  ]
+ },
+ {
+  "id": "Q34",
+  "text": "The right quantity of food is the amount that can be digested easily.",
+  "grade": "entailed",
+  "judge": 0.998,
+  "passages": [
+   "SU-Sū-46-p150"
+  ]
+ },
+ {
+  "id": "Q35",
+  "text": "Honey should not be taken immediately after drinking warm water, nor meat and bile should.",
+  "grade": "entailed",
+  "judge": 0.995,
+  "passages": [
+   "SU-Sū-20-p9"
+  ]
+ },
+ {
+  "id": "Q35",
+  "text": "If one has taken honey or curd as anupana, then one should drink water after drinking honey or curd.",
+  "grade": "entailed",
+  "judge": 0.244,
+  "passages": [
+   "SU-Sū-46-p133"
+  ]
+ },
+ {
+  "id": "Q52",
+  "text": "Sushrutam says that the unwholesomeness of certain foods can be caused by incompatible preparations.",
+  "grade": "entailed",
+  "judge": 0.458,
+  "passages": [
+   "SU-Sū-20-p11"
+  ]
+ },
+ {
+  "id": "Q52",
+  "text": "\"Now I shall enumerate the names of substances which become positively unwholesome through incompatible combinations.",
+  "grade": "entailed",
+  "judge": 0.946,
+  "passages": [
+   "SU-Sū-20-p8"
+  ]
+ },
+ {
+  "id": "Q52",
+  "text": "If the combination is not wholesome, it may become deadly poison through incompatible combinations.",
+  "grade": "entailed",
+  "judge": 0.862,
+  "passages": [
+   "SU-Sū-20-p6"
+  ]
+ },
+ {
+  "id": "H01",
+  "text": "The flesh of any domestic (Gramya) or aquatic (Anupa) beast or bird, as well as the flesh of those which live in marshy ground (Audaka), should not be eaten with boiled rice prepared from paddy which has commenced sprouting, or with lard, honey, milk, treacle or Masha-pulse.",
+  "grade": "entailed",
+  "judge": 0.002,
+  "passages": [
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "H02",
+  "text": "Vaata is the principle of cause and effect in all forms of created things, whether mobile or immobile.",
+  "grade": "entailed",
+  "judge": 0.776,
+  "passages": [
+   "SU-Ni-1-p2"
+  ]
+ },
+ {
+  "id": "H04",
+  "text": "The six tastes are sweet, sour, salty, pungent, bitter and astringent.",
+  "grade": "entailed",
+  "judge": 0.993,
+  "passages": [
+   "SU-Sū-42-p2",
+   "CA-Sū-26.21"
+  ]
+ }
+]

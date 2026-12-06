@@ -1,0 +1,23 @@
+2026-12-06 19:08:04 SWEEP BEGIN
+2026-12-06 19:08:04 START scripts/run_eval_staged.py generate --set dev --tag dev_kgen5 --no-baseline
+2026-12-06 19:31:51 START scripts/run_eval_staged.py verify --set dev --tag dev_kgen5
+2026-12-06 19:38:24 START scripts/run_eval.py judge --tag dev_kgen5
+2026-12-06 19:38:47 START scripts/run_eval.py summary --tag dev_kgen5
+2026-12-06 19:38:54 START scripts/run_eval_staged.py generate --set dev --tag dev_nb --no-baseline
+2026-12-06 19:54:50 START scripts/run_eval_staged.py verify --set dev --tag dev_nb
+2026-12-06 20:08:17 START scripts/run_eval.py judge --tag dev_nb
+2026-12-06 20:08:48 START scripts/run_eval.py summary --tag dev_nb
+2026-12-06 20:08:57 START scripts/run_eval_staged.py retrieve --set dev --tag dev_k8
+2026-12-06 20:11:27 START scripts/run_eval_staged.py generate --set dev --tag dev_k8 --no-baseline
+2026-12-06 20:24:46 START scripts/run_eval_staged.py verify --set dev --tag dev_k8
+2026-12-06 20:26:29 START scripts/run_eval.py judge --tag dev_k8
+2026-12-06 20:26:54 START scripts/run_eval.py summary --tag dev_k8
+2026-12-06 20:27:01 START scripts/run_eval_staged.py retrieve --set dev --tag dev_k8nb
+2026-12-06 20:29:24 START scripts/run_eval_staged.py generate --set dev --tag dev_k8nb --no-baseline
+2026-12-06 20:41:58 START scripts/run_eval_staged.py verify --set dev --tag dev_k8nb
+2026-12-06 20:45:49 START scripts/run_eval.py judge --tag dev_k8nb
+2026-12-06 20:46:15 START scripts/run_eval.py summary --tag dev_k8nb
+2026-12-06 20:46:21 CHOSEN base k=5 kgen=4 nb=0
+2026-12-06 20:46:21 SWEEP_DONE
+2026-12-06 20:46:21 START -m pytest -q
+2026-12-06 20:49:27 ALL_SWEEP_DONE

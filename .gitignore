@@ -25,3 +25,5 @@ logs/
 # Build output
 deploy/hf_space/build/
 report/*.png
+report/paper.html
+report/fills.json

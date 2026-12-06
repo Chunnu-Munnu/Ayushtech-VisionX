@@ -1,0 +1,201 @@
+[
+ {
+  "id": "Q01",
+  "text": "Fish should not be eaten with milk",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The flesh of any domestic (Gramya) or aquatic (Anupa) beast or bird, as well as the flesh of those which live in marshy ground (Audaka), should not be eaten with boiled rice prepared from paddy which has commenced sprouting, or with lard, honey, milk, treacle or Masha-pulse.",
+  "grade": "entailed",
+  "judge": 0.986,
+  "passages": [
+   "SU-Sū-20-p9"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The meat of domestic and aquatic animals should not be eaten with the S'dkas.",
+  "grade": "entailed",
+  "judge": 0.698,
+  "passages": [
+   "SU-Ci-11-p2"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The meat of domestic and aquatic animals should not be eaten with the pot-herb, Haritakashaka, acid, saline or pungent substances, treacle and its modifications, cakes, dried meat, dried pot-herbs, goat's flesh, mutton, and lard.",
+  "grade": "entailed",
+  "judge": 0.906,
+  "passages": [
+   "SU-Sū-19-p5"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The meat of domestic and aquatic animals should not be eaten with the flesh of Godh^, mango fruit, Mulakam, Jamboline fruit, hog, porcupine, chilichimis, and other similar meats.",
+  "grade": "entailed",
+  "judge": 0.882,
+  "passages": [
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The pot-herb's meat should not be eaten with the flesh of a hero bird, or with the flesh of a pig.",
+  "grade": "entailed",
+  "judge": 0.108,
+  "passages": [
+   "SU-Sū-20-p12"
+  ]
+ },
+ {
+  "id": "Q10",
+  "text": "The passage above states that the Pitta in its normal state and coursing through its specific S'iras produces healthy glow of complexion, relish for food, kindling of the appetite, healthfulnos and other good effects, characteristic of the Pitta.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Śā-7-p6"
+  ]
+ },
+ {
+  "id": "Q10",
+  "text": "The qualities of Pittam are: acid in taste, appetising, light to digest, heat-making, and diuretic.",
+  "grade": "entailed",
+  "judge": 0.092,
+  "passages": [
+   "SU-Sū-45-p63"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "The passage above defines disease as the result of three fundamental bodily humours, which are the deranged bodily humours that underlie all forms of bodily distemper.",
+  "grade": "entailed",
+  "judge": 0.958,
+  "passages": [
+   "SU-Sū-24-p10"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "the vitiated Doshas of a wet-nurser can cause physical disease in children fed on her milk.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Śā-10-p28"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "The disease is caused by the concerted action of the three deranged Doshas (Vaayu, Pittam and Kapham).",
+  "grade": "entailed",
+  "judge": 0.995,
+  "passages": [
+   "SU-Ni-13-p6"
+  ]
+ },
+ {
+  "id": "Q21",
+  "text": "Physical exercise is good for the body, and it helps to keep the body in shape.",
+  "grade": "entailed",
+  "judge": 0.992,
+  "passages": [
+   "SU-Ci-24-p13"
+  ]
+ },
+ {
+  "id": "Q21",
+  "text": "Physical exercise is beneficial for the body and mind.",
+  "grade": "entailed",
+  "judge": 0.269,
+  "passages": [
+   "SU-Ci-24-p42"
+  ]
+ },
+ {
+  "id": "Q22",
+  "text": "The patient should avoid physical exercise, overeating, sexual intercourse, exposure to the glare of fire, fatiguing talk, and sleep by day.",
+  "grade": "entailed",
+  "judge": 0.991,
+  "passages": [
+   "SU-Sū-16-p14"
+  ]
+ },
+ {
+  "id": "Q22",
+  "text": "Exercise should be avoided by an ulcer-patient.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-23-p13"
+  ]
+ },
+ {
+  "id": "Q23",
+  "text": "The passage above states that one's own age, strength, physique and food as well as the season of the year and the physical nature of the country are the factors which should be considered before one began to take physical exercise.",
+  "grade": "entailed",
+  "judge": 0.581,
+  "passages": [
+   "SU-Ci-24-p15"
+  ]
+ },
+ {
+  "id": "Q23",
+  "text": "Excessive exercise can lead to Karshya, which is a condition characterized by the gradual deterioration or emaciation of the body.",
+  "grade": "entailed",
+  "judge": 0.997,
+  "passages": [
+   "SU-Sū-15-p33"
+  ]
+ },
+ {
+  "id": "Q23",
+  "text": "excessive exercise can lead to the formation of a tumour-like (Gulma), raised, or elevated abscess in the interior of the organism.",
+  "grade": "entailed",
+  "judge": 0.994,
+  "passages": [
+   "SU-Ni-9-p7"
+  ]
+ },
+ {
+  "id": "Q38",
+  "text": "If the person is fatigued, emaciated, thirsty, hungry, or emaeated, they should not be given emesis.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Ci-33-p9"
+  ]
+ },
+ {
+  "id": "H01",
+  "text": "You cannot eat fish with milk.",
+  "grade": "entailed",
+  "judge": 0.229,
+  "passages": [
+   "SU-Sū-20-p10",
+   "AH-Sū-7.31"
+  ]
+ },
+ {
+  "id": "H07",
+  "text": "The passage above suggests that one should check the deranged phlegm in spring, conquer the deranged bile in autumn, and subdue the deranged bodily wind in the rains to prevent any patent or manifest bodily ailments.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-6-p22"
+  ]
+ },
+ {
+  "id": "H11",
+  "text": "two oily substances or honey and any of the oily substances mixed in equal proportions should not be taken.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-20-p12"
+  ]
+ }
+]

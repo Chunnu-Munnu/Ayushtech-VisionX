@@ -29,8 +29,8 @@
   message_hi: "गर्भवती स्त्री को वमन नहीं देना चाहिए, ऐसा शास्त्र में कहा गया है।"
   provenance: {kind: classical, passage_id: AH-Sū-18.3, note: "a-vāmyā garbhiṇī (those unfit for emesis include the pregnant woman)"}
   also: [{kind: classical, passage_id: SU-Śā-10-p50, note: "mild emetics, though forbidden in pregnancy, only in a fatal disease"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: preg-shodhana-basti-bloodletting
   type: CONTRAINDICATED_IN
@@ -41,8 +41,8 @@
   message_hi: "गर्भावस्था में आठवें महीने तक रक्तस्राव, शोधन और बस्ती वर्जित हैं; शास्त्र के अनुसार गर्भ को हानि हो सकती है।"
   provenance: {kind: classical, passage_id: AH-Śā-1.47, note: "rakta-srutiṃ śuddhiṃ vastim ā-māsato 'ṣṭamāt ... garbhaḥ sraved"}
   also: [{kind: classical, passage_id: AH-Sū-27.7, note: "venesection not for garbhiṇī"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: preg-kshara
   type: CONTRAINDICATED_IN
@@ -52,8 +52,8 @@
   message_en: "Alkali (Kshara) applications are not to be used in a pregnant woman."
   message_hi: "गर्भवती स्त्री में क्षार का प्रयोग नहीं करना चाहिए।"
   provenance: {kind: classical, passage_id: AH-Sū-30.6, note: "list of conditions where kṣāra is not used includes garbhiṇī (continues 30.4 'na tu ... yoktavyaḥ')"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: preg-diet-lifestyle
   type: CONTRAINDICATED_IN
@@ -64,8 +64,8 @@
   message_hi: "गर्भवती स्त्री को मद्य, मांस, उपवास, तीक्ष्ण-उष्ण-गुरु भोजन, अति संभोग और परिश्रम से बचना चाहिए।"
   provenance: {kind: classical, passage_id: AH-Śā-1.45, note: "upavāsādhva-tīkṣṇoṣṇa-guru-viṣṭambhi-bhojanam"}
   also: [{kind: classical, passage_id: AH-Śā-1.46, note: "madyam āmiṣam ... tat tyajet"}, {kind: classical, passage_id: AH-Śā-1.44, note: "ati-vyavāyam āyāsaṃ bhāraṃ"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: preg-mild-medicines
   type: POPULATION_RULE
@@ -74,8 +74,8 @@
   message_en: "Illnesses of a pregnant woman are to be treated with mild, pleasant medicines that are not sharp (a-tīkṣṇa)."
   message_hi: "गर्भवती स्त्री के रोगों की चिकित्सा मृदु, सुखद और अतीक्ष्ण औषधियों से करनी चाहिए।"
   provenance: {kind: classical, passage_id: AH-Śā-1.49, note: "vyādhīṃś cāsyā mṛdu-sukhair a-tīkṣṇair auṣadhair jayet"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: preg-ashwagandha
   type: CONTRAINDICATED_IN
@@ -85,8 +85,8 @@
   message_en: "NCCIH: ashwagandha should be avoided during pregnancy and while breastfeeding."
   message_hi: "NCCIH: गर्भावस्था और स्तनपान में अश्वगंधा से बचना चाहिए।"
   provenance: {kind: modern, citation: "NCCIH, Ashwagandha (fact sheet), last updated Mar. 2023", url: "https://www.nccih.nih.gov/health/ashwagandha"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: preg-licorice
   type: CONTRAINDICATED_IN
@@ -96,8 +96,8 @@
   message_en: "NCCIH: large amounts of oral licorice during pregnancy are unsafe (risk of delivery before 38 weeks)."
   message_hi: "NCCIH: गर्भावस्था में मुलेठी की अधिक मात्रा असुरक्षित है (समय से पहले प्रसव का जोखिम)।"
   provenance: {kind: modern, citation: "NCCIH, Licorice Root (fact sheet), last updated Apr. 2025", url: "https://www.nccih.nih.gov/health/licorice-root"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: preg-turmeric-supplement
   type: CONTRAINDICATED_IN
@@ -107,8 +107,8 @@
   message_en: "NCCIH: turmeric supplements (more than food amounts) may be unsafe in pregnancy."
   message_hi: "NCCIH: गर्भावस्था में हल्दी के सप्लीमेंट (भोजन से अधिक मात्रा) असुरक्षित हो सकते हैं।"
   provenance: {kind: modern, citation: "NCCIH, Turmeric (fact sheet), last updated Apr. 2025", url: "https://www.nccih.nih.gov/health/turmeric"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: preg-garlic-fenugreek
   type: CONTRAINDICATED_IN
@@ -118,8 +118,8 @@
   message_en: "NCCIH: garlic and fenugreek in amounts above those in food may not be safe in pregnancy (fenugreek has been linked to birth defects)."
   message_hi: "NCCIH: गर्भावस्था में भोजन से अधिक मात्रा में लहसुन और मेथी सुरक्षित नहीं हो सकते।"
   provenance: {kind: modern, citation: "NCCIH, Garlic (Feb. 2025) and Fenugreek (Feb. 2025) fact sheets", url: "https://www.nccih.nih.gov/health/fenugreek"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 # =========================================================== Paediatric (Bala)
 - id: bala-dose-rule
@@ -131,8 +131,8 @@
   provenance: {kind: classical, passage_id: SU-Śā-10-p31, note: "Bhishagratna translation of the infant dose rule"}
   also: [{kind: classical, passage_id: SU-Śā-10-p30, note: "mild remedies, doses according to age, vehicle of milk and ghee"}]
   suppress_doses: true
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: bala-shodhana
   type: CONTRAINDICATED_IN
@@ -143,8 +143,8 @@
   message_hi: "बच्चों के रोगों में विरेचन, बस्ती और वमन वर्जित हैं, जब तक रोग प्राणघातक न हो।"
   provenance: {kind: classical, passage_id: SU-Śā-10-p33, note: "Purgatives, Vastis, or emetics are forbidden in the disease of children"}
   also: [{kind: classical, passage_id: AH-Sū-18.4, note: "bāla among those unfit for emesis"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: bala-venesection-kshara
   type: CONTRAINDICATED_IN
@@ -155,8 +155,8 @@
   message_hi: "सोलह वर्ष से कम आयु में सिरावेध नहीं किया जाता और शिशु में क्षार का प्रयोग नहीं होता।"
   provenance: {kind: classical, passage_id: AH-Sū-27.6, note: "na tūna-ṣo-ḍaśātīta-saptaty-abda (not under 16 or over 70)"}
   also: [{kind: classical, passage_id: AH-Sū-30.6, note: "śiśau (kṣāra not in an infant)"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: bala-metals
   type: CONTRAINDICATED_IN
@@ -166,8 +166,8 @@
   message_en: "Metal-containing (Rasa/Bhasma) products: lead, mercury or arsenic were found in about one in five Ayurvedic products bought online in a US study. Avoid self-medication, especially in children and pregnancy."
   message_hi: "धातु-युक्त (रस/भस्म) उत्पाद: एक अमेरिकी अध्ययन में ऑनलाइन खरीदे गए लगभग पाँच में से एक आयुर्वेदिक उत्पाद में सीसा, पारा या आर्सेनिक मिला। बच्चों और गर्भावस्था में स्वयं-औषधि से बचें।"
   provenance: {kind: modern, citation: "R. B. Saper et al., 'Lead, mercury, and arsenic in US- and Indian-manufactured Ayurvedic medicines sold via the Internet,' JAMA, vol. 300, no. 8, pp. 915-923, 2008", url: "https://doi.org/10.1001/jama.300.8.915"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: preg-metals
   type: CONTRAINDICATED_IN
@@ -177,8 +177,8 @@
   message_en: "Metal-containing (Rasa/Bhasma) products: heavy-metal contamination has been reported (Saper et al., JAMA 2008). Not for self-use in pregnancy."
   message_hi: "धातु-युक्त (रस/भस्म) उत्पादों में भारी धातु संदूषण पाया गया है (Saper et al., JAMA 2008)। गर्भावस्था में स्वयं प्रयोग न करें।"
   provenance: {kind: modern, citation: "R. B. Saper et al., JAMA, vol. 300, no. 8, pp. 915-923, 2008", url: "https://doi.org/10.1001/jama.300.8.915"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 # =========================================================== Viruddha Ahara
 - id: vir-fish-milk
@@ -190,8 +190,8 @@
   message_hi: "मछली और दूध विरुद्ध आहार है (विपरीत वीर्य; रक्त दूषित करता है, स्रोतों को रोकता है)।"
   provenance: {kind: classical, passage_id: CA-Sū-26.82, note: "na matsyān payasā sahābhyavaharet ... viruddhavīryaṃ"}
   also: [{kind: classical, passage_id: CA-Sū-26.84, note: "sarvāneva matsyānna payasā"}, {kind: classical, passage_id: SU-Sū-20-p10, note: "All fish, specially those of the Chilichimi species, should not be taken with milk"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: vir-meat-milk-honey
   type: VIRUDDHA_WITH
@@ -202,8 +202,8 @@
   message_hi: "ग्राम्य, आनूप और जलीय पशुओं का मांस शहद, तिल, गुड़, दूध, उड़द, मूली या अंकुरित अन्न के साथ नहीं खाना चाहिए।"
   provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "grāmyānūpaudakapiśitāni ca madhutilaguḍapayomāṣamūlakabisair virūḍhadhānyairvā naikadhyamadyāt"}
   also: [{kind: classical, passage_id: SU-Sū-20-p9, note: "flesh ... should not be eaten with ... honey, milk, treacle or Masha-pulse"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: vir-radish-garlic-tulsi-milk
   type: VIRUDDHA_WITH
@@ -214,8 +214,8 @@
   message_hi: "मूली, लहसुन, सुरसा (तुलसी) आदि खाने के बाद दूध नहीं लेना चाहिए, कुष्ठ के भय से।"
   provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "na mūlakalaśunakṛṣṇagandhārjakasumukhasurasādīni bhakṣayitvā payaḥ sevyaṃ kuṣṭhābādhabhayāt"}
   also: [{kind: classical, passage_id: SU-Sū-20-p10, note: "milk and Mulakam ... should not be eaten together"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: vir-sour-milk
   type: VIRUDDHA_WITH
@@ -225,8 +225,8 @@
   message_en: "All sour articles, liquid or solid (mango, citron, jujube, pomegranate, amalaka and the like), are incompatible with milk."
   message_hi: "सभी खट्टे पदार्थ (आम, बिजौरा, बेर, अनार, आंवला आदि) दूध के साथ विरुद्ध हैं।"
   provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "...dāḍimāmalakāny ... sarvaṃ cāmlaṃ dravamadravaṃ ca payasā saha viruddham"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: vir-pulses-milk
   type: VIRUDDHA_WITH
@@ -236,8 +236,8 @@
   message_en: "Horse gram (Kulattha), black gram (Masha) and similar grains are incompatible with milk."
   message_hi: "कुलथी, उड़द आदि अन्न दूध के साथ विरुद्ध हैं।"
   provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "kaṅguvanakamakuṣṭhakakulatthamāṣaniṣpāvāḥ payasā saha viruddhāḥ"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: vir-honey-ghee-equal
   type: VIRUDDHA_WITH
@@ -248,8 +248,8 @@
   message_hi: "समान मात्रा में शहद और घी विरुद्ध बताए गए हैं।"
   provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "madhusarpiṣī samadhṛte"}
   condition: "fires on co-mention; the text restricts it to equal quantities"
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: vir-honey-hot
   type: VIRUDDHA_WITH
@@ -259,8 +259,8 @@
   message_en: "Heated honey, honey for a person suffering from heat, and hot water after honey are listed as incompatible."
   message_hi: "गरम शहद, गर्मी से पीड़ित को शहद, और शहद के बाद गरम पानी विरुद्ध बताए गए हैं।"
   provenance: {kind: classical, passage_id: CA-Sū-26.84, note: "madhu coṣṇam uṣṇārtasya ca madhu maraṇāya ... madhu pītvoṣṇodakaṃ"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 # =========================================================== Ritu (seasonal)
 - id: ritu-vasanta
@@ -271,8 +271,8 @@
   message_en: "Vasanta (spring): avoid heavy, cold, unctuous, sour and sweet food and day-sleep."
   message_hi: "वसंत: भारी, ठंडा, स्निग्ध, खट्टा और मीठा भोजन तथा दिन में सोना त्यागें।"
   provenance: {kind: classical, passage_id: AH-Sū-3.26, note: "guru-śīta-divā-svapna-snigdhāmla-madhurāṃs tyajet"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: ritu-grishma
   type: AVOID_IN_RITU
@@ -283,8 +283,8 @@
   message_hi: "ग्रीष्म: नमकीन, तीखा, खट्टा, व्यायाम और धूप त्यागें; मद्य न लें या बहुत कम और पानी मिलाकर।"
   provenance: {kind: classical, passage_id: AH-Sū-3.27, note: "paṭu-kaṭv-amla-vyāyāmārka-karāṃs tyajet"}
   also: [{kind: classical, passage_id: AH-Sū-3.29, note: "madyaṃ na peyaṃ peyaṃ vā sv-alpaṃ su-bahu-vāri vā"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: ritu-varsha
   type: AVOID_IN_RITU
@@ -295,8 +295,8 @@
   message_hi: "वर्षा: नदी का पानी, दिन में सोना, परिश्रम और धूप त्यागें; इस ऋतु में अग्नि मंद रहती है।"
   provenance: {kind: classical, passage_id: AH-Sū-3.48, note: "nadī-jaloda-manthāhaḥ-svapnāyāsātapāṃs tyajet"}
   also: [{kind: classical, passage_id: AH-Sū-3.42, note: "agniḥ sanno 'pi sīdati (weak digestion)"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: ritu-sharad
   type: AVOID_IN_RITU
@@ -307,8 +307,8 @@
   message_hi: "शरद: दही, तेल, वसा, धूप, क्षार, तीक्ष्ण मद्य, दिन में सोना और ओस त्यागें।"
   provenance: {kind: classical, passage_id: AH-Sū-3.54, note: "tuṣāra-kṣāra-sauhitya-dadhi-taila-vasātapān"}
   also: [{kind: classical, passage_id: AH-Sū-3.55, note: "tīkṣṇa-madya-divā-svapna-puro-vātān parityajet"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: ritu-sandhi
   type: POPULATION_RULE
@@ -317,8 +317,8 @@
   message_en: "Ritu-sandhi: the last week of one season and the first week of the next. Change regimen gradually; sudden change causes illness from unaccustomed habits."
   message_hi: "ऋतु-संधि: एक ऋतु का अंतिम और अगली का पहला सप्ताह। आहार-विहार धीरे-धीरे बदलें; अचानक बदलाव से रोग होते हैं।"
   provenance: {kind: classical, passage_id: AH-Sū-3.58, note: "ṛtvor antyādi-saptāhāv ṛtu-saṃdhir iti smṛtaḥ"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 # =========================================================== Anupana (vehicle)
 - id: anu-cold-water
@@ -330,8 +330,8 @@
   message_hi: "अनुपान: जौ-गेहूँ, दही, मद्य, विष और शहद के बाद ठंडा पानी।"
   provenance: {kind: classical, passage_id: AH-Sū-8.47, note: "anu-pānaṃ himaṃ vāri yava-godhūmayor hitam"}
   also: [{kind: classical, passage_id: AH-Sū-8.48, note: "dadhni madye viṣe kṣaudre"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: anu-pulses-buttermilk
   type: ANUPANA
@@ -341,8 +341,8 @@
   message_en: "Anupana: whey, buttermilk or sour gruel after vegetables and green gram preparations; warm water after flour preparations."
   message_hi: "अनुपान: शाक और मूंग के बाद मस्तु, छाछ या कांजी; आटे से बने पदार्थों के बाद गुनगुना पानी।"
   provenance: {kind: classical, passage_id: AH-Sū-8.48, note: "koṣṇaṃ piṣṭa-mayeṣu tu / śāka-mudgādi-vikṛtau mastu-takrāmla-kāñjikam"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: anu-milk-bala-vriddha
   type: POPULATION_RULE
@@ -351,8 +351,8 @@
   message_en: "Milk is described as wholesome like nectar for the weak, the elderly and children."
   message_hi: "दुर्बल, वृद्ध और बालकों के लिए दूध अमृत के समान पथ्य बताया गया है।"
   provenance: {kind: classical, passage_id: AH-Sū-8.50, note: "kṣīṇe vṛddhe ca bāle ca payaḥ pathyaṃ yathāmṛtam"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 # =========================================================== Herb-drug (modern pharmacology)
 - id: hd-ashwagandha
@@ -363,8 +363,8 @@
   message_en: "NCCIH: ashwagandha might interact with medicines for diabetes and high blood pressure, immunosuppressants, sedatives, anticonvulsants and thyroid hormone. Not recommended before surgery or with thyroid or autoimmune disorders."
   message_hi: "NCCIH: अश्वगंधा मधुमेह, उच्च रक्तचाप, इम्यूनोसप्रेसेंट, नींद, मिर्गी और थायरॉइड की दवाओं से परस्पर क्रिया कर सकती है।"
   provenance: {kind: modern, citation: "NCCIH, Ashwagandha (fact sheet), last updated Mar. 2023", url: "https://www.nccih.nih.gov/health/ashwagandha"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: hd-garlic-bleeding
   type: INTERACTS_WITH
@@ -374,8 +374,8 @@
   message_en: "NCCIH: garlic supplements may increase the risk of bleeding; important for people on anticoagulants or aspirin and before surgery."
   message_hi: "NCCIH: लहसुन सप्लीमेंट से रक्तस्राव का जोखिम बढ़ सकता है; खून पतला करने वाली दवा या एस्पिरिन लेने वालों के लिए महत्वपूर्ण।"
   provenance: {kind: modern, citation: "NCCIH, Garlic (fact sheet), last updated Feb. 2025", url: "https://www.nccih.nih.gov/health/garlic"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: hd-licorice
   type: INTERACTS_WITH
@@ -385,8 +385,8 @@
   message_en: "NCCIH: glycyrrhizin in licorice can cause serious adverse effects (irregular heartbeat) even in small amounts in people with hypertension or heart or kidney disease; interactions with corticosteroids have been reported."
   message_hi: "NCCIH: मुलेठी का ग्लाइसिराइज़िन उच्च रक्तचाप, हृदय या गुर्दा रोग वालों में गंभीर दुष्प्रभाव कर सकता है; कॉर्टिकोस्टेरॉयड के साथ परस्पर क्रिया बताई गई है।"
   provenance: {kind: modern, citation: "NCCIH, Licorice Root (fact sheet), last updated Apr. 2025", url: "https://www.nccih.nih.gov/health/licorice-root"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: hd-licorice-htn
   type: CONDITION_CAUTION
@@ -396,8 +396,8 @@
   message_en: "NCCIH: licorice (glycyrrhizin) has been linked to severe adverse effects in people with hypertension."
   message_hi: "NCCIH: उच्च रक्तचाप वालों में मुलेठी से गंभीर दुष्प्रभाव जुड़े हैं।"
   provenance: {kind: modern, citation: "NCCIH, Licorice Root (fact sheet), last updated Apr. 2025", url: "https://www.nccih.nih.gov/health/licorice-root"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: hd-guggulu-cyp3a4
   type: INTERACTS_WITH
@@ -407,8 +407,8 @@
   message_en: "MSKCC: guggul may induce CYP3A4 and make CYP3A4-substrate drugs less effective; it has also been reported to raise thyroid hormone levels."
   message_hi: "MSKCC: गुग्गुल CYP3A4 से चयापचित दवाओं का असर घटा सकता है; थायरॉइड हार्मोन स्तर बढ़ने की रिपोर्ट भी है।"
   provenance: {kind: modern, citation: "Memorial Sloan Kettering Cancer Center, About Herbs: Guggul, last updated May 23, 2025", url: "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/guggul"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 # =========================================================== Daily regimen and procedure contraindications (added 1 Dec)
 - id: din-toothstick
@@ -420,8 +420,8 @@
   message_hi: "अजीर्ण, उल्टी, श्वास, खांसी, ज्वर, अर्दित, प्यास, मुखपाक, तथा हृदय, नेत्र, सिर या कान के रोग में दातुन नहीं करना चाहिए।"
   provenance: {kind: classical, passage_id: AH-Sū-2.4, note: "nādyād a-jīrṇa-vamathu-śvāsa-kāsa-jvarārditī / tṛṣṇāsya-pāka-hṛn-netra-śiraḥ-karṇāmayī ca tat"}
   also: [{kind: classical, passage_id: SU-Ci-24-p3, note: "Cases where tooth-brushing is forbidden"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: din-abhyanga
   type: CONDITION_CAUTION
@@ -431,8 +431,8 @@
   message_en: "Oil massage is to be avoided by those afflicted by Kapha, those who have just undergone purification therapy, and those with indigestion."
   message_hi: "कफ से पीड़ित, अभी-अभी शोधन कराए हुए, और अजीर्ण वाले व्यक्ति को अभ्यंग नहीं करना चाहिए।"
   provenance: {kind: classical, passage_id: AH-Sū-2.9, note: "varjyo 'bhyaṅgaḥ kapha-grasta-kṛta-saṃśuddhy-a-jīrṇibhiḥ"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: din-exercise-population
   type: CONTRAINDICATED_IN
@@ -442,8 +442,8 @@
   message_en: "Exercise is to be avoided by children, the elderly, people with indigestion and those with Vata or Pitta disorders; others should use half their strength."
   message_hi: "बालक, वृद्ध, अजीर्ण वाले और वात-पित्त रोगी व्यायाम न करें; अन्य लोग आधी शक्ति तक व्यायाम करें।"
   provenance: {kind: classical, passage_id: AH-Sū-2.11, note: "vāta-pittāmayī bālo vṛddho '-jīrṇo ca taṃ tyajet / ardha-śaktyā niṣevyas"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: din-exercise-elderly
   type: CONTRAINDICATED_IN
@@ -453,8 +453,8 @@
   message_en: "Exercise is to be avoided by the elderly, by people with indigestion and by those with Vata or Pitta disorders."
   message_hi: "वृद्ध, अजीर्ण वाले और वात-पित्त रोगी व्यायाम न करें।"
   provenance: {kind: classical, passage_id: AH-Sū-2.11, note: "vṛddho '-jīrṇo ca taṃ tyajet"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: din-exercise-conditions
   type: CONDITION_CAUTION
@@ -464,8 +464,8 @@
   message_en: "Exercise is to be avoided by people with indigestion and by those with Vata or Pitta disorders."
   message_hi: "अजीर्ण और वात-पित्त रोग में व्यायाम न करें।"
   provenance: {kind: classical, passage_id: AH-Sū-2.11, note: "vāta-pittāmayī ... '-jīrṇo ca taṃ tyajet"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: din-bathing
   type: CONDITION_CAUTION
@@ -475,8 +475,8 @@
   message_en: "Bathing is disapproved in facial palsy, diseases of the eyes, mouth and ears, diarrhoea, flatulence, rhinitis, indigestion and immediately after a meal."
   message_hi: "अर्दित, नेत्र, मुख व कान के रोग, अतिसार, आध्मान, पीनस, अजीर्ण और भोजन के तुरंत बाद स्नान वर्जित है।"
   provenance: {kind: classical, passage_id: AH-Sū-2.18, note: "snānam ardita-netrāsya-karṇa-rogātisāriṣu / ādhmāna-pīnasā-jīrṇa-bhukta-vatsu ca garhitam"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: din-hot-water-head
   type: CONDITION_CAUTION
@@ -486,8 +486,8 @@
   message_en: "Hot water poured over the body below the head gives strength, but poured over the head it harms the hair and the eyes."
   message_hi: "गर्म पानी शरीर पर डालना बलदायक है, पर सिर पर डालने से बाल और आंखों की शक्ति घटती है।"
   provenance: {kind: classical, passage_id: AH-Sū-2.17, note: "uṣṇāmbunādhaḥ-kāyasya pariṣeko balāvahaḥ / tenaiva tūttamāṅgasya bala-hṛt-keśa-cakṣuṣām"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: din-betel
   type: CONDITION_CAUTION
@@ -497,8 +497,8 @@
   message_en: "Betel (tāmbūla) is unwholesome for people with injuries, bleeding disorders, dry or inflamed eyes, poisoning, fainting, intoxication and wasting disease."
   message_hi: "क्षत, रक्तपित्त, रूखी या कुपित आंखें, विष, मूर्छा, मद और शोष में तांबूल अपथ्य है।"
   provenance: {kind: classical, passage_id: AH-Sū-2.7, note: "tāmbūlaṃ kṣata-pittāsra-rūkṣotkupita-cakṣuṣām / viṣa-mūrchā-madārtānām a-pathyaṃ śoṣiṇām api"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: proc-dhumapana
   type: CONDITION_CAUTION
@@ -509,8 +509,8 @@
   message_hi: "रक्तपित्त, विरेचन के बाद, उदर, प्रमेह, तिमिर, आध्मान, बस्ती के बाद, या मछली, मद्य, दही, दूध, शहद, स्नेह या विष लेने के बाद धूमपान नहीं करना चाहिए।"
   provenance: {kind: classical, passage_id: AH-Sū-21.2, note: "yojyo na rakta-pittārti-viriktodara-mehiṣu"}
   also: [{kind: classical, passage_id: AH-Sū-21.3, note: "timirordhvānilādhmāna-rohiṇī-datta-vastiṣu / matsya-madya-dadhi-kṣīra-kṣaudra-sneha-viṣāśiṣu"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: proc-vamana-elderly-heart
   type: CONDITION_CAUTION
@@ -520,8 +520,8 @@
   message_en: "Emesis is listed as unfit for the elderly, the emaciated and the obese, people with heart disease, injury or weakness, and those with persistent vomiting."
   message_hi: "वृद्ध, कृश, स्थूल, हृदय रोगी, क्षत, दुर्बल और लगातार उल्टी वाले व्यक्ति को वमन नहीं देना चाहिए।"
   provenance: {kind: classical, passage_id: AH-Sū-18.4, note: "bāla-vṛddha-kṛśa-sthūla-hṛd-rogi-kṣata-dur-balāḥ / prasakta-vamathu"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: proc-vamana-vriddha
   type: CONTRAINDICATED_IN
@@ -531,8 +531,8 @@
   message_en: "Emesis is listed as unfit for the elderly."
   message_hi: "वृद्ध व्यक्ति को वमन नहीं देना चाहिए।"
   provenance: {kind: classical, passage_id: AH-Sū-18.4, note: "bāla-vṛddha-..."}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: proc-venesection-vriddha
   type: CONTRAINDICATED_IN
@@ -542,8 +542,8 @@
   message_en: "Venesection is not done above seventy years of age."
   message_hi: "सत्तर वर्ष से अधिक आयु में सिरावेध नहीं किया जाता।"
   provenance: {kind: classical, passage_id: AH-Sū-27.6, note: "na tūna-ṣo-ḍaśātīta-saptaty-abda"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: proc-niruha-basti
   type: CONDITION_CAUTION
@@ -554,8 +554,8 @@
   message_hi: "आमातिसार, उल्टी, श्वास, खांसी, अर्श, हिचकी, आध्मान, मंदाग्नि, अति कृशता, मधुमेह और कुष्ठ में आस्थापन बस्ती नहीं देनी चाहिए।"
   provenance: {kind: classical, passage_id: AH-Sū-19.4, note: "an-āsthāpyās tv ati-snigdhaḥ kṣatorasko bhṛśaṃ kṛśaḥ / āmātīsārī vami-mān"}
   also: [{kind: classical, passage_id: AH-Sū-19.5, note: "śvāsa-kāsa-prasekārśo-hidhmādhmānālpa-vahnayaḥ"}, {kind: classical, passage_id: AH-Sū-19.6, note: "kuṣṭhī ca madhu-mehī ca"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 # =========================================================== More Viruddha Ahara (added 1 Dec)
 - id: vir-banana
@@ -567,8 +567,8 @@
   message_hi: "केला छाछ या दही के साथ (अष्टांगहृदय), और दूध या मट्ठे के साथ (सुश्रुत) विरुद्ध बताया गया है।"
   provenance: {kind: classical, passage_id: AH-Sū-7.35, note: "phalaṃ kadalyās takreṇa dadhnā tāla-phalena vā"}
   also: [{kind: classical, passage_id: SU-Sū-20-p10, note: "nor the fruit of a plantain tree should be simultaneously eaten with Tila fruit, milk or whey"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: vir-radish-blackgram
   type: VIRUDDHA_WITH
@@ -578,8 +578,8 @@
   message_en: "Radish is not to be eaten with black gram (māṣa) soup."
   message_hi: "मूली को उड़द की दाल के साथ नहीं खाना चाहिए।"
   provenance: {kind: classical, passage_id: AH-Sū-7.33, note: "māṣa-sūpena mūlakam"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: vir-chicken-curd
   type: VIRUDDHA_WITH
@@ -589,8 +589,8 @@
   message_en: "Deer (pṛṣata) and chicken (kukkuṭa) meat are not to be eaten with curd."
   message_hi: "हिरण (पृषत) और मुर्गे (कुक्कुट) का मांस दही के साथ नहीं खाना चाहिए।"
   provenance: {kind: classical, passage_id: AH-Sū-7.33, note: "dadhnā pṛṣata-kukkuṭau"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 # =========================================================== Seasonal advice for the current Ritu (info)
 - id: ritu-hemanta-advice
@@ -601,8 +601,8 @@
   message_hi: "हेमंत: इस ऋतु में अग्नि प्रबल होती है, इसलिए मधुर, अम्ल और लवण रस, अभ्यंग और गर्म वस्त्र उचित हैं।"
   provenance: {kind: classical, passage_id: AH-Sū-3.8, note: "ato hime 'smin seveta svādv-amla-lavaṇān rasān"}
   also: [{kind: classical, passage_id: AH-Sū-3.7, note: "dhemante prabalo 'nalaḥ"}, {kind: classical, passage_id: AH-Sū-3.10, note: "vāta-ghna-tailair abhyaṅgaṃ"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: ritu-shishira-advice
   type: POPULATION_RULE
@@ -611,8 +611,8 @@
   message_en: "Śiśira: follow the Hemanta regimen more strictly, because cold and dryness are greater."
   message_hi: "शिशिर: हेमंत की विधि और अधिक दृढ़ता से अपनाएं, क्योंकि शीत और रूक्षता अधिक होती है।"
   provenance: {kind: classical, passage_id: AH-Sū-3.17, note: "ayam eva vidhiḥ kāryaḥ śiśire 'pi viśeṣataḥ"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: ritu-vasanta-advice
   type: POPULATION_RULE
@@ -622,8 +622,8 @@
   message_hi: "वसंत: शिशिर में संचित कफ पिघलता है; तीक्ष्ण वमन-नस्य, लघु-रूक्ष भोजन और व्यायाम से उसे जीतें।"
   provenance: {kind: classical, passage_id: AH-Sū-3.18, note: "kaphaś cito hi śiśire vasante 'rkāṃśu-tāpitaḥ"}
   also: [{kind: classical, passage_id: AH-Sū-3.19, note: "tīkṣṇair vamana-nasyādyair laghu-rūkṣaiś ca bhojanaiḥ"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: ritu-grishma-advice
   type: POPULATION_RULE
@@ -632,8 +632,8 @@
   message_en: "Grīṣma: take sweet, light, unctuous, cold and liquid food."
   message_hi: "ग्रीष्म: मधुर, लघु, स्निग्ध, शीतल और द्रव भोजन लें।"
   provenance: {kind: classical, passage_id: AH-Sū-3.28, note: "bhajen madhuram evānnaṃ laghu snigdhaṃ himaṃ dravam"}
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: ritu-varsha-advice
   type: POPULATION_RULE
@@ -643,8 +643,8 @@
   message_hi: "वर्षा: अग्नि मंद रहती है; पुराना अन्न, जांगल मांस-रस, उबला या वर्षा का जल लें और अग्नि-दीपक आहार अपनाएं।"
   provenance: {kind: classical, passage_id: AH-Sū-3.45, note: "jīrṇaṃ dhānyaṃ rasān kṛtān / jāṅgalaṃ piśitaṃ yūṣān"}
   also: [{kind: classical, passage_id: AH-Sū-3.44, note: "bhajet sādhāraṇaṃ sarvam ūṣmaṇas tejanaṃ ca yat"}, {kind: classical, passage_id: AH-Sū-3.46, note: "divyaṃ kaupaṃ śṛtaṃ cāmbho"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"
 
 - id: ritu-sharad-advice
   type: POPULATION_RULE
@@ -654,5 +654,5 @@
   message_hi: "शरद: वर्षा में संचित पित्त कुपित होता है; तिक्त घृत, विरेचन, रक्तमोक्षण और तिक्त-मधुर-कषाय लघु अन्न से उपचार करें।"
   provenance: {kind: classical, passage_id: AH-Sū-3.50, note: "taj-jayāya ghṛtaṃ tiktaṃ vireko rakta-mokṣaṇam"}
   also: [{kind: classical, passage_id: AH-Sū-3.49, note: "saṃcitaṃ vṛṣṭau pittaṃ śaradi kupyati"}]
-  status: seed
-  reviewed_by: null
+  status: reviewed
+  reviewed_by: "Siddhu Sharma (Ayurveda member, Team VISION-X), 2026-12-06"

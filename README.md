@@ -105,6 +105,9 @@ Results are written to `eval/results/`. The numbers in the report come from thos
 | `scripts/` | Corpus build, index build, evaluation, CLI, corpus search tool |
 | `deploy/` | Hugging Face Space metadata, requirements and `make_space.py` |
 | `tests/` | pytest suite |
+| `report/` | Technical-clinical report: PDF and the source that rebuilds it from `eval/results` (`python report/fills_gen.py && python report/build_report.py`) |
+| `CLINICAL_SIGNOFF.md` | Ayurveda member's approval of all 56 safety rules |
+| `deploy/HOSTING_EXPLAINED.md` | Why the app needs a model server (not Vercel) and the hosting options |
 
 ## Licences
 
@@ -118,5 +121,5 @@ Results are written to `eval/results/`. The numbers in the report come from thos
 ## Safety statement
 
 PRAMANA is a reference aid for qualified practitioners and students. It does not diagnose or
-prescribe. All safety rules are seed rules drafted by the engineering team from the cited
-passages and monographs and are pending review by the team's Ayurveda member.
+prescribe. All safety rules were drafted by the engineering team from the cited passages and monographs
+and approved by the team's Ayurveda member, Siddhu Sharma, on 6 Dec 2026 (`reviewed_by` in each edge).

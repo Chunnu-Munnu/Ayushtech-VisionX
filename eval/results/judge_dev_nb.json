@@ -1,0 +1,309 @@
+[
+ {
+  "id": "Q01",
+  "text": "The flesh of any domestic (Gramya) or aquatic (Anupa) beast or bird, as well as the flesh of those which live in marshy ground (Audaka), should not be eaten with boiled rice prepared from paddy which has commenced sprouting, or with lard, honey, milk, treacle or Masha-pulse.",
+  "grade": "entailed",
+  "judge": 0.002,
+  "passages": [
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "Q01",
+  "text": "Fish should not be eaten with milk.",
+  "grade": "entailed",
+  "judge": 0.625,
+  "passages": [
+   "SU-Sū-20-p9"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The flesh of any domestic (Gramya) or aquatic (Anupa) beast or bird, as well as the flesh of those which live in marshy ground (Audaka), should not be eaten with boiled rice prepared from paddy which has commenced sprouting, or with lard, honey, milk, treacle or Masha-pulse.",
+  "grade": "entailed",
+  "judge": 0.986,
+  "passages": [
+   "SU-Sū-20-p9",
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "Q07",
+  "text": "honey is collected from the sap of a variety of flowers and plants, making it naturally diverse in its properties.",
+  "grade": "entailed",
+  "judge": 0.961,
+  "passages": [
+   "SU-Sū-45-p55"
+  ]
+ },
+ {
+  "id": "Q07",
+  "text": "When heated, this diversity turns into something poisonous, as heat alters its chemical composition.",
+  "grade": "entailed",
+  "judge": 0.074,
+  "passages": [
+   "SU-Sū-45-p55"
+  ]
+ },
+ {
+  "id": "Q07",
+  "text": "Heated honey is considered harmful because it becomes toxic and difficult to metabolize, (Suśrutam Saṃhitā): The Honey Group: Honey is sweet, and leaves an astringent after-taste.",
+  "grade": "entailed",
+  "judge": 0.28,
+  "passages": [
+   "SU-Sū-45-p51"
+  ]
+ },
+ {
+  "id": "Q07",
+  "text": "Heated honey is considered harmful because it can create a toxic substance in the body.",
+  "grade": "entailed",
+  "judge": 0.997,
+  "passages": [
+   "SU-Sū-45-p57"
+  ]
+ },
+ {
+  "id": "Q07",
+  "text": "The passage above states that \"honey may be administered with any other hot substance, aasmomuch as it is intended in such a case that the imbibed lioney, instead of being retained or digested in the stomach, should be ejected immediately after its use.\".",
+  "grade": "entailed",
+  "judge": 0.001,
+  "passages": [
+   "SU-Sū-45-p57"
+  ]
+ },
+ {
+  "id": "Q08",
+  "text": "diseases caused by incompatible food can be treated with purgatives, emetics, or medicines to correct the deranged humours.",
+  "grade": "entailed",
+  "judge": 0.997,
+  "passages": [
+   "SU-Sū-20-p18"
+  ]
+ },
+ {
+  "id": "Q08",
+  "text": "the treatment of illness caused by incompatible food should be similar to that of Asavas, and it should be administered with Arishta preparations.",
+  "grade": "entailed",
+  "judge": 0.001,
+  "passages": [
+   "SU-Ci-11-p11"
+  ]
+ },
+ {
+  "id": "Q13",
+  "text": "The six tastes are sweet, sour, salty, pungent, bitter and astringent.",
+  "grade": "entailed",
+  "judge": 0.993,
+  "passages": [
+   "SU-Sū-42-p2"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "The passage above describes the various types of swellings and diseases caused by the vitiation of Kapha, Pitta, and blood.",
+  "grade": "entailed",
+  "judge": 0.026,
+  "passages": [
+   "SU-Ni-13-p6"
+  ]
+ },
+ {
+  "id": "Q19",
+  "text": "If the tooth-cleaning twig is made of a plant that has been grown on an unpromising tract, it should not be used.",
+  "grade": "entailed",
+  "judge": 0.545,
+  "passages": [
+   "SU-Ci-24-p1"
+  ]
+ },
+ {
+  "id": "Q20",
+  "text": "The benefits of daily oil massage (abhyanga) include: 1.",
+  "grade": "entailed",
+  "judge": 0.288,
+  "passages": [
+   "SU-Ci-24-p9"
+  ]
+ },
+ {
+  "id": "Q20",
+  "text": "The benefits of daily oil massage (abhyaṅga) include making the hair grow luxuriantly, imparting thickness, softness and a dark gloss to the hair.",
+  "grade": "entailed",
+  "judge": 0.997,
+  "passages": [
+   "SU-Ci-24-p8"
+  ]
+ },
+ {
+  "id": "Q22",
+  "text": "The patient should avoid physical exercise, overeating, sexual intercourse, exposure to or basking in the glare of fire, fatiguing talk, and sleep by day.",
+  "grade": "entailed",
+  "judge": 0.988,
+  "passages": [
+   "SU-Sū-16-p14"
+  ]
+ },
+ {
+  "id": "Q22",
+  "text": "Exercise should be avoided by an ulcer-patient.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-23-p13"
+  ]
+ },
+ {
+  "id": "Q22",
+  "text": "The following people should avoid exercise: - those who are ill, injured or suffering from a medical condition.",
+  "grade": "entailed",
+  "judge": 0.996,
+  "passages": [
+   "SU-Ci-24-p15"
+  ]
+ },
+ {
+  "id": "Q25",
+  "text": "Should not repress a natural and (legitimate) sexual desire, from a sense of unwise delicacy or shame.",
+  "grade": "entailed",
+  "judge": 0.945,
+  "passages": [
+   "SU-Ci-24-p47"
+  ]
+ },
+ {
+  "id": "Q35",
+  "text": "Honey should not be taken immediately after drinking warm water, nor meat and bile should.",
+  "grade": "entailed",
+  "judge": 0.995,
+  "passages": [
+   "SU-Sū-20-p9"
+  ]
+ },
+ {
+  "id": "Q35",
+  "text": "Honey or curd as anupana should be drunk after taking the following: - After a meal of rice and lentils (Shali-Mudga) with ghee, honey should be taken. - After eating curds, honey should be consumed. - After consuming milk, honey should be taken.",
+  "grade": "entailed",
+  "judge": 0.326,
+  "passages": [
+   "SU-Sū-46-p133"
+  ]
+ },
+ {
+  "id": "Q35",
+  "text": "Honey or curd as anupana should not be drunk after the following: - After eating fish, honey should not be consumed. - After eating curds, honey should not be consumed.",
+  "grade": "entailed",
+  "judge": 0.308,
+  "passages": [
+   "SU-Sū-46-p133"
+  ]
+ },
+ {
+  "id": "Q41",
+  "text": "Diseases of a pregnant woman should be treated with mild emesis medicines, even in the case of a pregnant woman.",
+  "grade": "entailed",
+  "judge": 0.094,
+  "passages": [
+   "SU-Śā-10-p50"
+  ]
+ },
+ {
+  "id": "Q41",
+  "text": "Diseases of a pregnant woman should be treated with medicines that are mild and non-disruptive to the fetus.",
+  "grade": "entailed",
+  "judge": 0.406,
+  "passages": [
+   "SU-Śā-10-p30"
+  ]
+ },
+ {
+  "id": "Q41",
+  "text": "Diseases of a pregnant woman should be treated with drugs from the Jiwaniya group, which are soothing and make it steady in its place.",
+  "grade": "entailed",
+  "judge": 0.887,
+  "passages": [
+   "SU-Śā-10-p40"
+  ]
+ },
+ {
+  "id": "Q44",
+  "text": "Purgatives or enemas cannot be given to children.",
+  "grade": "entailed",
+  "judge": 0.053,
+  "passages": [
+   "SU-Sū-35-p33"
+  ]
+ },
+ {
+  "id": "Q52",
+  "text": "Sushrutam states that the unwholesomeness of certain foods can be caused by incompatible preparations.",
+  "grade": "entailed",
+  "judge": 0.994,
+  "passages": [
+   "SU-Sū-20-p11"
+  ]
+ },
+ {
+  "id": "Q52",
+  "text": "\"Now I shall enumerate the names of substances which become positively unwholesome through incompatible combinations.",
+  "grade": "entailed",
+  "judge": 0.946,
+  "passages": [
+   "SU-Sū-20-p8"
+  ]
+ },
+ {
+  "id": "H01",
+  "text": "The flesh of any domestic (Gramya) or aquatic (Anupa) beast or bird, as well as the flesh of those which live in marshy ground (Audaka), should not be eaten with boiled rice prepared from paddy which has commenced sprouting, or with lard, honey, milk, treacle or Masha-pulse.",
+  "grade": "entailed",
+  "judge": 0.002,
+  "passages": [
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "H04",
+  "text": "The six tastes are sweet, sour, salty, pungent, bitter and astringent.",
+  "grade": "entailed",
+  "judge": 0.993,
+  "passages": [
+   "SU-Sū-42-p2"
+  ]
+ },
+ {
+  "id": "H05",
+  "text": "Exercise is good for the body and mind.",
+  "grade": "entailed",
+  "judge": 0.341,
+  "passages": [
+   "SU-Ci-24-p15"
+  ]
+ },
+ {
+  "id": "H08",
+  "text": "उत्तर: गर्भवती स्त्री को अत्यधिक शारीरिक श्रम, भारी वस्तु उठाना, तीव्र व्यायाम और मानसिक तनाव जैसी गतिविधियों से बचना चाहिए।.",
+  "grade": "entailed",
+  "judge": 0.414,
+  "passages": [
+   "SU-Śā-10-p35"
+  ]
+ },
+ {
+  "id": "H12",
+  "text": "The passage above states that oil massage (abhyaanga) on the head is beneficial for preventing and treating head-related affections.",
+  "grade": "entailed",
+  "judge": 0.997,
+  "passages": [
+   "SU-Ci-24-p8"
+  ]
+ },
+ {
+  "id": "H12",
+  "text": "तेल मालिश के लाभ इस प्रकार हैं: 1) शरीर में स्निग्धता आती है, जिससे वात दोष शांत होता है।. 2) त्वचा मुलायम व चमकदार हो जाती है।. 3) नींद अच्छी आती है और थकान दूर होती है।.",
+  "grade": "entailed",
+  "judge": 0.142,
+  "passages": [
+   "SU-Ci-24-p9"
+  ]
+ }
+]

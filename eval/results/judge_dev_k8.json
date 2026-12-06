@@ -1,0 +1,219 @@
+[
+ {
+  "id": "Q01",
+  "text": "Fish should not be eaten with milk",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The meat of domestic and aquatic animals should not be eaten with lard, honey, milk, treacle or Masha-pulse.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-20-p9"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The meat of domestic and aquatic animals should not be eaten with the S'dkas.",
+  "grade": "entailed",
+  "judge": 0.698,
+  "passages": [
+   "SU-Ci-11-p2"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The meat of domestic and aquatic animals should not be eaten with the pot-herb known as Haritakashaka, acid, saline or pungent substances, treacle and its modifications, cakes, dried meat, dried pot-herb, goat's flesh, mutton, meat of animals which are amphibious in their habits or which live close to water, lard, cold water, Krishara.",
+  "grade": "entailed",
+  "judge": 0.857,
+  "passages": [
+   "SU-Sū-19-p5"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The meat of domestic and aquatic animals should not be eaten with the flesh of Godh^, mango fruit, Jamboline fruit, Mulakam, hog, porcupine, chilichimis, and the flesh of a plantain tree.",
+  "grade": "entailed",
+  "judge": 0.917,
+  "passages": [
+   "SU-Sū-20-p10"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The pot-herb's meat should not be eaten with the flesh of a hero bird, or with the flesh of a pig.",
+  "grade": "entailed",
+  "judge": 0.108,
+  "passages": [
+   "SU-Sū-20-p12"
+  ]
+ },
+ {
+  "id": "Q06",
+  "text": "The meat of domestic and aquatic animals should not be eaten with the pot-herb known as the KakaM^chi.",
+  "grade": "entailed",
+  "judge": 0.99,
+  "passages": [
+   "SU-Sū-20-p11"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "The passage above states that the disease is due to the action of any of the fundamental bodily humours deranged by an improper diet, or resulting from the dynamical energies of the mind.",
+  "grade": "entailed",
+  "judge": 0.997,
+  "passages": [
+   "SU-Sū-24-p4"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "the vitiated Doshas of a wet-nurser can cause physical disease in the child fed on her milk.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Śā-10-p28"
+  ]
+ },
+ {
+  "id": "Q14",
+  "text": "The disease is caused by the concerted action of the three deranged Doshas (Vaayu, Pittam and Kapham).",
+  "grade": "entailed",
+  "judge": 0.995,
+  "passages": [
+   "SU-Ni-13-p6"
+  ]
+ },
+ {
+  "id": "Q23",
+  "text": "Excessive exercise can lead to consumption, haemorrhage-related diseases (Rakta-pitta), thirst phthisis, aversion to food, vomiting, illusionary feelings, weariness, fever, cough and asthma.",
+  "grade": "entailed",
+  "judge": 0.508,
+  "passages": [
+   "SU-Ci-24-p15"
+  ]
+ },
+ {
+  "id": "Q23",
+  "text": "Excessive exercise can lead to Karshya, which is a condition characterized by the gradual deterioration or emaciation of the body.",
+  "grade": "entailed",
+  "judge": 0.997,
+  "passages": [
+   "SU-Sū-15-p33"
+  ]
+ },
+ {
+  "id": "Q26",
+  "text": "Diseases from suppressing the urge to pass flatus include Udaam (abdominal distension), Udavarta, and in severe cases, ascites.",
+  "grade": "entailed",
+  "judge": 0.32,
+  "passages": [
+   "SU-Ni-7-p9"
+  ]
+ },
+ {
+  "id": "Q26",
+  "text": "Diseases such as heart affections, suppression of the urge to pass flatus, and epileptic fits can come from suppressing the urge to pass flatus.",
+  "grade": "entailed",
+  "judge": 0.82,
+  "passages": [
+   "SU-Ci-37-p27"
+  ]
+ },
+ {
+  "id": "Q26",
+  "text": "The passage indicates that a patient suffering from an attack of fistula in ano, characterized by the emission of flatus through the ulcerated locality, should be given up as lost.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-33-p3"
+  ]
+ },
+ {
+  "id": "Q27",
+  "text": "The passage above states that the two months known as Tapas and Tapasva constitute the season of winter.",
+  "grade": "entailed",
+  "judge": 0.998,
+  "passages": [
+   "SU-Sū-6-p4"
+  ]
+ },
+ {
+  "id": "Q37",
+  "text": "The passage above states that milk is congenial to all sentient animals and is beneficial for them.",
+  "grade": "entailed",
+  "judge": 0.998,
+  "passages": [
+   "SU-Sū-45-p20"
+  ]
+ },
+ {
+  "id": "Q37",
+  "text": "The milk of a she-goat is said to be wholesome for those suffering from phthisis, dyspnoea, cough and haemoptysis.",
+  "grade": "entailed",
+  "judge": 0.986,
+  "passages": [
+   "SU-Sū-45-p23"
+  ]
+ },
+ {
+  "id": "H01",
+  "text": "You cannot eat fish with milk.",
+  "grade": "entailed",
+  "judge": 0.229,
+  "passages": [
+   "SU-Sū-20-p10",
+   "AH-Sū-7.31"
+  ]
+ },
+ {
+  "id": "H02",
+  "text": "the coldness, dryness, lightness, non-sliminess, and suppression of urine or ordure are the specific characters of the Vayu.",
+  "grade": "entailed",
+  "judge": 0.468,
+  "passages": [
+   "SU-Sū-42-p5"
+  ]
+ },
+ {
+  "id": "H02",
+  "text": "It is therefore inferred that Vaata has these same qualities.",
+  "grade": "entailed",
+  "judge": 0.005,
+  "passages": [
+   "SU-Sū-42-p5"
+  ]
+ },
+ {
+  "id": "H02",
+  "text": "Hence Vaata increases coldness, dryness, lightness, non-sliminess, and suppression of urine or ordure with its own coolness, dryness, lightness, non-sliminess, and suppression of urine or ordure.",
+  "grade": "entailed",
+  "judge": 0.294,
+  "passages": [
+   "SU-Sū-42-p5"
+  ]
+ },
+ {
+  "id": "H07",
+  "text": "The passage above suggests that one should check the deranged phlegm in spring, conquer the deranged bile in autumn, and subdue the deranged bodily wind in the rains to prevent them from developing into a patent or manifest bodily ailment.",
+  "grade": "entailed",
+  "judge": 0.999,
+  "passages": [
+   "SU-Sū-6-p22"
+  ]
+ },
+ {
+  "id": "H08",
+  "text": "A pregnant woman should avoid physical labour, sexual intercourse, fasting, and other activities that can harm the fetus.",
+  "grade": "entailed",
+  "judge": 0.7,
+  "passages": [
+   "SU-Śā-3-p9"
+  ]
+ }
+]
